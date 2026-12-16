@@ -2,7 +2,7 @@
 
 Website voor Bertrand Lafontaine: documentaires, schrijfwerk en moderatie over kunst, vormgeving en architectuur.
 
-Online: https://bertrandlafontaine.github.io/bertrandlafontaine/
+Online: https://bertrandlafontaine.be/
 
 Prototype 2 volgt de masterbriefing v16 (inhoud) en Visuele identiteit en vormgeving v1.1 (vorm), beide van 16.12.2026.
 
@@ -21,6 +21,10 @@ python3 _bron/build.py
 ```
 
 Beelden en loops worden enkel opnieuw gemaakt als ze nog niet in `assets/` staan. Verwijder een bestand daar om het opnieuw te laten maken. Voor de loops is ffmpeg nodig.
+
+## Hosting
+
+GitHub Pages serveert de branch `main` van github.com/bertrandlafontaine/bertrandlafontaine. Het bestand `CNAME` koppelt het domein. Domeinnaam, DNS en mailbox zitten bij Combell.
 
 ## Nieuws toevoegen
 

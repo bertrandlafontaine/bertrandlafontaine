@@ -21,7 +21,7 @@ NIEUW_VENSTER = ' target="_blank" rel="noopener"'
 HUIDIG = ' aria-current="page"'
 NAAM = 'Bertrand Lafontaine'
 ROL = 'Documentairemaker, schrijver en moderator'
-BASIS = 'https://bertrandlafontaine.github.io/bertrandlafontaine/'  # aanpassen zodra het eigen domein actief is
+BASIS = 'https://bertrandlafontaine.be/'
 
 
 # ---------------------------------------------------------------- beelden
