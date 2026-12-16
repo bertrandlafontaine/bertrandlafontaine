@@ -235,7 +235,7 @@ def nieuwsitem(n, r):
     j, m, d = n['datum'].split('-')
     info = f'<p class="info">{E(n["info"])}</p>' if n['info'] else ''
     links = ''.join(link(u, t, r, 'verder') for t, u in n['links'])
-    return (f'<details name="nieuws"><summary><time datetime="{n["datum"]}">{d}.{m}.{j}</time><h3>{E(n["titel"])}</h3></summary>'
+    return (f'<details name="nieuws"><summary><time datetime="{n["datum"]}">{d}.{m}.{j}</time><h3>{lopende_tekst(n["titel"])}</h3></summary>'
             f'<div class="bericht"><p>{lopende_tekst(n["tekst"])}</p>{info}<div class="links">{links}</div></div></details>')
 
 
