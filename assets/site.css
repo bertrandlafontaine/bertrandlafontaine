@@ -115,7 +115,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .rij .meta a:hover { color: var(--inkt); }
 .rij a.pijl { text-decoration: none; align-self: start; }
 .rij a.pijl:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.rij.eigen:hover, .rij.eigen:focus-visible { background: var(--geel); }
+/* Uitgelichte lijstitems: het geel loopt tot de schermranden, zonder de inhoud te verplaatsen. */
+.rij.eigen { position: relative; isolation: isolate; }
+.rij.eigen:is(:hover, :focus-visible)::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--geel); box-shadow: 0 0 0 100vmax var(--geel); clip-path: inset(0 -100vmax); }
 .rij.eigen:is(:hover, :focus-visible) :is(.meta, .meta b) { color: var(--inkt); }
 @media (max-width: 720px) {
   .rij { grid-template-columns: minmax(0, 1fr) 24px; gap: 14px 10px; }
