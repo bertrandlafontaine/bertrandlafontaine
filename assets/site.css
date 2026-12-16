@@ -77,6 +77,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .onderschrift { display: flex; justify-content: space-between; gap: 16px; padding-top: 10px; font-size: 14px; min-height: 34px; }
 .loop-titel { text-decoration: none; padding-inline: 4px; margin-left: -4px; }
 .loop-titel:hover, .pauze:hover { background: var(--geel); }
+.loops :is(.loop-titel, .pauze):hover { background: none; }
 .pauze { margin-left: auto; padding-inline: 4px; margin-right: -4px; color: var(--zacht); }
 .pauze:hover { color: var(--inkt); }
 
@@ -89,7 +90,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .lopend.groot { font-size: clamp(19px, 1.7vw, 23px); line-height: 1.48; max-width: 58ch; }
 .lopend a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .lopend a:hover { background: var(--geel); }
-#over .lopend a:hover { background: none; }
+#over .lopend a:hover, #contact .contactlinks a:hover { background: none; }
 .alles { margin: 28px 0 0; }
 .contactlinks { display: grid; gap: 4px; margin-top: 1.4em; justify-items: start; }
 @media (max-width: 820px) { .sectie { grid-template-columns: 1fr; } }
@@ -187,14 +188,14 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
   .bericht { padding: 0 0 24px; }
 }
 
-/* Navigatie, Over en Nieuws: de markeerstift veegt over het woord. Elke volgende link krijgt een iets andere haal */
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a { position: relative; isolation: isolate; }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
-@media (hover: hover) { :is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
-@media (prefers-reduced-motion: reduce) { :is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a::before { transition: none !important; } }
+/* Navigatie, Over, Nieuws, Contact en home-loops: de markeerstift veegt over het woord. Elke volgende link krijgt een iets andere haal */
+:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze) { position: relative; isolation: isolate; }
+:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze)::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
+:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
+:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
+@media (hover: hover) { :is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
+:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
+@media (prefers-reduced-motion: reduce) { :is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze)::before { transition: none !important; } }
 
 /* ---------- Voet ---------- */
 .voet { background: var(--zand); padding-block: clamp(44px, 5vw, 72px) 28px; }
