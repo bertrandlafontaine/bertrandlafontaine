@@ -148,6 +148,9 @@ main > article > .projecttekst > .lopend > p:first-child { font-size: clamp(22px
 .extra.staand { max-width: 380px; }
 .extra img { width: auto; }
 .extra figcaption { margin-top: 8px; font-size: 14px; color: var(--zacht); }
+/* 100 op 100: behoud het gezicht van Luc Deleu bij een brede uitsnede; temper de hoge watertorenfoto. */
+.opening .volbreed[src$="/100-op-100-voor-herbestemming.jpg"] { object-position: center 15%; }
+.extra img[src$="/100-op-100-voor-herbestemming-extra-2.jpg"] { width: 440px; max-width: 100%; }
 .buren { display: flex; justify-content: space-between; gap: 24px; padding-block: 24px 48px; }
 .buren a { text-decoration: none; max-width: 45%; }
 .buren a:last-child { text-align: right; }
