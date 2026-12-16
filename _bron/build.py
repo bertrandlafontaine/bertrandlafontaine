@@ -159,7 +159,13 @@ def contactlinks():
             f'<a class="extern" href="{LINKEDIN}"{NIEUW_VENSTER}>LinkedIn</a>')
 
 
+def lopende_tekst(tekst):
+    """Escape tekst, met enkel expliciet gemarkeerde werktitels in cursief."""
+    return E(tekst).replace('&lt;em&gt;', '<em>').replace('&lt;/em&gt;', '</em>')
+
+
 def kort(tekst, n=170):
+    tekst = tekst.replace('<em>', '').replace('</em>', '')
     return tekst if len(tekst) <= n else tekst[:n].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
 
 
@@ -217,7 +223,7 @@ def paginakop(titel):
 def lijstrij(x, r, map_, meta):
     """Uitgelicht werk linkt naar een eigen pagina en kleurt geel; de rest linkt extern, zonder geel."""
     inner = (f'<div class="still"><img src="{r}{x["img"]}" alt="" loading="lazy" width="800" height="450"></div>'
-             f'<div class="rij-tekst"><h2>{E(x["titel"])}</h2><span class="meta"><b>{E(x["jaar"])}</b> · {E(meta)}</span><p>{E(x["tekst"])}</p></div>')
+             f'<div class="rij-tekst"><h2>{E(x["titel"])}</h2><span class="meta"><b>{E(x["jaar"])}</b> · {E(meta)}</span><p>{lopende_tekst(x["tekst"])}</p></div>')
     if x['slug']:
         return f'<li><a class="rij eigen" href="{r}{map_}/{x["slug"]}/">{inner}<span class="pijl" aria-hidden="true">→</span></a></li>'
     if x['link']:
@@ -230,7 +236,7 @@ def nieuwsitem(n, r):
     info = f'<p class="info">{E(n["info"])}</p>' if n['info'] else ''
     links = ''.join(link(u, t, r, 'verder') for t, u in n['links'])
     return (f'<details name="nieuws"><summary><time datetime="{n["datum"]}">{d}.{m}.{j}</time><h3>{E(n["titel"])}</h3></summary>'
-            f'<div class="bericht"><p>{E(n["tekst"])}</p>{info}<div class="links">{links}</div></div></details>')
+            f'<div class="bericht"><p>{lopende_tekst(n["tekst"])}</p>{info}<div class="links">{links}</div></div></details>')
 
 
 PAUZE = '<button class="pauze" type="button" hidden>Pauzeer</button>'
@@ -295,7 +301,7 @@ def film_detail(i, f):
     info = [('Jaar', f['jaar']), ('Duur', f['duur'])] + ([('Regie', regie)] if regie else [])
     if f.get('alt_titel'):
         info.append(tuple(x.strip() for x in f['alt_titel'].split(':', 1)))
-    tekst = ''.join(f'<p>{E(p)}</p>' for p in syn)
+    tekst = ''.join(f'<p>{lopende_tekst(p)}</p>' for p in syn)
     if f.get('pers'):
         tekst += f'<figure class="citaat"><blockquote>“{E(f["pers"][0])}”</blockquote><figcaption>{E(f["pers"][1])}</figcaption></figure>'
     credits = list(f.get('credits', []))
@@ -340,7 +346,7 @@ def schrijf_detail(i, t):
     body = f'''<article>
   <div class="opening"><img class="volbreed" src="{r}{t['img']}" alt=""></div>
   {projectkop(t['titel'], info, knoppen)}
-  <div class="wrap projecttekst"><div class="lopend">{''.join(f'<p>{E(p)}</p>' for p in t['tekst'])}</div>{extra}</div>
+  <div class="wrap projecttekst"><div class="lopend">{''.join(f'<p>{lopende_tekst(p)}</p>' for p in t['tekst'])}</div>{extra}</div>
   {buren(TEKST, i, r, 'schrijfwerk', 'Ander schrijfwerk', 'titel')}
 </article>'''
     pagina(f'schrijfwerk/{t["slug"]}/', t['titel'], body, 'Schrijfwerk', kort(t['tekst'][0]), t['img'])
@@ -350,7 +356,7 @@ def moderatie():
     r = '../'
     stroken = ''.join(
         f'<article class="strook"><img src="{r}{m["img"]}" alt="" loading="lazy" width="1280" height="720">'
-        f'<div><h2>{E(m["titel"])}</h2><span class="meta"><b>{E(m["jaar"])}</b> · {E(m["meta"])}</span><p>{E(m["tekst"])}</p>'
+        f'<div><h2>{E(m["titel"])}</h2><span class="meta"><b>{E(m["jaar"])}</b> · {E(m["meta"])}</span><p>{lopende_tekst(m["tekst"])}</p>'
         f'{link(m["link"], "Beluister de podcast" if "podcast" in m["meta"].lower() else "Lees meer", r, "verder")}</div></article>' for m in MODERATIE)
     pagina('moderatie/', 'Moderatie', f'{paginakop("Moderatie")}<div class="wrap">{stroken}</div>', 'Moderatie',
            'Panelgesprekken en podcasts over architectuur, stedenbouw en ontwerp.', MODERATIE[0]['img'])
