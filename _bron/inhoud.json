@@ -44,7 +44,8 @@
    "vertoningslinks": {
     "Bozar Brussel": "https://www.bozar.be/nl/kalender/play-nu-architectuuratelier",
     "AFFR Rotterdam": "https://www.affr.nl/film/ark/"
-   }
+   },
+   "opdrachtgever": "NU architectuuratelier"
   },
   {
    "titel": "Leven in een ballon: het experiment van A.J. Lode Janssens",
@@ -95,7 +96,8 @@
    "loop": "update-16-12-26/Documentaire/Uitgelicht/Leven in een ballon/LIEB_loop.mp4",
    "vertoningslinks": {
     "UrbanEye Film Festival": "https://urbaneye.ro/en/films/a-gentle-pressure/"
-   }
+   },
+   "opdrachtgever": "CRIT. architects, CIVA & KU Leuven"
   },
   {
    "titel": "Francis Alÿs: spel zonder grenzen",
@@ -141,7 +143,8 @@
      "De Standaard",
      "https://www.standaard.be/nieuws/als-een-bruegel-de-wereld-rond/47585799.html"
     ]
-   ]
+   ],
+   "opdrachtgever": "VRT Canvas"
   },
   {
    "titel": "Walter Leblanc: gedreven door licht",
@@ -194,7 +197,8 @@
     "Genève": "https://walterleblanc.org/news/walter-leblanc-in-geneva/",
     "Symposium Antwerpen": "https://www.ap-arts.be/evenement/unframing-walter-leblanc",
     "CINEMATEK Brussel": "https://cinematek.be/nl/2026-10-17-17-00/driven-by-light"
-   }
+   },
+   "opdrachtgever": "Walter & Nicole Leblanc Foundation"
   },
   {
    "titel": "Plannen voor de toekomst: Luc Deleu & T.O.P. Office",
@@ -269,7 +273,8 @@
      "De Morgen · 23.08.2021",
      "https://www.demorgen.be/tv-cultuur/een-indringend-portret-van-de-plaaggeest-van-de-vlaamse-architectuurwereld~b5ec1bb2/"
     ]
-   ]
+   ],
+   "opdrachtgever": "CRIT. architects & KU Leuven"
   },
   {
    "titel": "Future Fusion",
@@ -312,7 +317,8 @@
    },
    "tekstlinks": {
     "Future Generations Lab": "https://www.workroom.org/nl/projects/5454/future-generations-lab-stadhuis-leuven"
-   }
+   },
+   "opdrachtgever": "WORKROOM & Stad Leuven"
   },
   {
    "titel": "Exploring NU architectuuratelier",
@@ -356,7 +362,8 @@
    },
    "tekstlinks": {
     "monografie": "https://www.nuarchitectuuratelier.com/book-exploring-nu-architectuuratelier/"
-   }
+   },
+   "opdrachtgever": "NU architectuuratelier"
   },
   {
    "titel": "Het ABC van Marcel Broodthaers",
@@ -393,7 +400,8 @@
    "vertoningen": [
     "M HKA Antwerpen · 21.11.2019",
     "Canvas · 24.11.2019"
-   ]
+   ],
+   "opdrachtgever": "VRT Canvas"
   },
   {
    "titel": "Het koninkrijk van René Heyvaert",
@@ -432,7 +440,8 @@
     "Sint-Lucas Brussel · 02–03.07.2022",
     "Settantotto Art Gallery Gentbrugge, met Q&A · 21.09.2025"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/René Heyvaert/RH_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/René Heyvaert/RH_loop.mp4",
+   "opdrachtgever": "VRT Canvas"
   },
   {
    "titel": "De Canvasconnectie",
@@ -461,7 +470,8 @@
    "vertoningen": [
     "Canvas · 2011–2016"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/De Canvasconnectie/DCC_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/De Canvasconnectie/DCC_loop.mp4",
+   "opdrachtgever": "VRT Canvas"
   },
   {
    "titel": "Houses for the Common Good",
@@ -502,7 +512,8 @@
    "vertoningen": [
     "Tentoonstelling WORKROOM Brussel · 01.10.2026–31.03.2027"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Houses for the Common Good/HFTCG_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Houses for the Common Good/HFTCG_loop.mp4",
+   "opdrachtgever": "WORKROOM"
   },
   {
    "titel": "Ontwerpen aan onze toekomst",
@@ -548,7 +559,8 @@
    "vertoningen": [
     "Wereldpremière AFFR Rotterdam · oktober 2026"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Ontwerpen aan onze toekomst/OAOT_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Ontwerpen aan onze toekomst/OAOT_loop.mp4",
+   "opdrachtgever": "Actieagenda Ruimtelijk Ontwerp (NL)"
   },
   {
    "titel": "Heilige Huisjes? Verkavelingswijken in transformatie",
@@ -591,7 +603,8 @@
     "Première Provinciehuis Gent, studiedag Departement Omgeving en Team Vlaams Bouwmeester · 17.11.2025",
     "AFFR Rotterdam, Atlas of Possibilities · 08.10.2026"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Heilige Huisjes/HH_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Heilige Huisjes/HH_loop.mp4",
+   "opdrachtgever": "Team Vlaams Bouwmeester & Departement Omgeving"
   }
  ],
  "filmografie": [
@@ -622,7 +635,7 @@
    "nr": 3,
    "titel": "Ontwerpen aan onze toekomst",
    "jaar": "2026",
-   "meta": "Documentaire · 27'14\" · Actieagenda Ruimtelijk Ontwerp (Nederland)",
+   "meta": "Documentaire · 27'14\" · Actieagenda Ruimtelijk Ontwerp (NL)",
    "tekst": "Hoe kunnen we de toekomst ontwerpen als we niet weten wat die brengt? Aan de hand van vijftig Nederlandse onderzoeken verkent deze documentaire hoe verbeelding en ontwerpend onderzoek nieuwe perspectieven openen op maatschappelijke en ruimtelijke uitdagingen.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/1228609931/f9269b1d17",
@@ -988,7 +1001,7 @@
    ],
    "info": [
     [
-     "Organisatie",
+     "Opdrachtgever",
      "Architectuurwijzer"
     ],
     [
@@ -1016,7 +1029,7 @@
    ],
    "info": [
     [
-     "Organisatie",
+     "Opdrachtgever",
      "Architectuurwijzer"
     ],
     [
@@ -1049,8 +1062,8 @@
    ],
    "info": [
     [
-     "Opdrachtgevers",
-     "Wonen in Vlaanderen en Departement Omgeving"
+     "Opdrachtgever",
+     "Architectuurwijzer & Agentschap Wonen in Vlaanderen"
     ],
     [
      "Verschenen",
@@ -1077,7 +1090,7 @@
    ],
    "info": [
     [
-     "Medium",
+     "Opdrachtgever",
      "Architectura"
     ],
     [
@@ -1144,6 +1157,10 @@
     [
      "Jaar",
      "2008"
+    ],
+    [
+     "Opdrachtgever",
+     "VRT Canvas & Lannoo"
     ]
    ],
    "slug": "weg-met-de-soete",
@@ -1172,6 +1189,10 @@
     [
      "Periode",
      "2005–2006"
+    ],
+    [
+     "Opdrachtgever",
+     "De Persgroep"
     ]
    ],
    "slug": "zone-09",
@@ -1195,6 +1216,10 @@
     [
      "Jaar",
      "2002"
+    ],
+    [
+     "Opdrachtgever",
+     "Brugge 2002 & Lannoo"
     ]
    ],
    "slug": "attachment-plus",
@@ -1222,6 +1247,10 @@
     [
      "Periode",
      "2023–2025"
+    ],
+    [
+     "Opdrachtgever",
+     "Architectura"
     ]
    ],
    "links": [],
