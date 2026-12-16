@@ -131,7 +131,6 @@
    "slug": "francis-alys",
    "kort": "Francis Alÿs",
    "beeld": "update-16-12-26/Documentaire/Uitgelicht/Francis Alÿs/FA_still.png",
-   "beeldcredit": "Still © Francis Alÿs",
    "vertoningen": [
     "Canvas, première · 20.09.2022",
     "WIELS Brussel",
@@ -198,7 +197,8 @@
     "Symposium Antwerpen": "https://www.ap-arts.be/evenement/unframing-walter-leblanc",
     "CINEMATEK Brussel": "https://cinematek.be/nl/2026-10-17-17-00/driven-by-light"
    },
-   "opdrachtgever": "Walter & Nicole Leblanc Foundation"
+   "opdrachtgever": "Walter & Nicole Leblanc Foundation",
+   "alt_titel": "Internationale titel: Walter Leblanc: driven by light"
   },
   {
    "titel": "Plannen voor de toekomst: Luc Deleu & T.O.P. Office",
@@ -1066,8 +1066,8 @@
      "Architectuurwijzer & Agentschap Wonen in Vlaanderen"
     ],
     [
-     "Verschenen",
-     "Februari 2025"
+     "Jaar",
+     "2025"
     ]
    ],
    "slug": "pionieren-met-wooncooperaties",
@@ -1122,10 +1122,6 @@
      "Stad Gent"
     ],
     [
-     "In onderaanneming van",
-     "bigtrees"
-    ],
-    [
      "Jaar",
      "2023"
     ]
@@ -1159,8 +1155,8 @@
      "2008"
     ],
     [
-     "Opdrachtgever",
-     "VRT Canvas & Lannoo"
+     "Uitgever",
+     "Lannoo"
     ]
    ],
    "slug": "weg-met-de-soete",
@@ -1189,10 +1185,6 @@
     [
      "Periode",
      "2005–2006"
-    ],
-    [
-     "Opdrachtgever",
-     "De Persgroep"
     ]
    ],
    "slug": "zone-09",
@@ -1216,10 +1208,6 @@
     [
      "Jaar",
      "2002"
-    ],
-    [
-     "Opdrachtgever",
-     "Brugge 2002 & Lannoo"
     ]
    ],
    "slug": "attachment-plus",
@@ -1237,7 +1225,9 @@
    "slug": "100-op-100-voor-herbestemming",
    "meta": "LinkedIn-reeks · 2023–2025",
    "tekst": [
-    "Persoonlijke bijdragen aan een collectieve LinkedIn-reeks over herbestemmingsprojecten in binnen- en buitenland. Van een watertoren en een voormalige chocoladefabriek tot een boorplatform als wandelpier."
+    "In aanloop naar de eerste editie van de Herbestemmingsdag in mei 2024 brachten zes auteurs op LinkedIn honderd inspirerende herbestemmingsprojecten onder de aandacht. Om beurten schreven we over gebouwen die een nieuwe functie kregen, van voormalige fabrieken en kerken tot kantoren en industriële infrastructuur. In 2025 kreeg het initiatief een vervolg met de reeks <em>25 op 25 voor herbestemming</em>.",
+    "Voor mijn bijdragen koos ik projecten in binnen- en buitenland die me om uiteenlopende redenen aanspraken. Sommige kende ik van een bezoek of uit mijn eigen omgeving, andere ontdekte ik via lezingen, tentoonstellingen of publicaties. Zo passeerden onder meer het Palais de Tokyo in Parijs, de Chocoladefabriek in Nerem en het ABC House in Brussel de revue. Ook het nooit gerealiseerde voorstel van Luc Deleu om een boorplatform tot wandelpier te herbestemmen kreeg een plaats.",
+    "De LinkedIn-posts boden ruimte voor een iets persoonlijkere manier van schrijven dan mijn gebruikelijke journalistieke artikels. Naast de architectuur en de geschiedenis van de gebouwen kwamen ook eigen herinneringen, observaties en bedenkingen aan bod. De rode draad was telkens dezelfde: laten zien welke mogelijkheden bestaande gebouwen bieden wanneer we niet meteen aan sloop en nieuwbouw denken."
    ],
    "info": [
     [
