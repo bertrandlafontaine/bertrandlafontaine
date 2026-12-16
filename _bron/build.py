@@ -166,6 +166,13 @@ def lopende_tekst(tekst):
     return E(tekst).replace('&lt;em&gt;', '<em>').replace('&lt;/em&gt;', '</em>')
 
 
+def gelinkte_tekst(tekst, links):
+    """Voeg expliciet opgegeven externe links toe aan reeds ge-escapete tekst."""
+    for label, url in links.items():
+        tekst = tekst.replace(E(label), f'<a href="{E(url)}"{NIEUW_VENSTER}>{E(label)}</a>')
+    return tekst
+
+
 def kort(tekst, n=170):
     tekst = tekst.replace('<em>', '').replace('</em>', '')
     return tekst if len(tekst) <= n else tekst[:n].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
@@ -312,7 +319,7 @@ def film_detail(i, f):
     info = [('Jaar', f['jaar']), ('Duur', f['duur'])] + ([('Regie', regie)] if regie else [])
     if f.get('alt_titel'):
         info.append(tuple(x.strip() for x in f['alt_titel'].split(':', 1)))
-    tekst = ''.join(f'<p>{lopende_tekst(p)}</p>' for p in syn)
+    tekst = ''.join(f'<p>{gelinkte_tekst(lopende_tekst(p), f.get("tekstlinks", {}))}</p>' for p in syn)
     if f.get('pers'):
         tekst += f'<figure class="citaat"><blockquote>“{E(f["pers"][0])}”</blockquote><figcaption>{E(f["pers"][1])}</figcaption></figure>'
     credits = list(f.get('credits', []))
@@ -323,7 +330,9 @@ def film_detail(i, f):
         if rijen:
             blokken += f'<section class="blok"><h2>{kop}</h2><dl>' + ''.join(f'<dt>{E(k)}</dt><dd>{E(v)}</dd>' for k, v in rijen) + '</dl></section>'
     if f.get('vertoningen'):
-        blokken += '<section class="blok"><h2>Vertoningen</h2><ul>' + ''.join(f'<li>{E(v)}</li>' for v in f['vertoningen']) + '</ul></section>'
+        blokken += '<section class="blok"><h2>Vertoningen</h2><ul>' + ''.join(f'<li>{gelinkte_tekst(E(v), f.get("vertoningslinks", {}))}</li>' for v in f['vertoningen']) + '</ul></section>'
+    if f.get('reviews'):
+        blokken += '<section class="blok"><h2>Reviews</h2><ul>' + ''.join(f'<li>{link(u, t, r, "reviewlink")}</li>' for t, u in f['reviews']) + '</ul></section>'
     body = f'''<article>
   <div class="opening">{open_}{f'<div class="wrap onderschrift">{PAUZE}</div>' if f['loop'] else ''}</div>
   {projectkop(f['titel'], info, knoppen)}
