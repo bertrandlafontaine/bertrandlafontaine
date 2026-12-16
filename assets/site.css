@@ -89,6 +89,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .sectie { display: grid; grid-template-columns: 3fr 9fr; gap: 24px; padding-block: clamp(56px, 8vw, 112px); }
 .sectie + .sectie { border-top: 1px solid var(--lijn); max-width: calc(1440px - 2 * var(--rand)); padding-inline: 0; width: calc(100% - 2 * var(--rand)); }
 .sectie > h2 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -.02em; line-height: 1.1; }
+#over > h2 { white-space: nowrap; }
+@media (min-width: 821px) { #over { grid-template-columns: minmax(max-content, 3fr) minmax(0, 9fr); } }
 .lopend { max-width: 66ch; }
 .lopend p:last-child { margin-bottom: 0; }
 .lopend.groot { font-size: clamp(19px, 1.7vw, 23px); line-height: 1.48; max-width: 58ch; }
