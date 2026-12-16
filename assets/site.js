@@ -44,7 +44,14 @@ var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     nieuw.addEventListener('playing', function () {
       nr = (nr + 1) % loops.length;
       nieuw.classList.add('aan'); oud.classList.remove('aan');
-      titel.textContent = loops[nr].titel; titel.href = loops[nr].href;
+      var naam = titel.querySelector('em'), jaar = titel.querySelector('.loop-jaar');
+      if (naam && jaar && loops[nr].naam !== undefined) {
+        naam.textContent = loops[nr].naam;
+        jaar.textContent = ' (' + loops[nr].jaar + ')';
+      } else {
+        titel.textContent = loops[nr].titel;
+      }
+      titel.href = loops[nr].href;
       bereid(oud);
     }, { once: true });
     if (speelt) speel(nieuw);

@@ -86,7 +86,9 @@ SCHUD = """(function () {
   home.dataset.loops = JSON.stringify(rij);
   var video = home.querySelector('video'), titel = home.querySelector('.loop-titel');
   video.poster = rij[0].poster; video.src = rij[0].src;
-  titel.textContent = rij[0].titel; titel.href = rij[0].href;
+  titel.querySelector('em').textContent = rij[0].naam;
+  titel.querySelector('.loop-jaar').textContent = ' (' + rij[0].jaar + ')';
+  titel.href = rij[0].href;
 })();"""
 
 OVER = [
@@ -253,13 +255,13 @@ def buren(items, i, r, map_, label, titel):
 # ---------------------------------------------------------------- pagina's
 
 def home():
-    loops = [{**_films[s]['loop'], 'titel': f'{_films[s]["kort"]} ({_films[s]["jaar"]})', 'href': f'documentaire/{s}/'} for s in HOMELOOPS]
+    loops = [{**_films[s]['loop'], 'titel': f'{_films[s]["kort"]} ({_films[s]["jaar"]})', 'naam': _films[s]['kort'], 'jaar': _films[s]['jaar'], 'href': f'documentaire/{s}/'} for s in HOMELOOPS]
     een = loops[0]
     body = f'''
 <h1 class="sr">{NAAM}, {ROL[0].lower() + ROL[1:]}</h1>
 <section class="loops" data-loops="{E(json.dumps(loops, ensure_ascii=False))}" aria-label="Stille fragmenten uit de documentaires">
   <div class="doek"><video class="aan" autoplay muted loop playsinline></video><noscript><video class="aan" autoplay muted loop playsinline src="{een['src']}" poster="{een['poster']}"></video></noscript></div>
-  <div class="wrap onderschrift"><a class="loop-titel" href="{een['href']}">{E(een['titel'])}</a>{PAUZE}</div>
+  <div class="wrap onderschrift"><a class="loop-titel" href="{een['href']}"><em>{E(een['naam'])}</em><span class="loop-jaar"> ({E(een['jaar'])})</span></a>{PAUZE}</div>
 </section>
 <script>{SCHUD}</script>
 <section class="wrap sectie" id="over"><h2>Over</h2><div class="lopend groot">{''.join(f'<p>{p}</p>' for p in OVER)}</div></section>
