@@ -81,3 +81,45 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     merk.classList.remove('wacht');
   }, { threshold: 1 }).observe(merk);
 })();
+
+// Documentairelijst: speel alleen zichtbare fragmenten, zonder geluid en zonder vooraf alle video's te laden.
+(function () {
+  var lijst = document.getElementById('documentairelijst'), knop = document.querySelector('.lijst-pauze');
+  if (!lijst || !knop || !('IntersectionObserver' in window)) return;
+  var videos = Array.from(lijst.querySelectorAll('video.lijst-loop')), zichtbaar = new Set(), speelt = !rustig;
+  if (!videos.length) return;
+  function toon() {
+    knop.textContent = speelt ? 'Pauzeer loops' : 'Speel loops af';
+    videos.forEach(function (video) {
+      if (speelt && zichtbaar.has(video) && !document.hidden) {
+        video.muted = true;
+        if (!video.hasAttribute('src')) video.src = video.dataset.src;
+        var p = video.play();
+        if (p) p.catch(function () {});
+      } else {
+        video.pause();
+      }
+    });
+  }
+  videos.forEach(function (video) {
+    video.addEventListener('playing', function () { video.classList.add('aan'); });
+    video.addEventListener('error', function () { video.classList.remove('aan'); });
+  });
+  var kijker = new IntersectionObserver(function (rijen) {
+    rijen.forEach(function (rij) {
+      if (rij.isIntersecting && rij.intersectionRatio >= 0.15) zichtbaar.add(rij.target);
+      else zichtbaar.delete(rij.target);
+    });
+    toon();
+  }, { threshold: [0, 0.15] });
+  videos.forEach(function (video) { kijker.observe(video); });
+  var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (beweging.addEventListener) beweging.addEventListener('change', function (e) {
+    speelt = !e.matches;
+    toon();
+  });
+  knop.addEventListener('click', function () { speelt = !speelt; toon(); });
+  document.addEventListener('visibilitychange', toon);
+  knop.hidden = false;
+  toon();
+})();
