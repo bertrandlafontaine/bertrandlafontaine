@@ -1,51 +1,75 @@
-// Menu op telefoon
-(function () {
-  var kop = document.querySelector('.kop');
-  var knop = document.querySelector('.menuknop');
-  if (!kop || !knop) return;
-  knop.addEventListener('click', function () {
-    var open = kop.classList.toggle('open');
-    knop.setAttribute('aria-expanded', open ? 'true' : 'false');
-    knop.textContent = open ? 'Sluit' : 'Menu';
-  });
-})();
+var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Homepage: de twee loops spelen om beurten
+// Mobiel menu
 (function () {
-  var video = document.querySelector('.home-loop video');
-  if (!video) return;
-  var loops = JSON.parse(video.getAttribute('data-loops') || '[]');
-  var titel = document.querySelector('.home-loop .loop-titel');
-  var stil = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var i = 0;
-  function zet(n) {
-    var l = loops[n];
-    video.src = l.src;
-    video.poster = l.poster;
-    if (titel) { titel.textContent = l.titel; titel.href = l.href; }
-    if (!stil) video.play().catch(function () {});
+  var knop = document.querySelector('.menuknop'), wortel = document.documentElement;
+  function zet(open) {
+    wortel.classList.toggle('menu-open', open);
+    knop.setAttribute('aria-expanded', open);
   }
-  if (stil) { video.removeAttribute('autoplay'); video.pause(); return; }
-  video.addEventListener('ended', function () { i = (i + 1) % loops.length; zet(i); });
+  knop.addEventListener('click', function () { zet(!wortel.classList.contains('menu-open')); });
+  document.querySelectorAll('#menu a').forEach(function (a) { a.addEventListener('click', function () { zet(false); }); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && wortel.classList.contains('menu-open')) { zet(false); knop.focus(); }
+  });
 })();
 
-// Filmografie: filter op soort
+// Videoloops. Op de homepage spelen de elf loops na elkaar: de volgende laadt onzichtbaar vooraf.
 (function () {
-  var knoppen = document.querySelectorAll('[data-filter]');
-  if (!knoppen.length) return;
-  var rijen = document.querySelectorAll('.fg-rij');
-  var teller = document.querySelector('.fg-teller');
-  knoppen.forEach(function (k) {
-    k.addEventListener('click', function () {
-      var f = k.getAttribute('data-filter');
-      knoppen.forEach(function (x) { x.setAttribute('aria-pressed', x === k ? 'true' : 'false'); });
-      var n = 0;
-      rijen.forEach(function (r) {
-        var toon = f === 'alles' || r.getAttribute('data-soort') === f;
-        r.parentElement.hidden = !toon;
-        if (toon) n++;
-      });
-      if (teller) teller.textContent = n + (n === 1 ? ' productie' : ' producties');
-    });
+  var eerste = document.querySelector('.doek video');
+  if (!eerste) return;
+  var home = document.querySelector('.loops'), knop = document.querySelector('.pauze');
+  var actief = eerste, speelt = !rustig;
+  function speel(v) { var p = v.play(); if (p) p.catch(function () {}); }
+  function toon() {
+    if (knop) { knop.hidden = false; knop.textContent = speelt ? 'Pauzeer' : 'Speel af'; }
+    if (speelt) speel(actief); else actief.pause();
+  }
+  if (knop) knop.addEventListener('click', function () { speelt = !speelt; toon(); });
+  if (rustig) eerste.removeAttribute('autoplay');
+  toon();
+  if (!home) return;
+
+  var loops = JSON.parse(home.dataset.loops), titel = home.querySelector('.loop-titel'), nr = 0;
+  var tweede = document.createElement('video');
+  tweede.muted = true; tweede.playsInline = true;
+  eerste.parentNode.appendChild(tweede);
+  eerste.loop = false;
+  function bereid(v) { var l = loops[(nr + 1) % loops.length]; v.preload = 'auto'; v.poster = l.poster; v.src = l.src; }
+  function volgende(e) {
+    var oud = e.target, nieuw = oud === eerste ? tweede : eerste;
+    if (oud !== actief) return;
+    actief = nieuw;
+    nieuw.addEventListener('playing', function () {
+      nr = (nr + 1) % loops.length;
+      nieuw.classList.add('aan'); oud.classList.remove('aan');
+      titel.textContent = loops[nr].titel; titel.href = loops[nr].href;
+      bereid(oud);
+    }, { once: true });
+    if (speelt) speel(nieuw);
+  }
+  [eerste, tweede].forEach(function (v) { v.addEventListener('ended', volgende); });
+  bereid(tweede);
+})();
+
+// Nieuws: ook in browsers zonder <details name> blijft er maar één bericht open
+document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
+  d.addEventListener('toggle', function () {
+    if (d.open) alle.forEach(function (x) { if (x !== d) x.open = false; });
   });
+});
+
+// Woordmerk in de voet: één keer per bezoek afvinken (streep, OK, markeerstift)
+(function () {
+  var merk = document.querySelector('.afvink'), gezien = false;
+  try { gezien = sessionStorage.getItem('afgevinkt'); } catch (e) {}
+  if (!merk || rustig || gezien || !('IntersectionObserver' in window)) return;
+  merk.classList.add('wacht');
+  new IntersectionObserver(function (rijen, kijker) {
+    if (!rijen[0].isIntersecting) return;
+    kijker.disconnect();
+    try { sessionStorage.setItem('afgevinkt', '1'); } catch (e) {}
+    merk.classList.add('speel');
+    merk.classList.remove('wacht');
+  }, { threshold: 1 }).observe(merk);
 })();

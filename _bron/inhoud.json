@@ -39,12 +39,12 @@
    ],
    "slug": "ark",
    "kort": "ARK",
-   "beeld": "Film/Uitgelicht/ARK/ARK_still.jpg",
-   "loop": "Film/Uitgelicht/ARK/ARK_loop.mp4",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/ARK/ARK_still.jpg",
    "vertoningen": [
     "Bozar Brussel, tentoonstelling PLAY · 18.10.2023–28.01.2024",
     "AFFR Rotterdam · 2026"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/ARK/ARK_loop.mp4"
   },
   {
    "titel": "Leven in een ballon: het experiment van A.J. Lode Janssens",
@@ -89,14 +89,14 @@
    ],
    "slug": "leven-in-een-ballon",
    "kort": "Leven in een ballon",
-   "beeld": "Film/Uitgelicht/Leven in een ballon/LIEB_still.png",
-   "loop": "Film/Uitgelicht/Leven in een ballon/LIEB_loop.mp4",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Leven in een ballon/LIEB_still.png",
    "beeldcredit": "Still © A.J. Lode Janssens",
    "alt_titel": "Originele titel: A Gentle Pressure",
    "vertoningen": [
     "AFFR Rotterdam · 07.10.2022",
     "UrbanEye Film Festival · 24.04.2026"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Leven in een ballon/LIEB_loop.mp4"
   },
   {
    "titel": "Francis Alÿs: spel zonder grenzen",
@@ -133,13 +133,14 @@
    ],
    "slug": "francis-alys",
    "kort": "Francis Alÿs",
-   "beeld": "Film/Uitgelicht/Francis Alÿs/FA_still.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Francis Alÿs/FA_still.png",
    "beeldcredit": "Still © Francis Alÿs",
    "vertoningen": [
     "Canvas, première · 20.09.2022",
     "WIELS Brussel",
     "Copenhagen Contemporary"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Francis Alÿs/FA_loop2.mp4"
   },
   {
    "titel": "Walter Leblanc: gedreven door licht",
@@ -161,10 +162,6 @@
     [
      "Antwerpen",
      "https://www.ap-arts.be/evenement/unframing-walter-leblanc"
-    ],
-    [
-     "CINEMATEK",
-     "https://cinematek.be/2026-10-17-17-00/driven-by-light"
     ]
    ],
    "duur": "39'40\"",
@@ -192,13 +189,14 @@
    ],
    "slug": "walter-leblanc",
    "kort": "Walter Leblanc",
-   "beeld": "Film/Uitgelicht/Walter Leblanc/WL_still.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Walter Leblanc/WL_still.jpg",
    "vertoningen": [
     "Genève · 12.12.2024",
     "Symposium Antwerpen · 09.10.2025",
     "Canvas · 14.01.2026",
     "CINEMATEK Brussel · 17.10.2026"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Walter Leblanc/WL_loop.mp4"
   },
   {
    "titel": "Plannen voor de toekomst: Luc Deleu & T.O.P. Office",
@@ -259,7 +257,7 @@
    ],
    "slug": "luc-deleu",
    "kort": "Luc Deleu",
-   "beeld": "Film/Uitgelicht/Luc Deleu/LD_still.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Luc Deleu/LD_still.jpg",
    "vertoningen": [
     "CIVA Brussel · 09–10.07.2021",
     "AFFR Rotterdam · 09.10.2021"
@@ -308,11 +306,12 @@
    ],
    "slug": "future-fusion",
    "kort": "Future Fusion",
-   "beeld": "Film/Uitgelicht/Future Fusion/FF_still.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Future Fusion/FF_still.jpg",
    "vertoningen": [
     "Evenement stadhuis Leuven · 16.03.2024",
     "Première Cinema ZED Leuven · 27.06.2024"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Future Fusion/FF_loop.mp4"
   },
   {
    "titel": "Exploring NU architectuuratelier",
@@ -353,11 +352,12 @@
    ],
    "slug": "exploring-nu-architectuuratelier",
    "kort": "Exploring NU",
-   "beeld": "Film/Uitgelicht/NU architectuuratelier/ENA_still_vierkant.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/NU architectuuratelier/ENA_still_vierkant.jpg",
    "vierkant": true,
    "vertoningen": [
     "Tentoonstelling PLAY, Bozar Brussel · 18.10.2023–28.01.2024"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/NU architectuuratelier/NU_loop.mp4"
   },
   {
    "titel": "Het ABC van Marcel Broodthaers",
@@ -390,7 +390,7 @@
    ],
    "slug": "marcel-broodthaers",
    "kort": "Marcel Broodthaers",
-   "beeld": "Film/Uitgelicht/Marcel Broodthaers/MB_still.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Marcel Broodthaers/MB_still.jpg",
    "vertoningen": [
     "M HKA Antwerpen · 21.11.2019",
     "Canvas · 24.11.2019"
@@ -427,12 +427,13 @@
    ],
    "slug": "rene-heyvaert",
    "kort": "René Heyvaert",
-   "beeld": "Film/Uitgelicht/René Heyvaert/RH_still.jpg",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/René Heyvaert/RH_still.jpg",
    "vertoningen": [
     "Première M Leuven · 13.12.2018",
     "Sint-Lucas Brussel · 02–03.07.2022",
     "Settantotto Art Gallery Gentbrugge, met Q&A · 21.09.2025"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/René Heyvaert/RH_loop.mp4"
   },
   {
    "titel": "De Canvasconnectie",
@@ -457,10 +458,11 @@
    ],
    "slug": "de-canvasconnectie",
    "kort": "De Canvasconnectie",
-   "beeld": "Film/Uitgelicht/De Canvasconnectie/DC_still.png",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/De Canvasconnectie/DC_still.png",
    "vertoningen": [
     "Canvas · 2011–2016"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/De Canvasconnectie/DCC_loop.mp4"
   },
   {
    "titel": "Houses for the Common Good",
@@ -497,7 +499,7 @@
    ],
    "slug": "houses-for-the-common-good",
    "kort": "Houses for the Common Good",
-   "beeld": "Film/Uitgelicht/Houses for the Common Good/HFTCG_still.png",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Houses for the Common Good/HFTCG_still.png",
    "delen": [
     [
      "Aartselaar",
@@ -522,7 +524,8 @@
    ],
    "vertoningen": [
     "Tentoonstelling WORKROOM Brussel · 01.10.2026–31.03.2027"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Houses for the Common Good/HFTCG_loop.mp4"
   },
   {
    "titel": "Ontwerpen aan onze toekomst",
@@ -563,11 +566,12 @@
    ],
    "slug": "ontwerpen-aan-onze-toekomst",
    "kort": "Ontwerpen aan onze toekomst",
-   "beeld": "Film/Uitgelicht/Ontwerpen aan onze toekomst/OAOT_still.png",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Ontwerpen aan onze toekomst/OAOT_still.png",
    "alt_titel": "Internationale titel: Possible Futures: Designing Tomorrow in the Netherlands",
    "vertoningen": [
     "Wereldpremière AFFR Rotterdam · oktober 2026"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Ontwerpen aan onze toekomst/OAOT_loop.mp4"
   },
   {
    "titel": "Heilige Huisjes? Verkavelingswijken in transformatie",
@@ -608,12 +612,13 @@
    ],
    "slug": "heilige-huisjes",
    "kort": "Heilige Huisjes?",
-   "beeld": "Film/Uitgelicht/Heilige Huisjes/HH_still.png",
+   "beeld": "update-16-12-26/Documentaire/Uitgelicht/Heilige Huisjes/HH_still.png",
    "alt_titel": "Internationale titel: Transforming Suburbia",
    "vertoningen": [
     "Première Provinciehuis Gent, studiedag Departement Omgeving en Team Vlaams Bouwmeester · 17.11.2025",
     "AFFR Rotterdam, Atlas of Possibilities · 08.10.2026"
-   ]
+   ],
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Heilige Huisjes/HH_loop.mp4"
   }
  ],
  "filmografie": [
@@ -621,425 +626,387 @@
    "nr": 1,
    "titel": "Unlock the Housing Stock",
    "jaar": "2026",
-   "meta": "DOCUMENTAIRE · IN PRODUCTIE",
+   "meta": "Documentaire · In productie",
    "tekst": "Hoe kunnen we meer mensen huisvesten zonder telkens nieuwe woningen te bouwen? Tijdens een summerschool in Nijlen onderzoeken jonge ontwerpers hoe bestaande woningen beter benut, gedeeld of opgesplitst kunnen worden om ruimte te maken voor veranderende woonbehoeften.",
    "eigen_pagina": false,
    "link": "https://architectuurwijzer.be/unlock-the-housing-stock/",
-   "beeld": "Film/Lijst/UTHS_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/UTHS_still.jpg",
+   "slug": null
   },
   {
    "nr": 2,
    "titel": "Houses for the Common Good",
    "jaar": "2026",
-   "meta": "5 EXPOVIDEO’S",
+   "meta": "5 expovideo’s",
    "tekst": "Vijf korte documentaires over plekken die een nieuwe maatschappelijke betekenis krijgen. Van een herbestemde kerk tot een ontmoetingsplek voor jongeren: de films onderzoeken hoe architectuur, samenwerking en lokaal engagement ruimte kunnen creëren voor het gemeenschappelijk belang.",
    "eigen_pagina": true,
    "link": "https://www.workroom.org/nl/projects/6197/open-workroom-huizen-van-gemeengoed",
-   "beeld": "Film/Lijst/HFTCG_still.png",
-   "slug": "houses-for-the-common-good",
-   "soort": "expo"
+   "beeld": "update-16-12-26/Documentaire/Lijst/HFTCG_still.png",
+   "slug": "houses-for-the-common-good"
   },
   {
    "nr": 3,
    "titel": "Ontwerpen aan onze toekomst",
    "jaar": "2026",
-   "meta": "DOCUMENTAIRE · 27'14\"",
+   "meta": "Documentaire · 27'14\"",
    "tekst": "Hoe kunnen we de toekomst ontwerpen als we niet weten wat die brengt? Aan de hand van vijftig Nederlandse onderzoeken verkent deze documentaire hoe verbeelding en ontwerpend onderzoek nieuwe perspectieven openen op maatschappelijke en ruimtelijke uitdagingen.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/1228609931/f9269b1d17",
-   "beeld": "Film/Lijst/OAOT_still.png",
-   "slug": "ontwerpen-aan-onze-toekomst",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/OAOT_still.png",
+   "slug": "ontwerpen-aan-onze-toekomst"
   },
   {
    "nr": 4,
    "titel": "Heilige Huisjes? Verkavelingswijken in transformatie",
    "jaar": "2025",
-   "meta": "DOCUMENTAIRE · 21'29\"",
+   "meta": "Documentaire · 21'29\"",
    "tekst": "Kunnen bestaande verkavelingswijken een antwoord bieden op de groeiende woonnood? In Wondelgem, Roeselare en Tervuren onderzoeken ontwerpteams hoe deze wijken kunnen verdichten en vernieuwen, zonder de woonkwaliteiten te verliezen die bewoners er zo waarderen.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/1229487844/fc41dff8ff",
-   "beeld": "Film/Lijst/HH_still.png",
-   "slug": "heilige-huisjes",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/HH_still.png",
+   "slug": "heilige-huisjes"
   },
   {
    "nr": 5,
    "titel": "Hier wil ik wonen! Coöperatief woondromen in Vlaanderen",
    "jaar": "2025",
-   "meta": "5 EXPOVIDEO’S",
+   "meta": "5 expovideo’s",
    "tekst": "Vijf korte documentaires over Vlaamse wooncoöperaties en de mensen die er wonen of aan bouwen. Aan de hand van concrete projecten verkennen de films hoe collectief eigendom, gedeelde voorzieningen en samenwerking een alternatief kunnen bieden voor de klassieke woningmarkt.",
    "eigen_pagina": false,
    "link": "https://cooperatiefwonen.be/expo-hier-wil-ik-wonen-scharpoord/",
-   "beeld": "Film/Lijst/HWIW_still.png",
-   "slug": null,
-   "soort": "expo"
+   "beeld": "update-16-12-26/Documentaire/Lijst/HWIW_still.png",
+   "slug": null
   },
   {
    "nr": 6,
    "titel": "Walter Leblanc: gedreven door licht",
    "jaar": "2024",
-   "meta": "DOCUMENTAIRE · 39'40\"",
+   "meta": "Documentaire · 39'40\"",
    "tekst": "Een portret van de Belgische kunstenaar Walter Leblanc, die met licht, beweging en optische effecten een eigen beeldtaal ontwikkelde. De documentaire belicht zijn artistieke zoektocht en zijn plaats binnen de internationale kunstbeweging ZERO.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/walter-leblanc--gedreven-door-licht/",
-   "beeld": "Film/Lijst/WL_still.jpg",
-   "slug": "walter-leblanc",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/WL_still.jpg",
+   "slug": "walter-leblanc"
   },
   {
    "nr": 7,
    "titel": "Future Fusion",
    "jaar": "2024",
-   "meta": "DOCUMENTAIRE · 13'54\"",
+   "meta": "Documentaire · 13'54\"",
    "tekst": "Hoe kijken jongeren naar hun eigen toekomst en die van de samenleving? In Future Fusion delen ze hun dromen, verwachtingen en bezorgdheden. Hun ideeën vormen het vertrekpunt voor een artistiek project in het historische stadhuis van Leuven.",
    "eigen_pagina": true,
    "link": "https://www.youtube.com/watch?v=UWTwWR29dnY",
-   "beeld": "Film/Lijst/FF_still.jpg",
-   "slug": "future-fusion",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/FF_still.jpg",
+   "slug": "future-fusion"
   },
   {
    "nr": 8,
    "titel": "Exploring NU architectuuratelier",
    "jaar": "2023",
-   "meta": "EXPOVIDEO · 33'15\"",
+   "meta": "Expovideo · 33'15\"",
    "tekst": "Een inkijk in de werkwijze van het Gentse ontwerpbureau NU architectuuratelier, waar architectuur ontstaat vanuit onderzoek, experiment en samenwerking. De film volgt de ontwerpers in hun zoektocht naar betekenisvolle ruimtes en toont hoe ideeën gaandeweg vorm krijgen.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/871001359/e107754925",
    "beeld": "Film/Lijst/ENA_still.jpg",
-   "slug": "exploring-nu-architectuuratelier",
-   "soort": "expo"
+   "slug": "exploring-nu-architectuuratelier"
   },
   {
    "nr": 9,
    "titel": "Coöperatief wonen in Genève",
    "jaar": "2023",
-   "meta": "5 KORTE DOCUMENTAIRES",
+   "meta": "5 korte documentaires",
    "tekst": "Vijf korte documentaires over wooncoöperaties in Genève. Aan de hand van concrete projecten en gesprekken met bewoners en betrokkenen tonen de films hoe collectief eigendom en gemeenschappelijk beheer vorm krijgen in het dagelijkse wonen.",
    "eigen_pagina": false,
    "link": "https://www.cera.coop/nl/cooperaties/kalender/2023/231012-coop-tour-geneve",
-   "beeld": "Film/Lijst/Genève_still.png",
-   "slug": null,
-   "soort": "expo"
+   "beeld": "update-16-12-26/Documentaire/Lijst/Genève_still.png",
+   "slug": null
   },
   {
    "nr": 10,
    "titel": "ARK",
    "jaar": "2023",
-   "meta": "DOCUMENTAIRE · 16'41\"",
+   "meta": "Documentaire · 16'41\"",
    "tekst": "In de Plantentuin Meise krijgt een bijzondere architecturale constructie vorm. De documentaire verkent hoe architectuur en plantenonderzoek elkaar ontmoeten en waarom het bewaren van biodiversiteit van levensbelang is voor onze toekomst.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/1229518850/07cf1b8e06",
-   "beeld": "Film/Lijst/ARK_still.jpg",
-   "slug": "ark",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/ARK_still.jpg",
+   "slug": "ark"
   },
   {
    "nr": 11,
    "titel": "Beleidsplan Ruimte Brugge",
    "jaar": "2023",
-   "meta": "6 KORTE FILMS",
+   "meta": "6 korte films",
    "tekst": "Zes korte films over de ruimtelijke toekomst van Brugge. Ze vertalen de strategische visie en vijf beleidskaders van de stad naar concrete uitdagingen en ambities, van wonen en open ruimte tot wijkontwikkeling en de transformatie van bestaande stadsdelen.",
    "eigen_pagina": false,
    "link": "https://www.brugge.be/stad-bestuur/beleid/ruimtelijk-beleid/het-beleidsplan-ruimte-brugge",
-   "beeld": "Film/Lijst/BRB_still.jpg",
-   "slug": null,
-   "soort": "expo"
+   "beeld": "update-16-12-26/Documentaire/Lijst/BRB_still.jpg",
+   "slug": null
   },
   {
    "nr": 12,
    "titel": "Leven in een ballon: het experiment van A.J. Lode Janssens",
    "jaar": "2022",
-   "meta": "DOCUMENTAIRE · 30'56\"",
+   "meta": "Documentaire · 30'56\"",
    "tekst": "Begin jaren zeventig bouwt architect A.J. Lode Janssens een experimentele ballonwoning voor zichzelf en zijn gezin. De documentaire reconstrueert het verhaal achter dit bijzondere woonexperiment en onderzoekt wat er overblijft van de idealen waarmee het begon.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/leven-in-een-ballon/",
-   "beeld": "Film/Lijst/LIEB_still.png",
-   "slug": "leven-in-een-ballon",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/LIEB_still.png",
+   "slug": "leven-in-een-ballon"
   },
   {
    "nr": 13,
    "titel": "Francis Alÿs: spel zonder grenzen",
    "jaar": "2022",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 51'52\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 51'52\"",
    "tekst": "Een portret van de Belgische kunstenaar Francis Alÿs, die met zijn poëtische en vaak speelse interventies de wereld om zich heen bevraagt. De documentaire verkent zijn veelzijdige oeuvre, met bijzondere aandacht voor zijn verzameling kinderspelen van over de hele wereld.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/francis-alys--spel-zonder-grenzen/",
    "beeld": "Film/Lijst/FA_still.png",
-   "slug": "francis-alys",
-   "soort": "documentaire"
+   "slug": "francis-alys"
   },
   {
    "nr": 14,
    "titel": "Stadsvernieuwing is mensenwerk",
    "jaar": "2022",
-   "meta": "6 EXPOVIDEO’S",
+   "meta": "6 expovideo’s",
    "tekst": "Zes korte transformatieportretten over twintig jaar stadsvernieuwing in Vlaanderen. De films kijken achter de schermen van zes stadsvernieuwingsprojecten en laten de mensen aan het woord die deze plekken hebben vormgegeven, veranderd of er vandaag gebruik van maken.",
    "eigen_pagina": false,
    "link": "https://www.vlaanderen.be/stedenbeleid/stadsvernieuwing/20-jaar-stadsvernieuwing-in-vlaanderen/tentoonstelling/transformatieportretten-van-de-stad-2002-2022",
-   "beeld": "Film/Lijst/SIM_still.png",
-   "slug": null,
-   "soort": "expo"
+   "beeld": "update-16-12-26/Documentaire/Lijst/SIM_still.png",
+   "slug": null
   },
   {
    "nr": 15,
    "titel": "George Segal: de vergeten popart-kunstenaar",
    "jaar": "2022",
-   "meta": "KUNSTENAARSPORTRET · VRT CANVAS · I.S.M. PIETER VERBIEST · 5'38\"",
+   "meta": "Kunstenaarsportret · VRT Canvas · i.s.m. Pieter Verbiest · 5'38\"",
    "tekst": "Ooit werd de Amerikaanse kunstenaar George Segal in één adem genoemd met Warhol en Lichtenstein. Vandaag is zijn werk wat in de vergetelheid geraakt. Vanuit het S.M.A.K. herontdekt museumdirecteur Philippe Van Cauteren het bijzondere universum van deze eigenzinnige popartkunstenaar.",
    "eigen_pagina": false,
    "link": "https://vimeo.com/682780698",
-   "beeld": "Film/Lijst/GS_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/GS_still.jpg",
+   "slug": null
   },
   {
    "nr": 16,
    "titel": "Popart: van Warhol tot Panamarenko",
    "jaar": "2022",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 53'00\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 53'00\"",
    "tekst": "Vanuit het Gentse S.M.A.K. verkent museumdirecteur Philippe Van Cauteren de oorsprong, maatschappelijke context en actuele betekenis van de popart. Unieke archiefbeelden en getuigenissen van kunstenaars Jim Dine, Allen Jones en Martial Raysse brengen deze kunststroming opnieuw tot leven.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/pop-art--van-warhol-tot-panamarenko/",
-   "beeld": "Film/Lijst/Popart_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/Popart_still.jpg",
+   "slug": null
   },
   {
    "nr": 17,
    "titel": "Plannen voor de toekomst: Luc Deleu & T.O.P. Office",
    "jaar": "2021",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · 51'18\"",
+   "meta": "Documentaire · VRT Canvas · 51'18\"",
    "tekst": "Al meer dan vijftig jaar stelt architect en kunstenaar Luc Deleu onze omgang met ruimte, steden en de planeet ter discussie. De documentaire verkent zijn eigenzinnige oeuvre en de visionaire ideeën waarmee hij en T.O.P. Office blijven nadenken over de toekomst.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/plannen-voor-de-toekomst/",
-   "beeld": "Film/Lijst/LD_still.jpg",
-   "slug": "luc-deleu",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/LD_still.jpg",
+   "slug": "luc-deleu"
   },
   {
    "nr": 18,
    "titel": "Het Roger Raveelmuseum",
    "jaar": "2021",
-   "meta": "ARCHITECTUURPORTRET · VRT CANVAS · I.S.M. PIETER VERBIEST · 4'33\"",
+   "meta": "Architectuurportret · VRT Canvas · i.s.m. Pieter Verbiest · 4'33\"",
    "tekst": "Een kort portret van het Roger Raveelmuseum in Machelen-aan-de-Leie, ontworpen door Stéphane Beel. De architect vertelt hoe hij zich liet inspireren door de structuur van het dorp en een museum ontwierp dat een vanzelfsprekende plaats inneemt in zijn omgeving.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/roger-raveel-museum/",
-   "beeld": "Film/Lijst/RRM_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/RRM_still.jpg",
+   "slug": null
   },
   {
    "nr": 19,
    "titel": "Wij, Roger Raveel",
    "jaar": "2021",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 55'34\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 55'34\"",
    "tekst": "Een portret van een van de belangrijkste vernieuwers van de Belgische schilderkunst. In zijn geboortedorp Machelen-aan-de-Leie halen mensen die Roger Raveel van dichtbij kenden herinneringen op aan de kunstenaar, zijn werk en zijn leven.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/wij--roger-raveel/",
-   "beeld": "Film/Lijst/WRR_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/WRR_still.jpg",
+   "slug": null
   },
   {
    "nr": 20,
    "titel": "Nadia Naveau: Goofin’ Around",
    "jaar": "2021",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 26'51\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 26'51\"",
    "tekst": "Voor beeldhouwster Nadia Naveau kan alles een inspiratiebron zijn. In haar atelier combineert ze uiteenlopende materialen, vormen en verwijzingen tot verrassende sculpturen. De film volgt haar tijdens het ontstaan van een monumentaal werk waarin zelfs Disneyfiguur Goofy een plaats krijgt.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/nadia-naveau--goofin--around/",
-   "beeld": "Film/Lijst/NN_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/NN_still.jpg",
+   "slug": null
   },
   {
    "nr": 21,
    "titel": "Het ABC van Marcel Broodthaers",
    "jaar": "2019",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 50'59\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 50'59\"",
    "tekst": "Hoewel Marcel Broodthaers tot de invloedrijkste Belgische kunstenaars behoort, werd nooit eerder een documentaire aan hem gewijd. Deze film verkent zijn eigenzinnige universum, waarin poëzie, beeldende kunst en institutionele kritiek voortdurend met elkaar in dialoog gaan.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/het-abc-van-marcel-broodthaers/",
-   "beeld": "Film/Lijst/MB_still.jpg",
-   "slug": "marcel-broodthaers",
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/MB_still.jpg",
+   "slug": "marcel-broodthaers"
   },
   {
    "nr": 22,
    "titel": "20 jaar S.M.A.K.",
    "jaar": "2019",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 49'55\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 49'55\"",
    "tekst": "Ter gelegenheid van zijn twintigste verjaardag blikt het Gentse S.M.A.K. terug op zijn bijzondere geschiedenis. De documentaire volgt museumdirecteur Philippe Van Cauteren tijdens de opbouw van een tentoonstelling en verkent de collectie, sleutelwerken en identiteit van het museum.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/20-jaar-s-m-a-k-/",
    "beeld": "Film/Lijst/SMAK_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "slug": null
   },
   {
    "nr": 23,
    "titel": "Het koninkrijk van René Heyvaert",
    "jaar": "2018",
-   "meta": "DOCUMENTAIRE · VRT CANVAS · I.S.M. PIETER VERBIEST · 50'46\"",
+   "meta": "Documentaire · VRT Canvas · i.s.m. Pieter Verbiest · 50'46\"",
    "tekst": "Een portret van de eigenzinnige Belgische kunstenaar René Heyvaert, die met eenvoudige materialen en alledaagse voorwerpen een bijzonder oeuvre opbouwde. De documentaire verkent zijn artistieke universum, waarin architectuur, beeldende kunst en het dagelijkse leven nauw met elkaar verweven zijn.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/het-koninkrijk-van-rene-heyvaert/",
    "beeld": "Film/Lijst/RH_still.jpg",
-   "slug": "rene-heyvaert",
-   "soort": "documentaire"
+   "slug": "rene-heyvaert"
   },
   {
    "nr": 24,
    "titel": "De Stad van Morgen",
    "jaar": "2018",
-   "meta": "DOCUMENTAIREREEKS · VRT CANVAS · 3 AFLEVERINGEN",
+   "meta": "Documentairereeks · VRT Canvas · 3 afleveringen",
    "tekst": "Hoe kunnen we onze steden leefbaar houden in een steeds dichter bebouwd Vlaanderen? VRT NWS-journalist Riadh Bahri gaat in binnen- en buitenland op zoek naar antwoorden bij architecten, stedenbouwkundigen en andere experts. Centraal staat de toekomst van wonen, werken en mobiliteit.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtnws/nl/2018/12/27/terzake-docu-de-stad-van-morgen/",
    "beeld": "Film/Lijst/DSVM_still.jpg",
-   "slug": null,
-   "soort": "reeks"
+   "slug": null
   },
   {
    "nr": 25,
    "titel": "Philippe Van Snick: de poëzie van het systeem",
    "jaar": "2018",
-   "meta": "KUNSTENAARSPORTRET · VRT CANVAS · I.S.M. PIETER VERBIEST · 32'09\"",
+   "meta": "Kunstenaarsportret · VRT Canvas · i.s.m. Pieter Verbiest · 32'09\"",
    "tekst": "In zijn atelier in Schaarbeek vertelt kunstenaar Philippe Van Snick hoe zijn systematische manier van werken ontstond en door de jaren heen evolueerde. Hij laat zien hoe kleur en vaste principes de rode draad vormen doorheen zijn veelzijdige oeuvre.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/philippe-van-snick---de-poezie-van-het-systeem/",
-   "beeld": "Film/Lijst/PVS_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/PVS_still.jpg",
+   "slug": null
   },
   {
    "nr": 26,
    "titel": "Hopen op de goden",
    "jaar": "2017",
-   "meta": "DOCUMENTAIREREEKS · VRT CANVAS · 6 AFLEVERINGEN",
+   "meta": "Documentairereeks · VRT Canvas · 6 afleveringen",
    "tekst": "Waar halen creatieve geesten hun inspiratie vandaan? In zes afleveringen volgt deze reeks twaalf Belgische kunstenaars uit uiteenlopende disciplines. Elke aflevering brengt twee van hen samen, met bijzondere aandacht voor hun creatieve proces en persoonlijke manier van werken.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/hopen-op-de-goden/",
-   "beeld": "Film/Lijst/HODG_still.png",
-   "slug": null,
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/HODG_still.png",
+   "slug": null
   },
   {
    "nr": 27,
    "titel": "51N4E: Play for Real",
    "jaar": "2016",
-   "meta": "EXPOVIDEO · 5'09\"",
+   "meta": "Expovideo · 5'09\"",
    "tekst": "Een korte film over de TID Tower in Tirana, Albanië, gemaakt voor de presentatie van architectenbureau 51N4E op de Architectuurbiënnale van Venetië. De film verkent hoe samenwerking, vertrouwen en een open ontwerpproces tot onverwachte architecturale mogelijkheden kunnen leiden.",
    "eigen_pagina": false,
    "link": "https://www.vai.be/nieuws/51-n4-e-exhibits-play-for-real-a-presentation-about-the-tid-tower-at-the-venice-biennale",
-   "beeld": "Film/Lijst/51N4E_still.jpg",
-   "slug": null,
-   "soort": "expo"
+   "beeld": "update-16-12-26/Documentaire/Lijst/51N4E_still.jpg",
+   "slug": null
   },
   {
    "nr": 28,
    "titel": "Festivalkoorts",
    "jaar": "2016–2019",
-   "meta": "MUZIEKREEKS · VRT CANVAS · 4 SEIZOENEN",
+   "meta": "Muziekreeks · VRT Canvas · 4 seizoenen",
    "tekst": "Welke festivals en artiesten mag je niet missen? In Festivalkoorts blikken muzikanten en muziekkenners vooruit op het festivalseizoen. Ze stellen hun ideale festivalparcours samen en gidsen de kijker langs grote namen, verrassende ontdekkingen en uiteenlopende muziekgenres.",
    "eigen_pagina": false,
    "link": null,
-   "beeld": "Film/Lijst/Festivalkoorts_still.png",
-   "slug": null,
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/Festivalkoorts_still.png",
+   "slug": null
   },
   {
    "nr": 29,
    "titel": "Humo’s Rock Rally 1978–2016",
    "jaar": "2016",
-   "meta": "MUZIEKDOCUMENTAIRE · VRT CANVAS · I.S.M. STEFFEN VERPOORTEN · 50'10\"",
+   "meta": "Muziekdocumentaire · VRT Canvas · i.s.m. Steffen Verpoorten · 50'10\"",
    "tekst": "Naar aanleiding van de twintigste editie van Humo’s Rock Rally blikken vijf voormalige winnaars terug op hun deelname aan de legendarische muziekwedstrijd. Met Stijn Meuris, Joost Zweegers, Mauro Pawlowski, Bent Van Looy en Dave Martijn, aangevuld met uniek archiefmateriaal.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/humo-s-rock-rally-1978-2016/",
-   "beeld": "Film/Lijst/HRR_still.jpg",
-   "slug": null,
-   "soort": "documentaire"
+   "beeld": "update-16-12-26/Documentaire/Lijst/HRR_still.jpg",
+   "slug": null
   },
   {
    "nr": 30,
    "titel": "Reyers 2020",
    "jaar": "2015",
-   "meta": "DOCUMENTAIREREEKS · VRT CANVAS · 5 AFLEVERINGEN",
+   "meta": "Documentairereeks · VRT Canvas · 5 afleveringen",
    "tekst": "Vijf architectenteams dingen mee naar de opdracht voor het nieuwe VRT-gebouw aan de Reyerslaan in Brussel. De reeks volgt hen tijdens het ontwerpproces en verkent hoe het toekomstige omroepgebouw deel zal uitmaken van een grootschalige stadsvernieuwing.",
    "eigen_pagina": false,
    "link": "https://www.vlaamsbouwmeester.be/nl/nieuws/reyers-2020-vanaf-10-januari-2016-op-canvas",
-   "beeld": "Film/Lijst/Reyers2020_still.jpg",
-   "slug": null,
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/Reyers2020_still.jpg",
+   "slug": null
   },
   {
    "nr": 31,
    "titel": "Atelier De Stad",
    "jaar": "2014",
-   "meta": "DOCUMENTAIREREEKS · VRT CANVAS · EINDREDACTIE · 5 AFLEVERINGEN",
+   "meta": "Documentairereeks · VRT Canvas · Eindredactie · 5 afleveringen",
    "tekst": "Hoe maken we onze steden leefbaarder? Vijf documentaires volgen creatieve stadsateliers in Oostende, Kortrijk, Brussel, Gent en Hasselt-Genk. Bewoners, kunstenaars en ontwerpers experimenteren er met nieuwe ideeën rond publieke ruimte, duurzaamheid en samenleven.",
    "eigen_pagina": false,
    "link": "https://www.vlaamsbouwmeester.be/nl/nieuws/atelier-de-stad",
-   "beeld": "Film/Lijst/ADS_still.jpg",
-   "slug": null,
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/ADS_still.jpg",
+   "slug": null
   },
   {
    "nr": 32,
    "titel": "De Canvasconnectie",
    "jaar": "2011–2016",
-   "meta": "KUNSTREEKS · VRT CANVAS · EINDREDACTIE VANAF 2015 · 9 SEIZOENEN · 89 AFLEVERINGEN",
+   "meta": "Kunstreeks · VRT Canvas · Eindredactie vanaf 2015 · 9 seizoenen · 89 afleveringen",
    "tekst": "Een eigenzinnige kunstreeks waarin artiesten vanuit hun eigen werkplek vertellen over hun werk en dat van collega's. Uit een zorgvuldig samengesteld album kiezen ze wat hen boeit. Zo ontstaan onverwachte verbindingen tussen kunstenaars, disciplines en ideeën.",
    "eigen_pagina": true,
    "link": "https://www.vrt.be/vrtmax/a-z/de-canvasconnectie/",
-   "beeld": "Film/Lijst/DC_still.png",
-   "slug": "de-canvasconnectie",
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/DC_still.png",
+   "slug": "de-canvasconnectie"
   },
   {
    "nr": 33,
    "titel": "Vormgevers",
    "jaar": "2010",
-   "meta": "DOCUMENTAIREREEKS · VRT CANVAS · 8 AFLEVERINGEN",
+   "meta": "Documentairereeks · VRT Canvas · 8 afleveringen",
    "tekst": "Een achtdelige documentairereeks over Vlaamse ontwerpers, hun werk en hun creatieve proces. Een jaar lang volgen de camera’s uiteenlopende makers, van de eerste ideeën tot de realisatie van nieuw werk. Met onder anderen 51N4E, Sara De Bondt en Lowie Vermeersch.",
    "eigen_pagina": false,
    "link": "https://www.vai.be/nieuws/vormgevers-op-canvas-met-onder-meer-51n4e-en-vormgeefster-sara-de-bondt",
-   "beeld": "Film/Lijst/Vormgevers_still.jpg",
-   "slug": null,
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/Vormgevers_still.jpg",
+   "slug": null
   },
   {
    "nr": 34,
    "titel": "Weg Met De Soete",
    "jaar": "2008",
-   "meta": "DOCUMENTAIREREEKS · VRT CANVAS · 8 AFLEVERINGEN",
+   "meta": "Documentairereeks · VRT Canvas · 8 afleveringen",
    "tekst": "In acht afleveringen verkent Tomas De Soete evenveel steden, telkens aan de zijde van een lokale kunstenaar of creatieve professional. Van Marseille tot Casablanca ontdekt hij plekken en verhalen die buiten de klassieke toeristische routes vallen en het karakter van elke stad blootleggen.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtmax/a-z/weg-met-de-soete/",
-   "beeld": "Film/Lijst/WMDS_still.jpg",
-   "slug": null,
-   "soort": "reeks"
+   "beeld": "update-16-12-26/Documentaire/Lijst/WMDS_still.jpg",
+   "slug": null
   }
  ],
  "tekst": [
   {
    "titel": "Makers van Architectuurwijzer",
-   "meta": "ONLINE INTERVIEWREEKS · 2025–HEDEN",
+   "meta": "Online interviewreeks · 2025–2026",
    "tekst": [
     "Een tentoonstelling ontstaat nooit alleen. Achter de werking van de culturele organisatie Architectuurwijzer staat een netwerk van architecten, scenografen, grafisch ontwerpers, illustratoren, fotografen, onderzoekers en kunstenaars. Sinds 2025 brengt de interviewreeks Makers van Architectuurwijzer deze creatieve stemmen voor het voetlicht. Hun bijdrage gaat verder dan de uitvoering van een opdracht: ze bepalen mee hoe architectuur wordt verbeeld, geïnterpreteerd en toegankelijk gemaakt voor een breed publiek.",
     "De reeks begon met de makers van de tentoonstelling Hier wil ik wonen! Coöperatief woondromen in Vlaanderen, onder wie scenograaf Joris Kerremans, illustrator Hanne Van Gils, architect Stijn Baets, grafisch ontwerpduo Gestalte en kunstenaars Kasper Demeulemeester en Jakob Van den Broucke. Ook architect-kunstenaar Kristof Ribus en kunstenaars Malgorzata Maria Olchowska en Bing York Oh komen aan bod. Samen vertegenwoordigen ze uiteenlopende disciplines en benaderingen, van ruimtelijk ontwerp en grafische vormgeving tot illustratie en artistiek onderzoek.",
     "De interviews vertrekken vanuit de samenwerking met Architectuurwijzer, maar reiken veel verder. Ze volgen de persoonlijke parcoursen van de makers, onderzoeken hoe hun ideeën en werkwijzen ontstaan en gaan op zoek naar de invloeden, ontmoetingen en ervaringen die hun praktijk vormgeven. Zo groeit Makers van Architectuurwijzer uit tot een reeks persoonlijke portretten waarin niet alleen het resultaat, maar vooral ook het creatieve proces centraal staat."
    ],
    "info": [
-    [
-     "Rol",
-     "Interviewer en auteur"
-    ],
     [
      "Organisatie",
      "Architectuurwijzer"
@@ -1050,28 +1017,24 @@
     ]
    ],
    "slug": "makers-van-architectuurwijzer",
-   "header": "Tekst/Uitgelicht/Makers van Architectuurwijzer/MVA_header.jpg",
-   "lijst": "Tekst/Lijst/MVA_list.jpg",
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Makers van Architectuurwijzer/MVA_header.jpg",
    "links": [
     [
      "Lees een interview",
      "https://architectuurwijzer.be/makers-van-de-expo-joris-kerremans/"
     ]
-   ]
+   ],
+   "extra": []
   },
   {
    "titel": "Hier wil ik wonen! Coöperatief woondromen in Vlaanderen",
-   "meta": "TENTOONSTELLING · 2025",
+   "meta": "Tentoonstelling · 2025–2026",
    "tekst": [
     "Veel licht, lucht, groen en ruimte zijn woonkwaliteiten die Vlamingen doorgaans associëren met een huis op een eigen kavel. Met de reizende tentoonstelling Hier wil ik wonen! Coöperatief woondromen in Vlaanderen laat de culturele organisatie Architectuurwijzer zien dat ook appartementen deze kwaliteiten kunnen bieden. Aan de hand van inspirerende woonprojecten uit binnen- en buitenland maakt de expo bezoekers vertrouwd met coöperatief wonen, een woonvorm waarbij bewoners geen individuele eigenaar zijn van hun woning, maar aandeelhouder van een coöperatie die het gebouw bezit en beheert.",
     "Voor de tentoonstelling schreef ik in samenwerking met curator Peggy Totté de expoteksten, die bezoekers meenemen langs de geschiedenis, principes en mogelijkheden van coöperatief wonen. Van de eerste coöperaties en de Brusselse tuinwijken uit het interbellum tot hedendaagse woonprojecten in Zürich, München, Barcelona en Amsterdam. De teksten belichten niet alleen de organisatie en financiering van wooncoöperaties, maar vooral ook de architecturale kwaliteiten van hun projecten: slimme woningtypes, flexibele plattegronden, private buitenruimtes en collectieve voorzieningen.",
     "Daarnaast schreef ik twaalf tentoonstellingskrantjes over Vlaamse pioniersprojecten, waaronder Bellefleur in Gent, Moos°Herk in Hasselt, het Honkhuis in Leuven en het Abtshof in Gingelom. Elk krantje brengt de ontstaansgeschiedenis, ambities en architectuur van een woonproject in beeld. Samen met de expoteksten maken ze een complex onderwerp toegankelijk voor een breed publiek en tonen ze hoe coöperatief wonen ook in Vlaanderen nieuwe perspectieven kan openen."
    ],
    "info": [
-    [
-     "Rol",
-     "Expoteksten (met curator Peggy Totté) en twaalf tentoonstellingskrantjes"
-    ],
     [
      "Organisatie",
      "Architectuurwijzer"
@@ -1082,29 +1045,29 @@
     ]
    ],
    "slug": "hier-wil-ik-wonen",
-   "header": "Tekst/Uitgelicht/Hier wil ik wonen!/HWIW_header.jpg",
-   "lijst": "Tekst/Lijst/HWIW_list.jpg",
-   "extra": "Tekst/Uitgelicht/Hier wil ik wonen!/hierwilikwonen-191.jpg",
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Hier wil ik wonen!/HWIW_header.jpg",
    "links": [
     [
      "Over de tentoonstelling",
      "https://cooperatiefwonen.be/expo-hier-wil-ik-wonen-scharpoord/"
     ]
+   ],
+   "extra": [
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/Hier wil ik wonen!/hierwilikwonen-191.jpg",
+     ""
+    ]
    ]
   },
   {
    "titel": "Pionieren met wooncoöperaties. Hefbomen voor overheden",
-   "meta": "PUBLICATIE · 2025 · EINDREDACTIE",
+   "meta": "Publicatie · 2025",
    "tekst": [
     "De wooncoöperatie wint voorzichtig terrein in Vlaanderen als alternatief voor het klassieke huren en kopen. Bewoners worden aandeelhouder van een coöperatieve vennootschap die de woningen bezit, beheert en onderhoudt. Maar hoe kunnen overheden deze woonvorm ondersteunen? En welke voorwaarden zijn nodig om coöperatieve woonprojecten financieel en organisatorisch haalbaar te maken?",
     "De publicatie Pionieren met wooncoöperaties. Hefbomen voor overheden bundelt de inzichten uit een tweejarig leertraject in opdracht van de Vlaamse overheid. Aan de hand van vijf proeftuinen in Antwerpen, Gent, Lier, Kampenhout en Zedelgem onderzochten verschillende partners de mogelijkheden en knelpunten van coöperatief wonen. Daarbij kwamen zowel de maatschappelijke meerwaarde als de ruimtelijke, financiële en beleidsmatige uitdagingen aan bod.",
     "Het onderzoek identificeert drie belangrijke hefbomen voor overheden: toegang tot grond, een haalbare financieringsmix en de nodige expertise. De publicatie biedt daarmee concrete aanknopingspunten voor lokale besturen die coöperatieve woonprojecten willen stimuleren. Het boek verscheen in februari 2025 bij het agentschap Wonen in Vlaanderen en het Departement Omgeving."
    ],
    "info": [
-    [
-     "Rol",
-     "Eindredactie"
-    ],
     [
      "Opdrachtgevers",
      "Wonen in Vlaanderen en Departement Omgeving"
@@ -1115,24 +1078,24 @@
     ]
    ],
    "slug": "pionieren-met-wooncooperaties",
-   "header": "Tekst/Uitgelicht/Pionieren met wooncoöperaties/PMW_header.jpg",
-   "lijst": "Tekst/Lijst/PMW_list.jpg",
-   "extra": "Tekst/Uitgelicht/Pionieren met wooncoöperaties/PMW_cover.jpg",
-   "links": []
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Pionieren met wooncoöperaties/PMW_header.jpg",
+   "links": [],
+   "extra": [
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/Pionieren met wooncoöperaties/PMW_cover.jpg",
+     ""
+    ]
+   ]
   },
   {
    "titel": "Architectuurbiënnale Venetië 2025",
-   "meta": "JOURNALISTIEK · ARCHITECTURA · 2025",
+   "meta": "Journalistiek · Architectura · 2025",
    "tekst": [
     "In mei 2025 trok ik naar Venetië om verslag uit te brengen van de 19de Internationale Architectuurbiënnale. Onder de titel Intelligens. Natural. Artificial. Collective. onderzocht curator Carlo Ratti hoe architectuur kan inspelen op een wereld die ingrijpend verandert. De tentoonstelling bracht architecten, kunstenaars, wetenschappers en onderzoekers samen rond vragen over klimaatverandering, technologische innovatie en collectieve intelligentie.",
     "Mijn verslaggeving omvatte een reeks artikels over zowel Belgische als internationale bijdragen. Ik bezocht onder meer het Belgische paviljoen, waar landschapsarchitect Bas Smets en plantenneurobioloog Stefano Mancuso experimenteerden met planten die het binnenklimaat aansturen. Daarnaast schreef ik over de restauratie van de Finse en Deense paviljoens, de bijzondere scenografie van het Albanese paviljoen, de passieve koelingstechnieken van Bahrein en projecten waarin traditionele bouwkennis wordt gecombineerd met nieuwe technologieën.",
     "Naast de tentoonstellingen zelf interesseerden me vooral de ideeën en maatschappelijke vragen die erachter schuilgingen. Wat kunnen we leren van bestaande gebouwen en ambachtelijke technieken? Hoe maken we onze steden bestand tegen extreme hitte? En welke rol kan architectuur spelen in de zoektocht naar betaalbare woningen en een duurzamere leefomgeving? Door observaties ter plaatse te combineren met gesprekken en achtergrondonderzoek probeerde ik de relevantie van de getoonde projecten zichtbaar te maken, ook buiten de context van de Biënnale."
    ],
    "info": [
-    [
-     "Rol",
-     "Journalistieke verslaggeving"
-    ],
     [
      "Medium",
      "Architectura"
@@ -1143,28 +1106,24 @@
     ]
    ],
    "slug": "architectuurbiennale-venetie-2025",
-   "header": "Tekst/Uitgelicht/Architectuurbiënnale Venetië/ABV_header.jpg",
-   "lijst": "Tekst/Lijst/ABV_list.jpg",
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Architectuurbiënnale Venetië/ABV_header.jpg",
    "links": [
     [
      "Lees de artikels",
      "https://mform.architectura.be/v/mpf3um-yirub0-gaaru0"
     ]
-   ]
+   ],
+   "extra": []
   },
   {
    "titel": "Woonstudie Gent",
-   "meta": "PUBLICATIE · 2023 · AUTEUR SAMENVATTING",
+   "meta": "Publicatie · 2023",
    "tekst": [
     "Hoe kan Gent blijven groeien zonder dat wonen onbetaalbaar wordt? En welk soort woningen heeft de stad de komende jaren nodig? Met de Woonstudie Gent bracht de Stad Gent de uitdagingen op de woningmarkt in kaart. Het onderzoek analyseert de evolutie van de bevolking, de betaalbaarheid en kwaliteit van woningen en de verhouding tussen de toekomstige woonvraag en het beschikbare aanbod.",
     "De studie toont onder meer hoe stijgende woningprijzen en een tekort aan geschikte woningen jonge gezinnen uit de stad wegduwen. Ook de groeiende vraag naar studentenhuisvesting, de nood aan sociale woningen en de verduurzaming van het bestaande woningbestand komen aan bod. Op basis van uitgebreide cijferanalyses formuleert het onderzoek ambities en aanbevelingen voor het Gentse woonbeleid tot 2040.",
     "In onderaanneming van communicatiebureau bigtrees schreef ik een samenvattende brochure die de belangrijkste inzichten uit de woonstudie toegankelijk maakt voor een breder publiek. De uitdaging bestond erin om complexe analyses, grafieken en beleidsaanbevelingen te vertalen naar heldere teksten, zonder de nuances van het onderzoek te verliezen. De brochure brengt de verschillende woonuitdagingen samen en maakt duidelijk welke keuzes nodig zijn om Gent ook in de toekomst een leefbare en betaalbare woonstad te laten zijn."
    ],
    "info": [
-    [
-     "Rol",
-     "Auteur samenvattende brochure"
-    ],
     [
      "Opdrachtgever",
      "Stad Gent"
@@ -1179,19 +1138,23 @@
     ]
    ],
    "slug": "woonstudie-gent",
-   "header": "Tekst/Uitgelicht/Woonstudie Gent/WSG_header.png",
-   "lijst": "Tekst/Lijst/WSG_list.png",
-   "extra": "Tekst/Uitgelicht/Woonstudie Gent/WSG_cover.jpg",
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Woonstudie Gent/WSG_header.png",
    "links": [
     [
      "Naar de woonstudie",
      "https://stad.gent/nl/wonen-bouwen/huren-gent/woonstudie-gent"
     ]
+   ],
+   "extra": [
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/Woonstudie Gent/WSG_cover.jpg",
+     ""
+    ]
    ]
   },
   {
    "titel": "Weg met De Soete!",
-   "meta": "BOEK · 2008 · GHOSTWRITER",
+   "meta": "Boek · 2008",
    "tekst": [
     "In 2008 trok Tomas De Soete voor het Canvas-programma Weg met De Soete! naar acht steden: Marseille, Napels, Madrid, Istanbul, Berlijn, Kopenhagen, Londen en Casablanca. In elke stad liet hij zich enkele dagen en nachten op sleeptouw nemen door een bijzondere inwoner, van een techno-dj en een rockzanger tot een chef-kok en een filmmaakster. Geen klassieke citytrips langs bekende bezienswaardigheden, maar een kennismaking met de plekken, mensen en verhalen die je als toerist doorgaans niet ontdekt.",
     "Als researcher en redacteur van de televisiereeks was ik nauw betrokken bij de voorbereiding en de inhoud van het programma. Daarnaast kreeg ik de opdracht om het bijbehorende boek te schrijven: een persoonlijk reisdagboek vol indrukken, anekdotes, favoriete adressen en eigenzinnige observaties. Het resultaat was een alternatieve reisgids die niet alleen de steden, maar ook de leefwereld van Tomas en zijn lokale gidsen tot leven bracht.",
@@ -1199,33 +1162,29 @@
    ],
    "info": [
     [
-     "Rol",
-     "Ghostwriter; researcher en redacteur van de televisiereeks"
-    ],
-    [
      "Jaar",
      "2008"
     ]
    ],
    "slug": "weg-met-de-soete",
-   "header": "Tekst/Uitgelicht/Weg met De Soete/WMDS_header.jpg",
-   "lijst": "Tekst/Lijst/WMDS_list.jpg",
-   "extra": "Tekst/Uitgelicht/Weg met De Soete/WMDS_cover.jpeg",
-   "links": []
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Weg met De Soete/WMDS_header.jpg",
+   "links": [],
+   "extra": [
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/Weg met De Soete/WMDS_cover.jpeg",
+     ""
+    ]
+   ]
   },
   {
    "titel": "Zone 09 – Cultuur- en muziekjournalistiek",
-   "meta": "JOURNALISTIEK · 2005–2006",
+   "meta": "Journalistiek · 2005–2006",
    "tekst": [
     "In 2005 en 2006 werkte ik als freelance cultuur- en muziekjournalist voor Zone 09, een gratis wekelijks stadsmagazine van De Persgroep. Het blad bracht een overzicht van het culturele leven in Gent, met aandacht voor concerten, tentoonstellingen, theater, film en andere evenementen. Als journalist ging ik op zoek naar de mensen achter die activiteiten, van internationaal bekende muzikanten tot kunstenaars en organisatoren uit de Gentse cultuurwereld.",
     "Voor Zone 09 interviewde ik onder anderen Gabriel Rios, Helmut Lotti, Dirk Blanchart, Jody Stephens van de Amerikaanse cultgroep Big Star en Glen Hansard van The Frames. Ook de Gentse kunstscene kwam uitgebreid aan bod, met gesprekken met onder meer Philippe Van Cauteren, destijds de nieuwe artistiek directeur van het S.M.A.K., kunstenaar Rik Vermeersch en de artistieke coördinator van kunstencentrum Vooruit.",
     "Een bijzondere plaats in Zone 09 was weggelegd voor de columns van Luc De Vos. De frontman van Gorki schreef over Gent, het leven en alles wat daartussen lag, met een onnavolgbare mengeling van absurde humor, zelfspot en melancholie. Zijn teksten konden alle kanten uitgaan, maar waren altijd onmiskenbaar van hem. Ik las zijn columns met veel plezier en vond het een hele eer om met mijn artikels geregeld in hetzelfde magazine te staan als deze Gentse volksheld."
    ],
    "info": [
-    [
-     "Rol",
-     "Freelance cultuur- en muziekjournalist"
-    ],
     [
      "Medium",
      "Zone 09 (De Persgroep)"
@@ -1236,23 +1195,19 @@
     ]
    ],
    "slug": "zone-09",
-   "header": "Tekst/Uitgelicht/Zone 09/Zone09_header.jpeg",
-   "lijst": "Tekst/Lijst/Zone09_list.jpg",
-   "links": []
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Zone 09/Zone09_header.jpeg",
+   "links": [],
+   "extra": []
   },
   {
    "titel": "Attachment+ – Onzekerheid als rijkdom",
-   "meta": "PUBLICATIE · 2002 · COAUTEUR",
+   "meta": "Publicatie · 2002",
    "tekst": [
     "In 2002 was Brugge Culturele Hoofdstad van Europa. In dat kader vond de tentoonstelling Attachment+ – Onzekerheid als rijkdom plaats. Met werk van tientallen kunstenaars uit binnen- en buitenland, onder wie Panamarenko, Jef Geys, Guillaume Bijl, Leo Copers en Marijke van Warmerdam, bood de tentoonstelling een internationale kijk op de hedendaagse kunst. De werken waren afkomstig uit privécollecties en waren vaak nog niet eerder voor een breed publiek te zien geweest.",
     "Centraal stond de manier waarop kunstenaars omgaan met een wereld die voortdurend verandert. Thema’s als onzekerheid, transformatie, twijfel en vergankelijkheid kwamen aan bod in installaties, sculpturen, foto’s en videowerken. De bijbehorende publicatie ging verder dan een klassieke tentoonstellingscatalogus: naast de getoonde werken werden ook de kunstenaars en hun bredere oeuvre belicht.",
     "Voor mij heeft Attachment+ een bijzondere betekenis. Als pas afgestudeerde historicus was het mijn allereerste professionele werkervaring. Ik kwam meteen terecht in de wereld van de hedendaagse kunst en kreeg de kans om als coauteur een inhoudelijke bijdrage te leveren aan een omvangrijke publicatie voor een internationaal kunstproject. Het was een onverwachte en bijzonder boeiende kennismaking met een wereld die ook in mijn latere werk een belangrijke plaats zou blijven innemen."
    ],
    "info": [
-    [
-     "Rol",
-     "Coauteur"
-    ],
     [
      "Uitgever",
      "Lannoo"
@@ -1263,10 +1218,804 @@
     ]
    ],
    "slug": "attachment-plus",
-   "header": "Tekst/Uitgelicht/Attachment+/Attachment_header.jpg",
-   "lijst": "Tekst/Lijst/Attachment_lis.jpg",
-   "extra": "Tekst/Uitgelicht/Attachment+/Attachment_cover.jpeg",
-   "links": []
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/Attachment+/Attachment_header.jpg",
+   "links": [],
+   "extra": [
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/Attachment+/Attachment_cover.jpeg",
+     ""
+    ]
+   ]
+  },
+  {
+   "titel": "100 op 100 voor herbestemming",
+   "slug": "100-op-100-voor-herbestemming",
+   "meta": "LinkedIn-reeks · 2023–2025",
+   "tekst": [
+    "Persoonlijke bijdragen aan een collectieve LinkedIn-reeks over herbestemmingsprojecten in binnen- en buitenland. Van een watertoren en een voormalige chocoladefabriek tot een boorplatform als wandelpier."
+   ],
+   "info": [
+    [
+     "Medium",
+     "LinkedIn"
+    ],
+    [
+     "Periode",
+     "2023–2025"
+    ]
+   ],
+   "links": [],
+   "header": "update-16-12-26/Schrijfwerk/Uitgelicht/100 op 100 voor Herbestemming/100op100_header.jpg",
+   "extra": [
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/100 op 100 voor Herbestemming/20120619-191346-z887.jpg",
+     "Palais de Tokyo, Parijs"
+    ],
+    [
+     "update-16-12-26/Schrijfwerk/Uitgelicht/100 op 100 voor Herbestemming/tumblr_e70db1bf08df1f303d04c1f1200614ee_e0b5306a_640.jpg",
+     "Watertoren Moereels, Brasschaat"
+    ]
+   ]
+  }
+ ],
+ "schrijfwerk": [
+  {
+   "nr": 1,
+   "titel": "Makers van Architectuurwijzer",
+   "jaar": "2025–2026",
+   "medium": "Architectuurwijzer",
+   "tekst": "Reeks interviews met architecten, ontwerpers en kunstenaars over hun parcours, inspiratiebronnen en werkwijzen. De gesprekken leggen bloot welke persoonlijke drijfveren, fascinaties en overtuigingen hun ontwerppraktijk voeden.",
+   "slug": "makers-van-architectuurwijzer",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/MVA_list.jpg"
+  },
+  {
+   "nr": 2,
+   "titel": "Guy Mouton over ‘Talking Structures’: “De rode draad is de zoektocht naar verwondering”",
+   "jaar": "2026",
+   "medium": "Architectura",
+   "tekst": "Een uitgebreid gesprek over de wisselwerking tussen architectuur en stabiliteit. Van het uitkijkpunt Westerpunt in De Panne tot de transformatie van het gemeentehuis van Mortsel: hoe overstijgt een constructie haar louter technische functie?",
+   "slug": null,
+   "link": "https://architectura.be/nl/nieuws/interview-guy-mouton-over-talking-structures-de-rode-draad-is-de-zoektocht-naar-verwondering/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/GM_list.jpg"
+  },
+  {
+   "nr": 3,
+   "titel": "Samen koeler: hoe wooncoöperaties hitte collectief aanpakken",
+   "jaar": "2026",
+   "medium": "Coöperatiefwonen.be",
+   "tekst": "Hoe houden wooncoöperaties hun gebouwen en buitenruimtes koel tijdens hete zomers? De natuurlijk geventileerde patio van La Borda in Barcelona en de groene wijk Les Vergers bij Genève tonen hoe verkoeling een gedeelde verantwoordelijkheid kan worden.",
+   "slug": null,
+   "link": "https://cooperatiefwonen.be/2026/06/30/samen-koeler-hoe-wooncooperaties-hitte-collectief-aanpakken/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/LV_list.jpg"
+  },
+  {
+   "nr": 4,
+   "titel": "BINST ARCHITECTS verweeft stedelijke onderwijscampus en retailprogramma tot nieuw ensemble op de Meir",
+   "jaar": "2026",
+   "medium": "Architectura",
+   "tekst": "Interview met architect Thomas Cornelis over de nieuwe campus van de Karel de Grote Hogeschool. Hoe smeed je een voormalige telecomsite met gebouwen uit verschillende periodes om tot één samenhangend geheel?",
+   "slug": null,
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/KdG_list.jpg"
+  },
+  {
+   "nr": 5,
+   "titel": "Hier wil ik wonen!",
+   "jaar": "2025–2026",
+   "medium": "Architectuurwijzer",
+   "tekst": "Expoteksten en projectkrantjes voor een omvangrijke, reizende tentoonstelling over coöperatief wonen. Aan de hand van buitenlandse inspiratiebronnen en Vlaamse pioniersprojecten verkent de expo nieuwe perspectieven op betaalbaar en kwaliteitsvol wonen.",
+   "slug": "hier-wil-ik-wonen",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/HWIW_list.jpg"
+  },
+  {
+   "nr": 6,
+   "titel": "Duurzaam bouwen met lokale verankering",
+   "jaar": "2026",
+   "medium": "Bouwen aan Vlaanderen",
+   "tekst": "Reportage over sporthal Den Turfput in Zemst, ontworpen door czaar architecten en Studio Klein Brabant. Met aandacht voor duurzaam materiaalgebruik, de inpassing in het Leibeekpark en de verbinding tussen sport, natuur en cultuur.",
+   "slug": null,
+   "link": "https://bouwenaanvlaanderen.be/en/bouwprojecten/vlaams-brabant/duurzaam-bouwen-met-lokale-verankering/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/SDT_list.jpg"
+  },
+  {
+   "nr": 7,
+   "titel": "POLO.platform geeft Brusselse kanaalzone nieuwe woonlaag rond historische kanaalkranen",
+   "jaar": "2026",
+   "medium": "Architectura",
+   "tekst": "Interview met architect Mihalis Katopodis over het woonproject Koolmijnkaai in Molenbeek. Hoe integreer je twee beschermde kranen uit 1935 in een hedendaags woonproject met 71 appartementen, zonder dat ze louter decoratieve erfgoedobjecten worden?",
+   "slug": null,
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/POLO_list.jpg"
+  },
+  {
+   "nr": 8,
+   "titel": "Manchester: open cultureel stadslandschap in Brusselse Heyvaert-wijk",
+   "jaar": "2026",
+   "medium": "Architectura",
+   "tekst": "Transformatie van een voormalige suikerraffinaderij tot een culturele productiehub met ateliers, kunstenaarsresidenties en publieke ruimtes. Civic Architects en BC architects & studies breken het gesloten bouwblok open en maken van het industriële erfgoed een nieuwe ontmoetingsplek voor de buurt.",
+   "slug": null,
+   "link": "https://www.architectura.be/nl/nieuws/manchester-open-cultureel-stadslandschap-in-brusselse-heyvaert-wijk-civic-architects-plus-bc-architects-studies/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/BC_list.jpg"
+  },
+  {
+   "nr": 9,
+   "titel": "NoaArchitecten transformeert 800 jaar oude Duivelsteen tot dynamische jongerenplek",
+   "jaar": "2026",
+   "medium": "Architectura",
+   "tekst": "Hoe geef je een middeleeuws monument met een bewogen geschiedenis een nieuwe toekomst? Bij de herbestemming van een van de oudste gebouwen van Gent verzoent NoaArchitecten respect voor de historische gelaagdheid met hedendaagse architecturale ingrepen.",
+   "slug": null,
+   "link": "https://architectura.be/nl/nieuws/noaarchitecten-transformeert-800-jaar-oude-duivelsteen-tot-dynamische-jongerenplek/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Broei_list.jpg"
+  },
+  {
+   "nr": 10,
+   "titel": "Architectuurbiënnale Venetië 2025",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Een reeks journalistieke artikels over de 19de editie van de Biennale Architettura. Van planten die het binnenklimaat regelen in het Belgische paviljoen tot de Deense bijdrage, waar de renovatie van het gebouw zelf de tentoonstelling vormde.",
+   "slug": "architectuurbiennale-venetie-2025",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/ABV_list.jpg"
+  },
+  {
+   "nr": 11,
+   "titel": "Luc Roegiers (ROOILIJN) – “We moeten leren genoegen nemen met genoeg”",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Interview met architect Luc Roegiers over zijn visie op architectuur en de grenzen aan groei. Van het circulaire renovatieproject VONK tot cohousingproject De Living: hoe kunnen architecten bijdragen aan een bouwcultuur die minder draait om ‘steeds meer’?",
+   "slug": null,
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/ROOILIJN_list.jpg"
+  },
+  {
+   "nr": 12,
+   "titel": "100 op 100 voor herbestemming",
+   "jaar": "2023–2025",
+   "medium": "LinkedIn",
+   "tekst": "Persoonlijke bijdragen aan een collectieve LinkedIn-reeks over herbestemmingsprojecten in binnen- en buitenland. Van een watertoren en een voormalige chocoladefabriek tot een boorplatform als wandelpier.",
+   "slug": "100-op-100-voor-herbestemming",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/100op100_list.jpg"
+  },
+  {
+   "nr": 13,
+   "titel": "Het coöperatieve woonmodel als motor voor de transformatie van verkavelingswijken",
+   "jaar": "2025",
+   "medium": "Coöperatiefwonen.be",
+   "tekst": "Kan een coöperatief eigendomsmodel helpen om de klassieke suburbane woonomgeving te verdichten en tegelijk nieuwe kansen te creëren voor betaalbaar wonen en gedeeld ruimtegebruik? Een verkenning van de mogelijkheden naar aanleiding van het leertraject Verkavelingswijken in transformatie.",
+   "slug": null,
+   "link": "https://cooperatiefwonen.be/2025/11/19/het-cooperatieve-woonmodel-als-motor-voor-de-transformatie-van-verkavelingswijken/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Rigaud_list.jpg"
+  },
+  {
+   "nr": 14,
+   "titel": "Bovenbouw en David Kohn herbestemmen begijnhof van Hasselt tot nieuwe thuis voor Faculteit Architectuur",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Projectartikel over de transformatie van een achttiende-eeuws erfgoedensemble tot een hedendaagse leeromgeving. Van een spiegelvijver op de plek van de verdwenen kerk tot een nieuwe panoramische toren: het ontwerp wisselt subtiele ingrepen af met opvallende toevoegingen.",
+   "slug": null,
+   "link": "https://architectura.be/nl/nieuws/bovenbouw-en-david-kohn-herbestemmen-begijnhof-van-hasselt-tot-nieuwe-thuis-voor-faculteit-architectuur/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/BH_list.jpg"
+  },
+  {
+   "nr": 15,
+   "titel": "Pionieren met wooncoöperaties",
+   "jaar": "2025",
+   "medium": "Publicatie",
+   "tekst": "Eindredactie van een publicatie over vijf Vlaamse proeftuinen voor coöperatief wonen. Welke mogelijkheden hebben lokale overheden om wooncoöperaties te ondersteunen, en waar botsen ze op grenzen?",
+   "slug": "pionieren-met-wooncooperaties",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/PMW_list.jpg"
+  },
+  {
+   "nr": 16,
+   "titel": "Focus op VDS 103 van OUEST architecture: laureaat van RENOLAB.B",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Interview met architect Jan Haerens over de transformatie van een voormalige schrijnwerkerij in Sint-Gillis tot zijn eigen woning. Binnen de bestaande bakstenen structuur bouwde hij een nieuw houten huis, waarin hij experimenteert met licht, ruimte en materiaalgebruik.",
+   "slug": null,
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Ouest_list.jpg"
+  },
+  {
+   "nr": 17,
+   "titel": "Brutalistisch dienstencentrum in Gentbrugge krijgt tweede leven als multifunctioneel stadsgebouw De Felix",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Hoe transformeer je een betonnen gebouw uit de jaren zeventig tot een levendige plek waar een bibliotheek, scholen, stadsdiensten en een politiekantoor samenkomen? Reportage op basis van een plaatsbezoek en gesprek met architect Bram Aerts van ATAMA.",
+   "slug": null,
+   "link": "https://www.architectura.be/nl/nieuws/brutalistisch-dienstencentrum-in-gentbrugge-krijgt-tweede-leven-als-multifunctioneel-stadsgebouw-de-felix-atama/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Felix_list.jpg"
+  },
+  {
+   "nr": 18,
+   "titel": "Studio Lauka, agmen en Lokus Landscape vervolledigen Brusselse tuinwijk La Cité Moderne met sporthal en buurtcentrum",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Projectartikel over de voltooiing van een bijna honderd jaar oud stedenbouwkundig plan van Victor Bourgeois. Hoe kunnen nieuwe publieke voorzieningen de oorspronkelijke modernistische visie versterken en tegelijk een hedendaagse ontmoetingsplek voor de buurt creëren?",
+   "slug": null,
+   "link": "https://www.architectura.be/nl/nieuws/studio-lauka-agmen-en-lokus-landscape-vervolledigen-brusselse-tuinwijk-la-cite-moderne-met-sporthal-en-buurtcentrum/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/LCM_list.jpg"
+  },
+  {
+   "nr": 19,
+   "titel": "KRAS architecten transformeert kliniekgebouw in Gentbrugge tot slimme hub voor zorginnovatie",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "De bovenste vijf verdiepingen van een voormalig ziekenhuisgebouw uit de jaren zeventig krijgen een nieuwe bestemming als hub voor zorginnovatie, met behoud van de ruwe betonstructuur maar met een vernieuwde gevel. Reportage op basis van een plaatsbezoek en gesprek met architect Bart Willemijns.",
+   "slug": null,
+   "link": "https://www.architectura.be/nl/nieuws/kras-architecten-transformeert-kliniekgebouw-in-gentbrugge-tot-slimme-hub-voor-zorginnovatie/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/WTH_list.jpg"
+  },
+  {
+   "nr": 20,
+   "titel": "Sociaal huisvestingsproject Rustenhove verbindt compacte ouderenwoningen met collectieve tuin",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Zeven verouderde rijwoningen in Ieper maakten plaats voor twaalf nieuwe woningen voor ouderen. Platform architectuur verbindt de vier woonvolumes met een verhoogde galerij rond een gedeelde binnentuin, die ruimte biedt voor ‘het kleine ontmoeten’.",
+   "slug": null,
+   "link": "https://architectura.be/nl/nieuws/sociaal-huisvestingsproject-rustenhove-verbindt-compacte-ouderenwoningen-met-collectieve-tuin-platform-architectuur/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Rustenhove_list.jpg"
+  },
+  {
+   "nr": 21,
+   "titel": "Studiobont Architecten en aAD ontwerpen met Waterkant nieuwe hotspot aan Gentse Blaarmeersen",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Projectartikel over een energieneutraal houten paviljoen met drie vleugels, een ruim terras en een vernieuwde speeltuin. De cafetaria opent zich naar het water, terwijl een inclusief speelplein met verschillende speeleilanden de verbinding met het omliggende landschap versterkt.",
+   "slug": null,
+   "link": "https://www.architectura.be/nl/nieuws/studiobont-architecten-en-aad-ontwerpen-met-waterkant-nieuwe-hotspot-aan-gentse-blaarmeersen/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Waterkant_list.jpg"
+  },
+  {
+   "nr": 22,
+   "titel": "Architectenbureau Karbon’ voorziet grootste Brusselse woontoren van nieuwe ‘geweven’ gebouwschil",
+   "jaar": "2025",
+   "medium": "Architectura",
+   "tekst": "Projectartikel over de renovatie van Tour Goujons in Anderlecht, een sociale woontoren met 378 appartementen. De nieuwe betonnen balkons verbeteren het wooncomfort en geven het gebouw een uitgesproken ritme.",
+   "slug": null,
+   "link": "https://architectura.be/nl/nieuws/architectenbureau-karbon-voorziet-grootste-brusselse-woontoren-van-nieuwe-geweven-gebouwschil/",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/TG_list.jpg"
+  },
+  {
+   "nr": 23,
+   "titel": "Woonstudie Gent",
+   "jaar": "2023",
+   "medium": "Stad Gent",
+   "tekst": "Toegankelijke brochure die de belangrijkste inzichten en aanbevelingen uit een omvangrijke studie over de Gentse woningmarkt samenvat. Hoe kan de stad blijven groeien zonder dat wonen onbetaalbaar wordt?",
+   "slug": "woonstudie-gent",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/WSG_list.png"
+  },
+  {
+   "nr": 24,
+   "titel": "Verharde school- en kerksite wordt groene woonplek die zich opent naar de buurt",
+   "jaar": "2023",
+   "medium": "NAV Magazine",
+   "tekst": "Reportage over het cohousingproject Tuin van Padua in Gentbrugge, waar BAST architects & engineers een voormalige schoolsite transformeerde tot een nieuwe woonplek. Van een kerk als gemeenschappelijke woonkamer tot culturele activiteiten voor de buurt: delen staat centraal.",
+   "slug": null,
+   "link": "https://omgeving.vlaanderen.be/sites/default/files/2023-12/Tuin%20van%20Padua.pdf",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/TVP_list.jpg"
+  },
+  {
+   "nr": 25,
+   "titel": "Sven Grooten (B-architecten) over Enzo Mari",
+   "jaar": "2023",
+   "medium": "Architectura",
+   "tekst": "Interview met architect Sven Grooten van B-architecten over de Italiaanse ontwerper Enzo Mari, zijn eigenzinnige ideeën en kritische houding tegenover de ontwerpwereld. Van zelfbouwmeubels tot de vrijheid om ontwerpen naar eigen hand te zetten: wat kunnen architecten vandaag nog van Mari leren?",
+   "slug": null,
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/EM_list.jpg"
+  },
+  {
+   "nr": 26,
+   "titel": "Onbemind hoekpand wordt lichtrijke woon-werkplek met dakserre",
+   "jaar": "2023",
+   "medium": "Dimension",
+   "tekst": "Hoe combineer je op een voetafdruk van amper 21 vierkante meter een architectenbureau, een woning én een dakserre als groene long? Reportage op basis van interviews met de ontwerpers van Studio HAAN en de stabiliteitsingenieur over de transformatie van een Gents hoekpand.",
+   "slug": null,
+   "link": "https://www.dimension.be/nl/artikels/item/691/onbemind-hoekpand-wordt-lichtrijke-woon-werkplek-met-dakserre",
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/SH_list.jpg"
+  },
+  {
+   "nr": 27,
+   "titel": "Weg met De Soete!",
+   "jaar": "2008",
+   "medium": "Boek",
+   "tekst": "Acht steden, evenveel bijzondere ontmoetingen en een reisdagboek dat vooral geen klassieke stadsgids wil zijn. Ghostwriting van het reisboek bij de gelijknamige Canvas-reeks, volledig in de stem van Tomas De Soete.",
+   "slug": "weg-met-de-soete",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/WMDS_list.jpg"
+  },
+  {
+   "nr": 28,
+   "titel": "Zone 09",
+   "jaar": "2005–2006",
+   "medium": "De Persgroep",
+   "tekst": "Interviews met internationale muzikanten, kunstenaars en sleutelfiguren uit de Gentse cultuurwereld voor het stadsmagazine van De Persgroep. Van Gabriel Rios en Glen Hansard tot Big Star-legende Jody Stephens, telkens met aandacht voor de mens achter het werk.",
+   "slug": "zone-09",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Zone09_list.jpg"
+  },
+  {
+   "nr": 29,
+   "titel": "Attachment+ | Onzekerheid als rijkdom",
+   "jaar": "2002",
+   "medium": "Tentoonstellingscatalogus",
+   "tekst": "Bijdragen als coauteur aan de catalogus van de internationale kunsttentoonstelling tijdens Brugge 2002. Een eerste professionele schrijfopdracht als pas afgestudeerd historicus, op het raakvlak van kunst, cultuur en journalistiek.",
+   "slug": "attachment-plus",
+   "link": null,
+   "beeld": "update-16-12-26/Schrijfwerk/Lijst/Attachment_list.jpg"
+  }
+ ],
+ "moderatie": [
+  {
+   "titel": "De architect als landschapsmaker",
+   "jaar": "2026",
+   "meta": "Orde van Architecten – Vlaamse Raad · Panelgesprek · Futurebuild Belgium, Brussels Expo",
+   "tekst": "Waar stopt architectuur en waar begint landschap? Die vraag stond centraal tijdens een panelgesprek op Futurebuild Belgium in Brussels Expo, georganiseerd door de Vlaamse Raad van de Orde van Architecten. Evert De Baere (Stramien) en Joep Verheijen (a2o architecten) gingen in gesprek over de groeiende verantwoordelijkheid van architecten voor de ruimte tussen en rond gebouwen. Aan de hand van projecten zoals de herinrichting van een spoorwegomgeving in Sint-Niklaas en het Fruitspoor in Borgloon verkenden ze de wisselwerking tussen architectuur, infrastructuur en ecologie. Ook de samenwerking met landschapsarchitecten, klimaatadaptatie en de noodzaak om verder te kijken dan de grenzen van een bouwperceel kwamen aan bod.",
+   "beeld": "update-16-12-26/Moderatie/Landschapsmaker_mod.jpg",
+   "link": "https://architectura.be/nl/nieuws/panelgesprek-het-landschap-is-steeds-het-canvas/"
+  },
+  {
+   "titel": "Net zero bouwen: hoe maken we het werkbaar en betaalbaar?",
+   "jaar": "2025",
+   "meta": "Orde van Architecten – Vlaamse Raad · Panelgesprek · Architect@Work, Kortrijk Xpo",
+   "tekst": "Net zero bouwen is een belangrijke ambitie voor de bouwsector, maar wat betekent het precies en hoe maken we het haalbaar en betaalbaar? Tijdens Architect@Work in Kortrijk gingen Lode Lefevre (VK Architects & Engineers), Els Vandenberghe (Pixii) en Iwein Meyskens (Archipelago Architects) hierover in gesprek. Daarbij werd niet alleen gekeken naar de CO₂-uitstoot van gebouwen, maar ook naar materiaalgebruik, circulariteit, comfort en de rol van de opdrachtgever. Een belangrijk aandachtspunt was de verschuiving van efficiëntie naar sufficiëntie: hoe kunnen we minder bouwen, bestaande gebouwen beter benutten en bewuster omgaan met onze ruimtebehoeften? Ook de nood aan samenwerking tussen architecten, ingenieurs en andere bouwpartners kwam uitgebreid aan bod.",
+   "beeld": "update-16-12-26/Moderatie/NZB_mod.jpg",
+   "link": "https://www.architect.be/nieuws/net-zero-bouwen-hoe-maken-we-het-werkbaar-en-betaalbaar"
+  },
+  {
+   "titel": "RECAST – Unlocking hidden value: the future of our existing building stock",
+   "jaar": "2025",
+   "meta": "RECAST · Panelgesprek · TRACK, Brussel",
+   "tekst": "Op 26 maart 2025 lanceerden architectenbureau 51N4E en ingenieursbureau M-gineers in TRACK, het voormalige treinmuseum in Brussel-Noord, hun gezamenlijke platform RECAST. Dat wil duurzame renovaties versnellen door architectuur, techniek en strategie vanaf het begin samen te brengen. De lancering werd afgesloten met een panelgesprek onder de titel Unlocking hidden value: the future of our existing building stock. Dorien Fierens (Alides, YUB – UPSI-BVS), Dirk Saelens (KU Leuven) en Bart Herroelen (Vanhout) gingen in op de kansen en uitdagingen van grootschalige renovaties. Hoe kunnen we het verborgen potentieel van bestaande gebouwen benutten, en welke nieuwe vormen van samenwerking zijn daarvoor nodig?",
+   "beeld": "update-16-12-26/Moderatie/RECAST_mod.jpg",
+   "link": "https://www.architectura.be/nl/nieuws/51n4e-en-m-gineers-lanceren-met-recast-gedeeld-platform-voor-geintegreerde-en-duurzame-renovatie/"
+  },
+  {
+   "titel": "BINST:UNTITLED",
+   "jaar": "2024–2025",
+   "meta": "Architectura · Podcastreeks",
+   "tekst": "Naar aanleiding van het vijftigjarige bestaan van BINST ARCHITECTS verscheen UNTITLED, een monumentaal boek van 1.376 pagina’s waarin het architectenbureau zijn oeuvre en ontwerpvisie onder de loep neemt. De gelijknamige podcastreeks wijdt aan elk van de acht hoofdstukken een aflevering, waarin de visie van BINST ARCHITECTS wordt geconfronteerd met die van externe gasten. Onder anderen Luc Binst, Luc Deleu, Klaas Goris, Sara Vermeulen, Sunita Van Heers, Luk Lambrecht, Filip Canfyn, Guy Mouton, Peter Vermeulen en Maarten Van Acker schuiven aan voor gesprekken over architectuur, stedenbouw, erfgoed en ontwerp.",
+   "beeld": "update-16-12-26/Moderatie/UNTITLED_mod.jpg",
+   "link": "https://architectura.be/nl/podcasts/untitled-binst-architects-level-of-detail/"
+  },
+  {
+   "titel": "Retrofit: de toekomst van duurzaam bouwen",
+   "jaar": "2024",
+   "meta": "Orde van Architecten – Vlaamse Raad · Panelgesprek · Architect@Work, Brussel",
+   "tekst": "Hoe kunnen we bestaande gebouwen een nieuwe toekomst geven zonder ze onnodig af te breken? Die vraag stond centraal tijdens een panelgesprek op Architect@Work in Brussel, georganiseerd door de Vlaamse Raad van de Orde van Architecten. Willem Hubrechts (51N4E), Sara Vermeulen (Agentschap Onroerend Erfgoed), Hanne De Vos (B-architecten) en Frederique Hermans (a2o Architecten) gingen in op de mogelijkheden en uitdagingen van retrofit: het verlengen van de levensduur van gebouwen door gerichte ingrepen. Van de waarde van bestaande constructies en de rol van de architect tot de impact van regelgeving, circulair bouwen en de nood aan een mentaliteitswijziging in de bouwsector.",
+   "beeld": "update-16-12-26/Moderatie/Retrofit_mod.jpg",
+   "link": "https://www.architect.be/nieuws/retrofit-de-toekomst-van-duurzaam-bouwen"
+  },
+  {
+   "titel": "Shaping SILT: een nieuw landmark voor de Belgische kust",
+   "jaar": "2024",
+   "meta": "Architectura · Podcast",
+   "tekst": "Met SILT kreeg Middelkerke in 2024 een nieuw architecturaal herkenningspunt aan zee. Het multifunctionele evenementengebouw, ontworpen door ZJA en DELVA in samenwerking met onder meer OZ en Bureau Bouwtechniek, gaat op in een nieuw duinlandschap dat kustverdediging, publieke ruimte en recreatie met elkaar verbindt. In deze podcast komen vijf sleutelfiguren achter het project aan het woord, onder wie landschapsarchitect Steven Delva (DELVA), architect Reinald Top (ZJA) en burgemeester Jean-Marie Dedecker. Ook Guy De Meyer (Democo) en Steven Maeyaert (Furnibo) schuiven aan. Samen belichten ze de ontwerpkeuzes, de technische en organisatorische uitdagingen en de betekenis van SILT voor de toekomst van Middelkerke.",
+   "beeld": "update-16-12-26/Moderatie/SILT_mod.jpg",
+   "link": "https://architectura.be/nl/podcasts/shaping-silt-een-nieuw-landmark-voor-de-belgische-kust/"
+  }
+ ],
+ "nieuws": [
+  {
+   "datum": "2026-11-28",
+   "titel": "Derde editie van Hier wil ik wonen! in Knokke-Heist",
+   "tekst": "Na C-mine in Genk en STAM in Gent opende de tentoonstelling Hier wil ik wonen! van Architectuurwijzer in CC Scharpoord in Knokke-Heist. Speciaal voor deze editie maakten we een geactualiseerde versie van de expovideo over het lokale coöperatieve woonproject De Pionier. Een tweede video, geprojecteerd op groot scherm, verweeft beelden van de maquette met die van de toekomstige bouwlocatie. In één minuut, zonder tekst of muziek, maken we zichtbaar hoe het ontwerp inspeelt op de schaal en typologie van de omliggende bebouwing.",
+   "info": "28 november 2026 – 3 januari 2027 · CC Scharpoord, Knokke-Heist · Gratis toegang",
+   "links": [
+    [
+     "Meer over het project",
+     "schrijfwerk/hier-wil-ik-wonen/"
+    ],
+    [
+     "Meer over de tentoonstelling",
+     "https://cooperatiefwonen.be/expo-hier-wil-ik-wonen-scharpoord/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-11-28",
+   "titel": "Minidocumentaire Unlock the Housing Stock gaat op 9 december in première in Stadsform",
+   "tekst": "Hoe kunnen we extra woongelegenheid creëren zonder bijkomend te bouwen? Die vraag stond afgelopen september centraal tijdens de summerschool Unlock the Housing Stock in Nijlen. De minidocumentaire die ik samen met Michael Lombarts maakte, gaat op 9 december in première in Stadsform in Antwerpen. Die avond worden ook de resultaten van het ontwerpend onderzoek voorgesteld en presenteert Julie Mabilde haar boek Ode aan de rijwoning.",
+   "info": "Woensdag 9 december 2026 om 19.30 uur · Stadsform, Stadswaag 6, Antwerpen",
+   "links": [
+    [
+     "Meer over het project",
+     "https://architectuurwijzer.be/unlock-the-housing-stock/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-11-18",
+   "titel": "Heilige Huisjes? in Zwitserland",
+   "tekst": "Na het Architecture Film Festival Rotterdam is Heilige Huisjes? onder de internationale titel Transforming Suburbia op 25 november te zien in het Architekturforum im Touringhaus in het Zwitserse Solothurn. De documentaire vormt er de inleiding op een gesprek met architecte en docente Friederike Kluge over de kansen en uitdagingen van het transformeren en verdichten van bestaande woonwijken.",
+   "info": "Woensdag 25 november 2026 om 19.30 uur · Touringhaus, Bielstrasse 109a, Solothurn",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/heilige-huisjes/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-11-03",
+   "titel": "A Gentle Pressure op UrbanEye in Boekarest",
+   "tekst": "Na een eerste Roemeense vertoning in april op het UrbanEye Film Festival in Cluj is A Gentle Pressure op 8 november ook te zien op de editie van het festival in Boekarest. De documentaire over het architecturale experiment van A.J. Lode Janssens wordt er vertoond in combinatie met Prickly Mountain and My Design/Build Life, een film die eveneens experimentele woonarchitectuur belicht.",
+   "info": "Zondag 8 november 2026 · Cinema Elvire Popesco, Boekarest, Roemenië",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/leven-in-een-ballon/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-10-10",
+   "titel": "Walter Leblanc: gedreven door licht in CINEMATEK",
+   "tekst": "De documentaire Walter Leblanc: gedreven door licht is op 17 oktober te zien in CINEMATEK in Brussel. Dit jaar is het veertig jaar geleden dat de Belgische kunstenaar overleed. De vertoning wordt voorafgegaan door een gesprek met Eva Wittocx (M Leuven) en kunsthistoricus Johan Pas, in samenwerking met de Stichting Walter & Nicole Leblanc, die ook de documentaire produceerde.",
+   "info": "Zaterdag 17 oktober 2026 om 17 uur · CINEMATEK, Brussel",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/walter-leblanc/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-10-01",
+   "titel": "Houses for the Common Good bij WORKROOM",
+   "tekst": "Hoe kunnen we onze maatschappelijke infrastructuur beter afstemmen op de veranderende behoeften van de samenleving? Die vraag staat centraal in de derde editie van de open workroom, die op 1 oktober de deuren opende in Brussel. Samen met Michael Lombarts maakte ik voor deze tentoonstelling vijf korte documentaires over inspirerende praktijkvoorbeelden: De Boomgaard, Molenwest, Globe Aroma, de Heilig Kruiskerk in Boekhoute en de patrimoniumscan van de dorpskern van Aartselaar. De films vormen mee het vertrekpunt voor een programma van workshops en publieke gesprekken over de toekomst van onze maatschappelijke infrastructuur.",
+   "info": "1 oktober 2026 – 31 maart 2027 · WORKROOM, Pachecolaan 34, Brussel · Elke donderdag van 10 tot 18 uur · Gratis toegang",
+   "links": [
+    [
+     "Meer over de films",
+     "documentaire/houses-for-the-common-good/"
+    ],
+    [
+     "Meer over de tentoonstelling en het programma",
+     "https://www.workroom.org/nl/projects/6197/open-workroom-huizen-van-gemeengoed"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-09-29",
+   "titel": "Wereldpremière Possible Futures op AFFR",
+   "tekst": "Hoe kan ontwerpend onderzoek bijdragen aan de grote ruimtelijke opgaven in Nederland? In opdracht van de Actieagenda Ruimtelijk Ontwerp (ARO) van de Nederlandse rijksoverheid maakte ik een documentaire die vijf onderzoeksteams van ontwerpers en wetenschappers volgt. Aan de hand van uiteenlopende thema’s, van water en bodem tot wonen, werken en bereikbaarheid, brengt de film in beeld hoe ontwerpend onderzoek mogelijke toekomsten zichtbaar en bespreekbaar maakt. Op 9 oktober beleeft Ontwerpen aan onze toekomst onder de internationale titel Possible Futures: Designing Tomorrow in the Netherlands zijn wereldpremière op het Architecture Film Festival Rotterdam (AFFR). De documentaire wordt vertoond in combinatie met Ruimte maken, een film in opdracht van het Stimuleringsfonds Creatieve Industrie.",
+   "info": "Vrijdag 9 oktober 2026 om 15 uur · Architecture Film Festival Rotterdam",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/ontwerpen-aan-onze-toekomst/"
+    ],
+    [
+     "Meer over de documentaires",
+     "https://www.ruimtelijkeordening.nl/actueel/nieuws/2026/09/29/bekijk-deze-2-documentaires-over-ontwerpend-onderzoek"
+    ],
+    [
+     "Meer over de vertoning op AFFR",
+     "https://www.affr.nl/en/film/possible-futures-designing-tomorrow-in-the-netherlands-2/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-09-17",
+   "titel": "Transforming Suburbia, Possible Futures en ARK op AFFR 2026",
+   "tekst": "Op een voetbalveld is het me nooit gelukt om drie keer te scoren in één match. Maar op het Architecture Film Festival Rotterdam (AFFR), het grootste architectuurfilmfestival ter wereld, is mijn eerste hattrick straks een feit: drie documentaires die ik de voorbije jaren maakte, zijn geselecteerd voor de komende editie. Transforming Suburbia (Heilige Huisjes?) is te zien op 8 oktober, Possible Futures (Ontwerpen aan onze toekomst) beleeft er op 9 oktober zijn wereldpremière en ARK staat op 10 oktober op het programma. Na de eerdere selecties van Plannen voor de toekomst (2021) en Leven in een ballon (2022) wordt het een fijn weerzien met het festival.",
+   "info": "8–10 oktober 2026 · Architecture Film Festival Rotterdam",
+   "links": [
+    [
+     "Heilige Huisjes?",
+     "documentaire/heilige-huisjes/"
+    ],
+    [
+     "Ontwerpen aan onze toekomst",
+     "documentaire/ontwerpen-aan-onze-toekomst/"
+    ],
+    [
+     "ARK",
+     "documentaire/ark/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-04-20",
+   "titel": "A Gentle Pressure op UrbanEye in Cluj",
+   "tekst": "Leven in een ballon, de documentaire die ik samen met Michael Lombarts en Steffen Verpoorten maakte, is op 24 april onder de internationale titel A Gentle Pressure te zien op het UrbanEye Film Festival in het Roemeense Cluj. De film portretteert de Belgische architect A.J. Lode Janssens, die eind jaren zestig experimenteerde met een opblaasbare woning voor zijn gezin. De documentaire wordt vertoond in combinatie met Lost Silverfish of Berlin.",
+   "info": "Vrijdag 24 april 2026 · Cinema ARTA, Cluj-Napoca, Roemenië",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/leven-in-een-ballon/"
+    ],
+    [
+     "Meer over de vertoning op UrbanEye",
+     "https://urbaneye.ro/en/films/a-gentle-pressure/"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-01-29",
+   "titel": "De architect als landschapsmaker: panelgesprek op Futurebuild",
+   "tekst": "Waar stopt architectuur en waar begint landschap? Over die vraag ging ik gisteren op Futurebuild in Brussels Expo in gesprek met Evert De Baere (Stramien) en Joep Verheijen (a2o architecten), op uitnodiging van de Orde van Architecten – Vlaamse Raad. Aan de hand van concrete projecten, waaronder de herinrichting van de omgeving van een spoorwegbrug in Sint-Niklaas en het Fruitspoor in Borgloon, verkenden we de landschappelijke verantwoordelijkheid van de architect, de samenwerking tussen architecten en landschapsontwerpers en de rol van ruimtelijk ontwerp in klimaatadaptatie.",
+   "info": "",
+   "links": [
+    [
+     "Meer over het panelgesprek",
+     "moderatie/"
+    ],
+    [
+     "Verslag bij de Orde van Architecten",
+     "https://www.architect.be/nieuws/de-architect-als-landschapsmaker-panelgesprek-futurebuild"
+    ]
+   ]
+  },
+  {
+   "datum": "2026-01-13",
+   "titel": "Walter Leblanc: gedreven door licht op VRT Canvas",
+   "tekst": "Op 14 januari is het exact veertig jaar geleden dat Walter Leblanc overleed. Naar aanleiding daarvan zendt VRT Canvas de documentaire uit die ik maakte over deze eigenzinnige vertegenwoordiger van de Belgische naoorlogse avant-garde. Aan de hand van archiefmateriaal en gesprekken met familieleden, kunstkenners en kunstenaars, onder wie Luc Tuymans, Eva Wittocx en Johan Pas, brengt de film het artistieke parcours in beeld van een kunstenaar die met licht, ruimte en beweging de grenzen van de schilderkunst verkende. Vanaf 14 januari is de documentaire ook te bekijken op VRT MAX.",
+   "info": "Woensdag 14 januari 2026 · VRT Canvas · Tot 4 januari 2027 beschikbaar op VRT MAX",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/walter-leblanc/"
+    ],
+    [
+     "Bekijk de documentaire op VRT MAX",
+     "https://www.vrt.be/vrtmax/a-z/walter-leblanc--gedreven-door-licht/"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-11-18",
+   "titel": "Documentaire Heilige Huisjes? in première in Gent",
+   "tekst": "Gisteren ging de documentaire Heilige Huisjes? in première voor 185 aanwezigen in het Provinciehuis in Gent, tijdens de studiedag Verkavelingswijken in transformatie van het Team Vlaams Bouwmeester en het Departement Omgeving. Aan de hand van archiefbeelden en opnames in hedendaagse verkavelingswijken vertelt de film hoe de verkaveling uitgroeide tot het Vlaamse woonideaal en voor welke uitdagingen deze wijken vandaag staan. In Wondelgem, Roeselare en Tervuren volgden we hoe ontwerpteams samen met lokale besturen op zoek gingen naar manieren om bestaande verkavelingswijken te transformeren tot duurzamere woonomgevingen, met ruimte voor meer woningen en meer collectiviteit.",
+   "info": "",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/heilige-huisjes/"
+    ],
+    [
+     "Resultaten van de studiedag",
+     "https://www.vlaamsbouwmeester.be/nl/nieuws/resultaten-studiedag-verkavelingswijken-in-transformatie"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-10-02",
+   "titel": "Walter Leblanc: gedreven door licht op symposium Unframing Walter Leblanc",
+   "tekst": "De Koninklijke Academie voor Schone Kunsten Antwerpen, waar Walter Leblanc zijn artistieke opleiding genoot, organiseert op 9 oktober het internationale symposium Unframing Walter Leblanc. Kunstenaars, curatoren en onderzoekers buigen zich over de internationale artistieke netwerken waarvan Leblanc deel uitmaakte, de weerklank van zijn nalatenschap in de hedendaagse kunstpraktijk en de toekomst van kunstenaarsarchieven. Ook de documentaire Walter Leblanc: gedreven door licht staat op het programma.",
+   "info": "Donderdag 9 oktober 2025 · 10–17.30 uur (filmvertoning om 11.30 uur) · Wintertuin, Koninklijke Academie voor Schone Kunsten Antwerpen, Mutsaardstraat 31 · Gratis toegang, zonder reservatie",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/walter-leblanc/"
+    ],
+    [
+     "Meer over het symposium",
+     "https://www.ap-arts.be/evenement/unframing-walter-leblanc"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-09-09",
+   "titel": "Makers van de expo: een nieuwe interviewreeks voor Architectuurwijzer",
+   "tekst": "Hoe geef je een complex verhaal als dat van coöperatief wonen vorm in een tentoonstelling? In de nieuwe interviewreeks Makers van de expo ga ik voor Architectuurwijzer in gesprek met de creatieve krachten achter Hier wil ik wonen!. Architect en scenograaf Joris Kerremans bijt de spits af. Hij vertelt over zijn inspiratiebronnen en ontwerpstrategieën en over de uitdaging om één tentoonstellingsconcept te vertalen naar twee heel verschillende ruimtes in C-mine en STAM. De komende maanden volgen gesprekken met illustrator Hanne Van Gils, architect en maquettemaker Stijn Baets, grafisch ontwerpduo Gestalte en kunstenaars Kasper Demeulemeester en Jakob Van den Broucke.",
+   "info": "",
+   "links": [
+    [
+     "Meer over de interviewreeks",
+     "schrijfwerk/makers-van-architectuurwijzer/"
+    ],
+    [
+     "Lees het interview met Joris Kerremans",
+     "https://cooperatiefwonen.be/makers-van-de-expo-joris-kerremans/"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-06-19",
+   "titel": "Expo Hier wil ik wonen! verhuist naar het STAM",
+   "tekst": "Na een eerste editie in C-mine in Genk strijkt de tentoonstelling Hier wil ik wonen! Coöperatief woondromen in Vlaanderen van Architectuurwijzer neer in het STAM in Gent. Een van de projecten die we voor de tentoonstelling in beeld brachten, ligt op fietsafstand van het STAM: Bellefleur, een coöperatief woonproject van wooncoop in de Brugse Poort. Met een beperkt budget transformeerde Havana architectuur vier historische woongebouwen tot 24 hedendaagse appartementen met een gemeenschappelijke tuin en gedeelde voorzieningen. De expo in het STAM is nog tot en met 25 januari 2026 gratis te bezoeken.",
+   "info": "",
+   "links": [
+    [
+     "Meer over het project",
+     "schrijfwerk/hier-wil-ik-wonen/"
+    ],
+    [
+     "Bekijk de video",
+     "https://vimeo.com/1057551985"
+    ],
+    [
+     "Meer over de expo in het STAM",
+     "https://stamgent.be/nl_be/evenementen/hier-wil-ik-wonen"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-03-19",
+   "titel": "Panelgesprek naar aanleiding van de lancering van RECAST",
+   "tekst": "Op 26 maart lanceren architectenbureau 51N4E en ingenieursbureau M-gineers RECAST, een samenwerkingsplatform dat ontwerp, techniek en strategie samenbrengt om duurzame renovaties te versnellen. Tijdens het lanceringsevenement in TRACK, het voormalige treinmuseum in Brussel-Noord, modereer ik het panelgesprek Unlocking hidden value: the future of our existing building stock. Met Dorien Fierens (Alides, YUB – UPSI-BVS), Dirk Saelens (KU Leuven) en Bart Herroelen (Vanhout) ga ik in gesprek over de kansen en uitdagingen van grootschalige renovaties.",
+   "info": "Woensdag 26 maart 2025 · TRACK, Brussel-Noord",
+   "links": [
+    [
+     "Meer over het panelgesprek",
+     "moderatie/"
+    ],
+    [
+     "Meer over RECAST",
+     "https://www.recast.eu/nl/"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-02-18",
+   "titel": "Nieuwe publicatie: Pionieren met wooncoöperaties",
+   "tekst": "Welke hefbomen hebben overheden in handen om coöperatief wonen in Vlaanderen te stimuleren? Twee jaar lang werden in het kader van een leertraject van de Vlaamse overheid de mogelijkheden onderzocht voor vijf coöperatieve woonprojecten in Antwerpen, Gent, Lier, Kampenhout en Zedelgem. De resultaten en lessen uit dat traject zijn nu gebundeld in de publicatie Pionieren met wooncoöperaties. Hefbomen voor overheden, waarvan ik de eindredactie verzorgde. De publicatie is gratis te downloaden en te bestellen.",
+   "info": "",
+   "links": [
+    [
+     "Meer over het project",
+     "schrijfwerk/pionieren-met-wooncooperaties/"
+    ],
+    [
+     "Download of bestel de publicatie",
+     "https://www.vlaanderen.be/publicaties/pionieren-met-wooncooperaties-hefbomen-voor-overheden"
+    ]
+   ]
+  },
+  {
+   "datum": "2025-02-13",
+   "titel": "Expo Hier wil ik wonen! opent in C-mine",
+   "tekst": "Moet je eigenaar zijn van een woning om er je echt thuis te voelen? In de tentoonstelling Hier wil ik wonen! Coöperatief woondromen in Vlaanderen laat Architectuurwijzer aan de hand van inspirerende voorbeelden uit binnen- en buitenland zien welke woonkwaliteiten coöperatief wonen kan bieden. Voor de tentoonstelling, die vandaag de deuren opent in C-mine in Genk, verzorgde ik de teksten en maakte ik samen met Michael Lombarts, Tim Buhck (Always Hungry) en Tim Buelens verschillende video’s over Vlaamse pioniersprojecten. In juni verhuist de tentoonstelling naar het STAM in Gent.",
+   "info": "13 februari – 1 juni 2025 · C-mine, Genk · Gratis toegang",
+   "links": [
+    [
+     "Meer over het project",
+     "schrijfwerk/hier-wil-ik-wonen/"
+    ],
+    [
+     "Meer over de tentoonstelling",
+     "https://architectuurwijzer.be/hierwilikwonen/"
+    ]
+   ]
+  },
+  {
+   "datum": "2024-12-05",
+   "titel": "Walter Leblanc: gedreven door licht in MAMCO Genève",
+   "tekst": "Op 12 december is de documentaire Walter Leblanc: gedreven door licht te zien in het Musée d’art moderne et contemporain (MAMCO) in Genève. De vertoning maakt deel uit van de laatste nocturne van het museum voordat het de deuren sluit voor een grondige renovatie. Vooraf wordt een werk van Walter Leblanc uit de museumcollectie toegelicht. Na de documentaire volgt een gesprek tussen María Inés Rodríguez en kunsthistorica Eva Wittocx, die ook in de film aan het woord komt.",
+   "info": "Donderdag 12 december 2024 · MAMCO, Genève, Zwitserland",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/walter-leblanc/"
+    ],
+    [
+     "Meer over de nocturne",
+     "https://lesgenevois.com/calendrier/e/nocturne-mamco-free-entry-expo-night"
+    ]
+   ]
+  },
+  {
+   "datum": "2024-06-28",
+   "titel": "Documentaire Future Fusion in première in Cinema ZED",
+   "tekst": "Wat gebeurt er als je jongeren de ruimte geeft om mee na te denken over de toekomst van hun stad? Voor de documentaire Future Fusion, die ik samen met Michael Lombarts maakte, volgden we een groep jongeren die in het Leuvense stadhuis met de hulp van experten, beleidsmakers en bedrijven hun creatieve ideeën ontwikkelden. Het traject mondde uit in een publieksevenement met een modeshow, een hiphopconcert en artistieke en architecturale installaties in en rond het stadhuis. Gisteren ging de documentaire in première in Cinema ZED in Leuven, waar ook de deelnemende jongeren de film voor het eerst te zien kregen.",
+   "info": "",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/future-fusion/"
+    ],
+    [
+     "Meer over de vertoning in Cinema ZED",
+     "https://www.cinemazed.be/nl/film/future-fusion"
+    ]
+   ]
+  },
+  {
+   "datum": "2024-05-31",
+   "titel": "Retrofit: panelgesprek op ARCHITECT@WORK",
+   "tekst": "De verduurzaming van ons bestaande gebouwenpatrimonium vergt niet alleen technische ingrepen, maar ook een andere ontwerpattitude. Dat was een van de rode draden in het panelgesprek dat ik gisteren modereerde op ARCHITECT@WORK in Brussel, op uitnodiging van de Orde van Architecten – Vlaamse Raad. Met Willem Hubrechts (51N4E), Hanne De Vos (B-architecten), Frederique Hermans (a2o architecten) en Sara Vermeulen (Agentschap Onroerend Erfgoed) ging ik in gesprek over de waarde van bestaande gebouwen, de economische en ecologische voordelen van behoud en herbestemming, en de veranderende rol van de architect.",
+   "info": "",
+   "links": [
+    [
+     "Meer over het panelgesprek",
+     "moderatie/"
+    ],
+    [
+     "Verslag bij de Orde van Architecten",
+     "https://www.architect.be/nieuws/retrofit-de-toekomst-van-duurzaam-bouwen"
+    ]
+   ]
+  },
+  {
+   "datum": "2023-11-15",
+   "titel": "Expo Stadsvernieuwing is mensenwerk strijkt neer in Gent",
+   "tekst": "Na eerdere edities in Mechelen, Brussel, Oudenaarde en Genk strijkt de reizende tentoonstelling Stadsvernieuwing is mensenwerk neer in de Oude Stadsbibliotheek in Gent. Met de tentoonstelling blikt Architecture Workroom Brussels terug op twintig jaar stadsvernieuwing in Vlaanderen en vooruit op de uitdagingen voor de komende twintig jaar. Voor de tentoonstelling maakte ik zes korte documentaires waarin niet zozeer de architectuur, maar de mensen achter de stadsvernieuwingsprojecten centraal staan. Projectleiders, beleidsmakers en lokale gebruikers vertellen hoe de transformatie van een plek ook een motor kan zijn voor maatschappelijke verandering.",
+   "info": "22 november – 20 december 2023 · Oude Stadsbibliotheek, Gent",
+   "links": [
+    [
+     "Bekijk de zes transformatieportretten",
+     "https://www.vlaanderen.be/stedenbeleid/stadsvernieuwing/20-jaar-stadsvernieuwing-in-vlaanderen/tentoonstelling/transformatieportretten-van-de-stad-2002-2022"
+    ],
+    [
+     "Meer over de tentoonstelling",
+     "https://www.workroom.org/nl/projects/4939/tentoonstelling-stadsvernieuwing-is-mensenwerk"
+    ]
+   ]
+  },
+  {
+   "datum": "2023-10-18",
+   "titel": "Exploring NU architectuuratelier en ARK in Bozar",
+   "tekst": "Dit najaar wijden Bozar en A+ Architecture in Belgium met Play. NU architectuuratelier een tentoonstelling aan het Gentse architectenbureau. Daarin zijn ook twee films te zien waaraan ik de voorbije maanden heb gewerkt. In Exploring NU architectuuratelier vertellen Halewijn Lievens en Armand Eeckels aan de hand van foto's, maquettes en objecten over hun inspiratiebronnen en ontwerppraktijk. ARK volgt de totstandkoming van de Groene Ark in Plantentuin Meise, van ontwerp tot realisatie. Het gesprek met beide architecten vormde ook de basis voor de monografie die naar aanleiding van de tentoonstelling verschijnt. De tentoonstelling loopt van 18 oktober 2023 tot 28 januari 2024 in Bozar in Brussel en is gratis toegankelijk.",
+   "info": "",
+   "links": [
+    [
+     "Meer over Exploring NU architectuuratelier",
+     "documentaire/exploring-nu-architectuuratelier/"
+    ],
+    [
+     "Meer over ARK",
+     "documentaire/ark/"
+    ],
+    [
+     "Meer over de tentoonstelling",
+     "https://www.bozar.be/nl/kalender/play-nu-architectuuratelier"
+    ]
+   ]
+  },
+  {
+   "datum": "2023-08-28",
+   "titel": "Leven in een ballon op VRT Canvas",
+   "tekst": "Hoe is het om met je gezin jarenlang in een transparante ballonwoning te leven, blootgesteld aan het ritme van de natuur en de wisseling van de seizoenen? In de documentaire Leven in een ballon: het experiment van A.J. Lode Janssens reconstrueren we aan de hand van uniek archiefmateriaal en persoonlijke getuigenissen een van de meest radicale woonexperimenten uit de Belgische architectuurgeschiedenis. Na de tentoonstelling in CIVA in Brussel en de selectie voor het Architecture Film Festival Rotterdam (AFFR) is de documentaire nu ook te zien op VRT Canvas en VRT MAX.",
+   "info": "Donderdag 31 augustus 2023 · 23 uur · VRT Canvas",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/leven-in-een-ballon/"
+    ],
+    [
+     "Bekijk de documentaire op VRT MAX",
+     "https://www.vrt.be/vrtmax/a-z/leven-in-een-ballon/"
+    ]
+   ]
+  },
+  {
+   "datum": "2022-10-07",
+   "titel": "Francis Alÿs: spel zonder grenzen in Copenhagen Contemporary",
+   "tekst": "Na de Biënnale van Venetië krijgen de kinderspelen van Francis Alÿs een nieuwe bestemming in Kopenhagen. Met Children’s Games 1999–2022 wijdt Copenhagen Contemporary de eerste grote solotentoonstelling in Scandinavië aan de Belgisch-Mexicaanse kunstenaar. Ook de documentaire Francis Alÿs: spel zonder grenzen, die ik samen met Pieter Verbiest maakte voor VRT Canvas, is er doorlopend te zien. Voor de documentaire volgden we de kunstenaar tijdens de opbouw van zijn tentoonstelling in het Belgische paviljoen in Venetië en gingen we op zoek naar raakvlakken tussen de reeks Children’s Games en de rest van zijn oeuvre.",
+   "info": "14 oktober 2022 – 10 april 2023 · Copenhagen Contemporary, Denemarken",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/francis-alys/"
+    ],
+    [
+     "Meer over de tentoonstelling",
+     "https://copenhagencontemporary.org/en/francis-alys/"
+    ]
+   ]
+  },
+  {
+   "datum": "2022-03-10",
+   "titel": "A Gentle Pressure op tentoonstelling in CIVA",
+   "tekst": "Bijna tien jaar lang woonde de Belgische architect A.J. Lode Janssens met zijn gezin in een experimentele ballonwoning midden in de natuur in Humbeek. CIVA wijdt met A Balloon Home een tentoonstelling aan dit radicale woonexperiment, met origineel archiefmateriaal en een reconstructie van de ballonwoning op schaal 1:4. Naar aanleiding van de tentoonstelling maakte ik samen met Michael Lombarts en Steffen Verpoorten de documentaire A Gentle Pressure, waarin onder meer Lode Janssens zelf en zijn zoon Wouter terugblikken op dit bijzondere hoofdstuk uit hun leven. De documentaire is doorlopend te zien op de tentoonstelling, die nog tot 27 maart 2022 loopt in CIVA in Brussel.",
+   "info": "",
+   "links": [
+    [
+     "Meer over de documentaire",
+     "documentaire/leven-in-een-ballon/"
+    ],
+    [
+     "Meer over de tentoonstelling",
+     "https://kanal.brussels/nl/agenda/aj-lode-janssens"
+    ]
+   ]
   }
  ]
 }

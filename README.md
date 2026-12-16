@@ -1,15 +1,17 @@
 # Bertrand Lafontaine
 
-Website voor Bertrand Lafontaine: documentaires, teksten en gesprekken over kunst, vormgeving en architectuur.
+Website voor Bertrand Lafontaine: documentaires, schrijfwerk en moderatie over kunst, vormgeving en architectuur.
 
-Online: https://stanseel.github.io/Bertrandlafontaine/
+Online: https://bertrandlafontaine.github.io/bertrandlafontaine/
+
+Prototype 2 volgt de masterbriefing v16 (inhoud) en Visuele identiteit en vormgeving v1.1 (vorm), beide van 16.12.2026.
 
 ## Opbouw
 
-- `_bron/inhoud.json`: films, filmografie en tekstprojecten (uit masterdocument v05).
-- `_bron/build.py`: maakt alle pagina's. Vaste teksten (home, over, gesprek, nieuws) staan bovenaan dit script.
-- `assets/`: stijl, script, verkleinde beelden en de twee homepage-loops.
-- `styleguide.html`: stijlgids.
+- `_bron/inhoud.json`: films, filmografie, schrijfwerk, moderatie en nieuws.
+- `_bron/build.py`: maakt alle pagina's. Over, Contact en Privacy staan bovenaan dit script.
+- `assets/`: stijl, script, woordmerk, verkleinde beelden en videoloops.
+- `styleguide.html`: stijlgids v0.1 van het eerste prototype. Vervangen door de visuele briefing.
 - `Input/`: bronmateriaal (Word, stills, video). Staat niet in git.
 
 ## Bouwen
@@ -18,4 +20,8 @@ Online: https://stanseel.github.io/Bertrandlafontaine/
 python3 _bron/build.py
 ```
 
-Beelden worden enkel opnieuw gemaakt als ze nog niet in `assets/beeld/` staan. Verwijder een bestand daar om het opnieuw te laten maken.
+Beelden en loops worden enkel opnieuw gemaakt als ze nog niet in `assets/` staan. Verwijder een bestand daar om het opnieuw te laten maken. Voor de loops is ffmpeg nodig.
+
+## Nieuws toevoegen
+
+Zet een bericht bovenaan `nieuws` in `_bron/inhoud.json` (nieuwste eerst) en bouw opnieuw. De homepage toont altijd de drie recentste.
