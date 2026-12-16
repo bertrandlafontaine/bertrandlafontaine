@@ -626,23 +626,25 @@
    "nr": 1,
    "titel": "Unlock the Housing Stock",
    "jaar": "2026",
-   "meta": "Documentaire · In productie",
+   "meta": "Documentaire · Architectuurwijzer",
    "tekst": "Hoe kunnen we meer mensen huisvesten zonder telkens nieuwe woningen te bouwen? Tijdens een summerschool in Nijlen onderzoeken jonge ontwerpers hoe bestaande woningen beter benut, gedeeld of opgesplitst kunnen worden om ruimte te maken voor veranderende woonbehoeften.",
    "eigen_pagina": false,
    "link": "https://architectuurwijzer.be/unlock-the-housing-stock/",
-   "beeld": "update-16-12-26/Documentaire/Lijst/UTHS_still.jpg",
-   "slug": null
+   "beeld": "update-16-12-26/Documentaire/Lijst/UTHS_still.webp",
+   "slug": null,
+   "medium": "Architectuurwijzer"
   },
   {
    "nr": 2,
    "titel": "Houses for the Common Good",
    "jaar": "2026",
-   "meta": "5 expovideo’s",
+   "meta": "5 expovideo’s · WORKROOM",
    "tekst": "Vijf korte documentaires over plekken die een nieuwe maatschappelijke betekenis krijgen. Van een herbestemde kerk tot een ontmoetingsplek voor jongeren: de films onderzoeken hoe architectuur, samenwerking en lokaal engagement ruimte kunnen creëren voor het gemeenschappelijk belang.",
    "eigen_pagina": true,
    "link": "https://www.workroom.org/nl/projects/6197/open-workroom-huizen-van-gemeengoed",
    "beeld": "update-16-12-26/Documentaire/Lijst/HFTCG_still.png",
-   "slug": "houses-for-the-common-good"
+   "slug": "houses-for-the-common-good",
+   "medium": "WORKROOM"
   },
   {
    "nr": 3,
@@ -659,23 +661,25 @@
    "nr": 4,
    "titel": "Heilige Huisjes? Verkavelingswijken in transformatie",
    "jaar": "2025",
-   "meta": "Documentaire · 21'29\"",
+   "meta": "Documentaire · Team Vlaams Bouwmeester & Departement Omgeving · 21'29\"",
    "tekst": "Kunnen bestaande verkavelingswijken een antwoord bieden op de groeiende woonnood? In Wondelgem, Roeselare en Tervuren onderzoeken ontwerpteams hoe deze wijken kunnen verdichten en vernieuwen, zonder de woonkwaliteiten te verliezen die bewoners er zo waarderen.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/1229487844/fc41dff8ff",
    "beeld": "update-16-12-26/Documentaire/Lijst/HH_still.png",
-   "slug": "heilige-huisjes"
+   "slug": "heilige-huisjes",
+   "medium": "Team Vlaams Bouwmeester & Departement Omgeving"
   },
   {
    "nr": 5,
    "titel": "Hier wil ik wonen! Coöperatief woondromen in Vlaanderen",
    "jaar": "2025",
-   "meta": "5 expovideo’s",
+   "meta": "5 expovideo’s · Architectuurwijzer",
    "tekst": "Vijf korte documentaires over Vlaamse wooncoöperaties en de mensen die er wonen of aan bouwen. Aan de hand van concrete projecten verkennen de films hoe collectief eigendom, gedeelde voorzieningen en samenwerking een alternatief kunnen bieden voor de klassieke woningmarkt.",
    "eigen_pagina": false,
    "link": "https://cooperatiefwonen.be/expo-hier-wil-ik-wonen-scharpoord/",
    "beeld": "update-16-12-26/Documentaire/Lijst/HWIW_still.png",
-   "slug": null
+   "slug": null,
+   "medium": "Architectuurwijzer"
   },
   {
    "nr": 6,
@@ -714,12 +718,13 @@
    "nr": 9,
    "titel": "Coöperatief wonen in Genève",
    "jaar": "2023",
-   "meta": "5 korte documentaires",
+   "meta": "5 korte documentaires · Cera & Architectuurwijzer",
    "tekst": "Vijf korte documentaires over wooncoöperaties in Genève. Aan de hand van concrete projecten en gesprekken met bewoners en betrokkenen tonen de films hoe collectief eigendom en gemeenschappelijk beheer vorm krijgen in het dagelijkse wonen.",
    "eigen_pagina": false,
    "link": "https://www.cera.coop/nl/cooperaties/kalender/2023/231012-coop-tour-geneve",
    "beeld": "update-16-12-26/Documentaire/Lijst/Genève_still.png",
-   "slug": null
+   "slug": null,
+   "medium": "Cera & Architectuurwijzer"
   },
   {
    "nr": 10,
@@ -736,12 +741,13 @@
    "nr": 11,
    "titel": "Beleidsplan Ruimte Brugge",
    "jaar": "2023",
-   "meta": "6 korte films",
+   "meta": "6 korte films · Stad Brugge",
    "tekst": "Zes korte films over de ruimtelijke toekomst van Brugge. Ze vertalen de strategische visie en vijf beleidskaders van de stad naar concrete uitdagingen en ambities, van wonen en open ruimte tot wijkontwikkeling en de transformatie van bestaande stadsdelen.",
    "eigen_pagina": false,
    "link": "https://www.brugge.be/stad-bestuur/beleid/ruimtelijk-beleid/het-beleidsplan-ruimte-brugge",
    "beeld": "update-16-12-26/Documentaire/Lijst/BRB_still.jpg",
-   "slug": null
+   "slug": null,
+   "medium": "Stad Brugge"
   },
   {
    "nr": 12,
@@ -769,12 +775,13 @@
    "nr": 14,
    "titel": "Stadsvernieuwing is mensenwerk",
    "jaar": "2022",
-   "meta": "6 expovideo’s",
+   "meta": "6 expovideo’s · WORKROOM",
    "tekst": "Zes korte transformatieportretten over twintig jaar stadsvernieuwing in Vlaanderen. De films kijken achter de schermen van zes stadsvernieuwingsprojecten en laten de mensen aan het woord die deze plekken hebben vormgegeven, veranderd of er vandaag gebruik van maken.",
    "eigen_pagina": false,
    "link": "https://www.vlaanderen.be/stedenbeleid/stadsvernieuwing/20-jaar-stadsvernieuwing-in-vlaanderen/tentoonstelling/transformatieportretten-van-de-stad-2002-2022",
    "beeld": "update-16-12-26/Documentaire/Lijst/SIM_still.png",
-   "slug": null
+   "slug": null,
+   "medium": "WORKROOM"
   },
   {
    "nr": 15,
@@ -912,12 +919,13 @@
    "nr": 27,
    "titel": "51N4E: Play for Real",
    "jaar": "2016",
-   "meta": "Expovideo · 5'09\"",
+   "meta": "Expovideo · 51N4E · 5'09\"",
    "tekst": "Een korte film over de TID Tower in Tirana, Albanië, gemaakt voor de presentatie van architectenbureau 51N4E op de Architectuurbiënnale van Venetië. De film verkent hoe samenwerking, vertrouwen en een open ontwerpproces tot onverwachte architecturale mogelijkheden kunnen leiden.",
    "eigen_pagina": false,
    "link": "https://www.vai.be/nieuws/51-n4-e-exhibits-play-for-real-a-presentation-about-the-tid-tower-at-the-venice-biennale",
    "beeld": "update-16-12-26/Documentaire/Lijst/51N4E_still.jpg",
-   "slug": null
+   "slug": null,
+   "medium": "51N4E"
   },
   {
    "nr": 28,

@@ -228,7 +228,7 @@ def lijstrij(x, r, map_, meta):
     if not x['slug'] and x['link']:
         # Alleen het bestaande medium is een link, niet het jaar, type of de speelduur.
         delen = meta.split(' · ')
-        media = [meta] if map_ == 'schrijfwerk' else ['VRT Canvas']
+        media = [meta] if map_ == 'schrijfwerk' else [x.get('medium', 'VRT Canvas')]
         metadata = ' · '.join(
             f'<a href="{E(x["link"])}"{NIEUW_VENSTER} aria-label="{E(deel + ": " + x["titel"] + " (externe link)")}">{E(deel)}</a>'
             if deel in media else E(deel) for deel in delen)
