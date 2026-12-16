@@ -638,13 +638,12 @@
    "nr": 2,
    "titel": "Houses for the Common Good",
    "jaar": "2026",
-   "meta": "5 expovideo’s · WORKROOM",
+   "meta": "5 expovideo’s",
    "tekst": "Vijf korte documentaires over plekken die een nieuwe maatschappelijke betekenis krijgen. Van een herbestemde kerk tot een ontmoetingsplek voor jongeren: de films onderzoeken hoe architectuur, samenwerking en lokaal engagement ruimte kunnen creëren voor het gemeenschappelijk belang.",
    "eigen_pagina": true,
    "link": "https://www.workroom.org/nl/projects/6197/open-workroom-huizen-van-gemeengoed",
    "beeld": "update-16-12-26/Documentaire/Lijst/HFTCG_still.png",
-   "slug": "houses-for-the-common-good",
-   "medium": "WORKROOM"
+   "slug": "houses-for-the-common-good"
   },
   {
    "nr": 3,
@@ -661,13 +660,12 @@
    "nr": 4,
    "titel": "Heilige Huisjes? Verkavelingswijken in transformatie",
    "jaar": "2025",
-   "meta": "Documentaire · Team Vlaams Bouwmeester & Departement Omgeving · 21'29\"",
+   "meta": "Documentaire · 21'29\"",
    "tekst": "Kunnen bestaande verkavelingswijken een antwoord bieden op de groeiende woonnood? In Wondelgem, Roeselare en Tervuren onderzoeken ontwerpteams hoe deze wijken kunnen verdichten en vernieuwen, zonder de woonkwaliteiten te verliezen die bewoners er zo waarderen.",
    "eigen_pagina": true,
    "link": "https://vimeo.com/1229487844/fc41dff8ff",
    "beeld": "update-16-12-26/Documentaire/Lijst/HH_still.png",
-   "slug": "heilige-huisjes",
-   "medium": "Team Vlaams Bouwmeester & Departement Omgeving"
+   "slug": "heilige-huisjes"
   },
   {
    "nr": 5,
@@ -718,13 +716,13 @@
    "nr": 9,
    "titel": "Coöperatief wonen in Genève",
    "jaar": "2023",
-   "meta": "5 korte documentaires · Cera & Architectuurwijzer",
+   "meta": "5 korte documentaires · Architectuurwijzer",
    "tekst": "Vijf korte documentaires over wooncoöperaties in Genève. Aan de hand van concrete projecten en gesprekken met bewoners en betrokkenen tonen de films hoe collectief eigendom en gemeenschappelijk beheer vorm krijgen in het dagelijkse wonen.",
    "eigen_pagina": false,
    "link": "https://www.cera.coop/nl/cooperaties/kalender/2023/231012-coop-tour-geneve",
    "beeld": "update-16-12-26/Documentaire/Lijst/Genève_still.png",
    "slug": null,
-   "medium": "Cera & Architectuurwijzer"
+   "medium": "Architectuurwijzer"
   },
   {
    "nr": 10,
@@ -775,13 +773,13 @@
    "nr": 14,
    "titel": "Stadsvernieuwing is mensenwerk",
    "jaar": "2022",
-   "meta": "6 expovideo’s · WORKROOM",
+   "meta": "6 expovideo’s · Stedenbeleid",
    "tekst": "Zes korte transformatieportretten over twintig jaar stadsvernieuwing in Vlaanderen. De films kijken achter de schermen van zes stadsvernieuwingsprojecten en laten de mensen aan het woord die deze plekken hebben vormgegeven, veranderd of er vandaag gebruik van maken.",
    "eigen_pagina": false,
    "link": "https://www.vlaanderen.be/stedenbeleid/stadsvernieuwing/20-jaar-stadsvernieuwing-in-vlaanderen/tentoonstelling/transformatieportretten-van-de-stad-2002-2022",
    "beeld": "update-16-12-26/Documentaire/Lijst/SIM_still.png",
    "slug": null,
-   "medium": "WORKROOM"
+   "medium": "Stedenbeleid"
   },
   {
    "nr": 15,
@@ -886,12 +884,13 @@
    "nr": 24,
    "titel": "De Stad van Morgen",
    "jaar": "2018",
-   "meta": "Documentairereeks · VRT Canvas · 3 afleveringen",
+   "meta": "Documentairereeks · VRT NWS · 3 afleveringen",
    "tekst": "Hoe kunnen we onze steden leefbaar houden in een steeds dichter bebouwd Vlaanderen? VRT NWS-journalist Riadh Bahri gaat in binnen- en buitenland op zoek naar antwoorden bij architecten, stedenbouwkundigen en andere experts. Centraal staat de toekomst van wonen, werken en mobiliteit.",
    "eigen_pagina": false,
    "link": "https://www.vrt.be/vrtnws/nl/2018/12/27/terzake-docu-de-stad-van-morgen/",
    "beeld": "Film/Lijst/DSVM_still.jpg",
-   "slug": null
+   "slug": null,
+   "medium": "VRT NWS"
   },
   {
    "nr": 25,
@@ -1304,7 +1303,7 @@
    "medium": "Architectura",
    "tekst": "Interview met architect Thomas Cornelis over de nieuwe campus van de Karel de Grote Hogeschool. Hoe smeed je een voormalige telecomsite met gebouwen uit verschillende periodes om tot één samenhangend geheel?",
    "slug": null,
-   "link": null,
+   "link": "https://www.architectura.be/nl/nieuws/binst-architects-verweeft-stedelijke-onderwijscampus-en-retailprogramma-tot-nieuw-ensemble-op-de-meir/",
    "beeld": "update-16-12-26/Schrijfwerk/Lijst/KdG_list.jpg"
   },
   {
@@ -1334,7 +1333,7 @@
    "medium": "Architectura",
    "tekst": "Interview met architect Mihalis Katopodis over het woonproject Koolmijnkaai in Molenbeek. Hoe integreer je twee beschermde kranen uit 1935 in een hedendaags woonproject met 71 appartementen, zonder dat ze louter decoratieve erfgoedobjecten worden?",
    "slug": null,
-   "link": null,
+   "link": "https://architectura.be/nl/nieuws/poloplatform-geeft-brusselse-kanaalzone-nieuwe-woonlaag-rond-historische-kanaalkranen/",
    "beeld": "update-16-12-26/Schrijfwerk/Lijst/POLO_list.jpg"
   },
   {
@@ -1374,7 +1373,7 @@
    "medium": "Architectura",
    "tekst": "Interview met architect Luc Roegiers over zijn visie op architectuur en de grenzen aan groei. Van het circulaire renovatieproject VONK tot cohousingproject De Living: hoe kunnen architecten bijdragen aan een bouwcultuur die minder draait om ‘steeds meer’?",
    "slug": null,
-   "link": null,
+   "link": "https://www.architectura.be/nl/nieuws/interview-luc-roegiers-rooilijn-we-moeten-leren-genoegen-nemen-met-genoeg/",
    "beeld": "update-16-12-26/Schrijfwerk/Lijst/ROOILIJN_list.jpg"
   },
   {
@@ -1424,7 +1423,7 @@
    "medium": "Architectura",
    "tekst": "Interview met architect Jan Haerens over de transformatie van een voormalige schrijnwerkerij in Sint-Gillis tot zijn eigen woning. Binnen de bestaande bakstenen structuur bouwde hij een nieuw houten huis, waarin hij experimenteert met licht, ruimte en materiaalgebruik.",
    "slug": null,
-   "link": null,
+   "link": "https://www.architectura.be/nl/nieuws/focus-op-vds-103-van-ouest-architecture-laureaat-van-renolabb/",
    "beeld": "update-16-12-26/Schrijfwerk/Lijst/Ouest_list.jpg"
   },
   {
@@ -1514,7 +1513,7 @@
    "medium": "Architectura",
    "tekst": "Interview met architect Sven Grooten van B-architecten over de Italiaanse ontwerper Enzo Mari, zijn eigenzinnige ideeën en kritische houding tegenover de ontwerpwereld. Van zelfbouwmeubels tot de vrijheid om ontwerpen naar eigen hand te zetten: wat kunnen architecten vandaag nog van Mari leren?",
    "slug": null,
-   "link": null,
+   "link": "https://www.architectura.be/nl/nieuws/interview-sven-grooten-b-architecten-over-enzo-mari/",
    "beeld": "update-16-12-26/Schrijfwerk/Lijst/EM_list.jpg"
   },
   {
