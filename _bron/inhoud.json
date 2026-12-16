@@ -16,10 +16,6 @@
     [
      "AFFR",
      "https://www.affr.nl/film/ark/"
-    ],
-    [
-     "Bozar",
-     "https://www.bozar.be/nl/kalender/play-nu-architectuuratelier"
     ]
    ],
    "duur": "16'41\"",
@@ -44,7 +40,11 @@
     "Bozar Brussel, tentoonstelling PLAY · 18.10.2023–28.01.2024",
     "AFFR Rotterdam · 2026"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/ARK/ARK_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/ARK/ARK_loop.mp4",
+   "vertoningslinks": {
+    "Bozar Brussel": "https://www.bozar.be/nl/kalender/play-nu-architectuuratelier",
+    "AFFR Rotterdam": "https://www.affr.nl/film/ark/"
+   }
   },
   {
    "titel": "Leven in een ballon: het experiment van A.J. Lode Janssens",
@@ -62,10 +62,6 @@
     [
      "Teaser",
      "https://vimeo.com/bertrandlafontaine/a-gentle-pressure-teaser"
-    ],
-    [
-     "UrbanEye",
-     "https://urbaneye.ro/en/films/a-gentle-pressure/"
     ]
    ],
    "duur": "30'56\"",
@@ -96,7 +92,10 @@
     "AFFR Rotterdam · 07.10.2022",
     "UrbanEye Film Festival · 24.04.2026"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Leven in een ballon/LIEB_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Leven in een ballon/LIEB_loop.mp4",
+   "vertoningslinks": {
+    "UrbanEye Film Festival": "https://urbaneye.ro/en/films/a-gentle-pressure/"
+   }
   },
   {
    "titel": "Francis Alÿs: spel zonder grenzen",
@@ -110,10 +109,6 @@
     [
      "VRT MAX",
      "https://www.vrt.be/vrtmax/a-z/francis-alys--spel-zonder-grenzen/"
-    ],
-    [
-     "De Standaard",
-     "https://www.standaard.be/nieuws/als-een-bruegel-de-wereld-rond/47585799.html"
     ]
    ],
    "duur": "51'52\"",
@@ -140,7 +135,13 @@
     "WIELS Brussel",
     "Copenhagen Contemporary"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Francis Alÿs/FA_loop2.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Francis Alÿs/FA_loop2.mp4",
+   "reviews": [
+    [
+     "De Standaard",
+     "https://www.standaard.be/nieuws/als-een-bruegel-de-wereld-rond/47585799.html"
+    ]
+   ]
   },
   {
    "titel": "Walter Leblanc: gedreven door licht",
@@ -154,14 +155,6 @@
     [
      "VRT MAX",
      "https://www.vrt.be/vrtmax/a-z/walter-leblanc--gedreven-door-licht/"
-    ],
-    [
-     "Genève",
-     "https://walterleblanc.org/news/walter-leblanc-in-geneva/"
-    ],
-    [
-     "Antwerpen",
-     "https://www.ap-arts.be/evenement/unframing-walter-leblanc"
     ]
    ],
    "duur": "39'40\"",
@@ -196,7 +189,12 @@
     "Canvas · 14.01.2026",
     "CINEMATEK Brussel · 17.10.2026"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Walter Leblanc/WL_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Walter Leblanc/WL_loop.mp4",
+   "vertoningslinks": {
+    "Genève": "https://walterleblanc.org/news/walter-leblanc-in-geneva/",
+    "Symposium Antwerpen": "https://www.ap-arts.be/evenement/unframing-walter-leblanc",
+    "CINEMATEK Brussel": "https://cinematek.be/nl/2026-10-17-17-00/driven-by-light"
+   }
   },
   {
    "titel": "Plannen voor de toekomst: Luc Deleu & T.O.P. Office",
@@ -214,10 +212,6 @@
     [
      "Teaser",
      "https://vimeo.com/1163621438?share=copy"
-    ],
-    [
-     "VAi/CIVA",
-     "https://www.vai.be/expos-en-programma/film-plannen-voor-de-toekomst-luc-deleu-t-o-p-office"
     ],
     [
      "AFFR",
@@ -265,6 +259,16 @@
    "pers": [
     "Een indringend portret van de plaaggeest van de Vlaamse architectuurwereld",
     "De Morgen, 23.08.2021"
+   ],
+   "vertoningslinks": {
+    "CIVA Brussel": "https://www.vai.be/expos-en-programma/film-plannen-voor-de-toekomst-luc-deleu-t-o-p-office",
+    "AFFR Rotterdam": "https://www.lantarenvenster.nl/programma/luc-deleu/"
+   },
+   "reviews": [
+    [
+     "De Morgen · 23.08.2021",
+     "https://www.demorgen.be/tv-cultuur/een-indringend-portret-van-de-plaaggeest-van-de-vlaamse-architectuurwereld~b5ec1bb2/"
+    ]
    ]
   },
   {
@@ -279,14 +283,6 @@
     [
      "Kijklink",
      "https://vimeo.com/936694214/5fb42d6500"
-    ],
-    [
-     "Cinema ZED",
-     "https://www.cinemazed.be/nl/film/future-fusion"
-    ],
-    [
-     "WORKROOM",
-     "https://www.workroom.org/nl/projects/5454/future-generations-lab-stadhuis-leuven"
     ]
    ],
    "duur": "13'54\"",
@@ -308,10 +304,15 @@
    "kort": "Future Fusion",
    "beeld": "update-16-12-26/Documentaire/Uitgelicht/Future Fusion/FF_still.jpg",
    "vertoningen": [
-    "Evenement stadhuis Leuven · 16.03.2024",
     "Première Cinema ZED Leuven · 27.06.2024"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/Future Fusion/FF_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/Future Fusion/FF_loop.mp4",
+   "vertoningslinks": {
+    "Cinema ZED Leuven": "https://www.cinemazed.be/nl/film/future-fusion"
+   },
+   "tekstlinks": {
+    "Future Generations Lab": "https://www.workroom.org/nl/projects/5454/future-generations-lab-stadhuis-leuven"
+   }
   },
   {
    "titel": "Exploring NU architectuuratelier",
@@ -325,14 +326,6 @@
     [
      "Kijklink",
      "https://vimeo.com/871001359/e107754925"
-    ],
-    [
-     "Bozar",
-     "https://www.bozar.be/nl/kalender/play-nu-architectuuratelier"
-    ],
-    [
-     "Boek",
-     "https://www.nuarchitectuuratelier.com/book-exploring-nu-architectuuratelier/"
     ]
    ],
    "duur": "33'15\"",
@@ -357,7 +350,13 @@
    "vertoningen": [
     "Tentoonstelling PLAY, Bozar Brussel · 18.10.2023–28.01.2024"
    ],
-   "loop": "update-16-12-26/Documentaire/Uitgelicht/NU architectuuratelier/NU_loop.mp4"
+   "loop": "update-16-12-26/Documentaire/Uitgelicht/NU architectuuratelier/NU_loop.mp4",
+   "vertoningslinks": {
+    "Bozar Brussel": "https://www.bozar.be/nl/kalender/play-nu-architectuuratelier"
+   },
+   "tekstlinks": {
+    "monografie": "https://www.nuarchitectuuratelier.com/book-exploring-nu-architectuuratelier/"
+   }
   },
   {
    "titel": "Het ABC van Marcel Broodthaers",
@@ -500,28 +499,6 @@
    "slug": "houses-for-the-common-good",
    "kort": "Houses for the Common Good",
    "beeld": "update-16-12-26/Documentaire/Uitgelicht/Houses for the Common Good/HFTCG_still.png",
-   "delen": [
-    [
-     "Aartselaar",
-     "5'32\""
-    ],
-    [
-     "Boekhoute",
-     "5'20\""
-    ],
-    [
-     "Molenwest",
-     "5'34\""
-    ],
-    [
-     "De Boomgaard",
-     "5'40\""
-    ],
-    [
-     "Globe Aroma",
-     "6'22\""
-    ]
-   ],
    "vertoningen": [
     "Tentoonstelling WORKROOM Brussel · 01.10.2026–31.03.2027"
    ],
@@ -589,10 +566,6 @@
     [
      "AFFR",
      "https://www.affr.nl/film/transforming-suburbia/"
-    ],
-    [
-     "Lantaren Venster",
-     "https://www.lantarenvenster.nl/programma/atlas-of-possibilities/"
     ]
    ],
    "duur": "21'29\"",
