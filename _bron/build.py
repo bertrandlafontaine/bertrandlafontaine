@@ -223,13 +223,22 @@ def paginakop(titel):
 
 
 def lijstrij(x, r, map_, meta):
-    """Uitgelicht werk linkt naar een eigen pagina en kleurt geel; de rest linkt extern, zonder geel."""
+    """Uitgelicht werk linkt als hele rij; extern werk enkel via medium en pijl."""
+    metadata = E(meta)
+    if not x['slug'] and x['link']:
+        # Alleen het bestaande medium is een link, niet het jaar, type of de speelduur.
+        delen = meta.split(' · ')
+        media = [meta] if map_ == 'schrijfwerk' else ['VRT Canvas']
+        metadata = ' · '.join(
+            f'<a href="{E(x["link"])}"{NIEUW_VENSTER} aria-label="{E(deel + ": " + x["titel"] + " (externe link)")}">{E(deel)}</a>'
+            if deel in media else E(deel) for deel in delen)
     inner = (f'<div class="still"><img src="{r}{x["img"]}" alt="" loading="lazy" width="800" height="450"></div>'
-             f'<div class="rij-tekst"><h2>{E(x["titel"])}</h2><span class="meta"><b>{E(x["jaar"])}</b> · {E(meta)}</span><p>{lopende_tekst(x["tekst"])}</p></div>')
+             f'<div class="rij-tekst"><h2>{E(x["titel"])}</h2><span class="meta"><b>{E(x["jaar"])}</b> · {metadata}</span><p>{lopende_tekst(x["tekst"])}</p></div>')
     if x['slug']:
         return f'<li><a class="rij eigen" href="{r}{map_}/{x["slug"]}/">{inner}<span class="pijl" aria-hidden="true">→</span></a></li>'
     if x['link']:
-        return f'<li><a class="rij" href="{E(x["link"])}"{NIEUW_VENSTER}>{inner}<span class="pijl" aria-hidden="true">↗</span></a></li>'
+        return (f'<li><div class="rij">{inner}<a class="pijl" href="{E(x["link"])}"{NIEUW_VENSTER} '
+                f'aria-label="{E(x["titel"] + " (externe link)")}">↗</a></div></li>')
     return f'<li><div class="rij">{inner}</div></li>'
 
 
