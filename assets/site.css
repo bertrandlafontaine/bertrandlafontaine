@@ -110,6 +110,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .rij { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr) 28px; gap: clamp(16px, 2.4vw, 36px); padding: 20px 12px; margin-inline: -12px; text-decoration: none; }
 .still { background: var(--zand); align-self: start; }
 .still img { width: 100%; }
+/* Videofragmenten behouden de still als poster en als fallback; geen layoutverschuiving. */
+.still.met-loop { position: relative; overflow: hidden; }
+.still.met-loop video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; }
+.still.met-loop video.aan { opacity: 1; }
+.paginakop.met-lijstloops { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+.lijst-pauze { font-size: 14px; }
 .rij h2 { font-size: clamp(21px, 2.1vw, 30px); line-height: 1.12; letter-spacing: -.02em; margin-bottom: 8px; }
 .rij p { margin: 12px 0 0; max-width: 64ch; font-size: 16px; }
 .pijl { font-size: 20px; line-height: 1.2; text-align: right; }
@@ -117,9 +123,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .rij .meta a:hover { color: var(--inkt); }
 .rij a.pijl { text-decoration: none; align-self: start; }
 .rij a.pijl:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-/* Uitgelichte lijstitems: het geel loopt tot de schermranden, zonder de inhoud te verplaatsen. */
+/* Uitgelichte lijstitems: het lichtblauw loopt tot de schermranden, zonder de inhoud te verplaatsen. */
 .rij.eigen { position: relative; isolation: isolate; }
-.rij.eigen:is(:hover, :focus-visible)::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--geel); box-shadow: 0 0 0 100vmax var(--geel); clip-path: inset(0 -100vmax); }
+.rij.eigen:is(:hover, :focus-visible)::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--blauw); box-shadow: 0 0 0 100vmax var(--blauw); clip-path: inset(0 -100vmax); }
 .rij.eigen:is(:hover, :focus-visible) :is(.meta, .meta b) { color: var(--inkt); }
 @media (max-width: 720px) {
   .rij { grid-template-columns: minmax(0, 1fr) 24px; gap: 14px 10px; }
