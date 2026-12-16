@@ -303,14 +303,7 @@ def film_detail(i, f):
     for n, (k, u) in enumerate(sorted(f['links'], key=lambda l: l[0] not in KIJK)):
         t = 'Bekijk de films' if f['slug'] == 'houses-for-the-common-good' and k in KIJK else KIJK.get(k, k)
         knoppen += link(u, t, r, 'knop vol' if n == 0 and k in KIJK else 'knop')
-    namen = []
-    for k, v in f.get('credits', []):
-        if 'regie' in k.lower():  # 'Regie en eindredactie', 'Regie en montage', ...
-            namen += [n for n in v.replace(' en ', ', ').split(', ') if n not in namen]
-        elif 'regie' in v.lower():  # omgekeerd genoteerd: naam eerst, dan de rollen
-            namen.append(k)
-    regie = ', '.join(namen)
-    info = [('Jaar', f['jaar']), ('Duur', f['duur'])] + ([('Regie', regie)] if regie else [])
+    info = [('Jaar', f['jaar']), ('Duur', f['duur'])]
     if f.get('opdrachtgever'):
         info.append(('Opdrachtgever', f['opdrachtgever']))
     if f.get('alt_titel'):
