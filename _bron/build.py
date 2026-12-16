@@ -310,6 +310,8 @@ def film_detail(i, f):
             namen.append(k)
     regie = ', '.join(namen)
     info = [('Jaar', f['jaar']), ('Duur', f['duur'])] + ([('Regie', regie)] if regie else [])
+    if f.get('opdrachtgever'):
+        info.append(('Opdrachtgever', f['opdrachtgever']))
     if f.get('alt_titel'):
         info.append(tuple(x.strip() for x in f['alt_titel'].split(':', 1)))
     tekst = ''.join(f'<p>{gelinkte_tekst(lopende_tekst(p), f.get("tekstlinks", {}))}</p>' for p in syn)
