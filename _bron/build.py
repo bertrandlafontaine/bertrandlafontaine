@@ -230,15 +230,8 @@ def paginakop(titel):
 
 
 def lijstrij(x, r, map_, meta):
-    """Uitgelicht werk linkt als hele rij; extern werk enkel via medium en pijl."""
+    """Uitgelicht werk linkt als hele rij; extern werk enkel via de pijl."""
     metadata = E(meta)
-    if not x['slug'] and x['link']:
-        # Alleen het bestaande medium is een link, niet het jaar, type of de speelduur.
-        delen = meta.split(' · ')
-        media = [meta] if map_ == 'schrijfwerk' else [x.get('medium', 'VRT Canvas')]
-        metadata = ' · '.join(
-            f'<a href="{E(x["link"])}"{NIEUW_VENSTER} aria-label="{E(deel + ": " + x["titel"] + " (externe link)")}">{E(deel)}</a>'
-            if deel in media else E(deel) for deel in delen)
     inner = (f'<div class="still"><img src="{r}{x["img"]}" alt="" loading="lazy" width="800" height="450"></div>'
              f'<div class="rij-tekst"><h2>{E(x["titel"])}</h2><span class="meta"><b>{E(x["jaar"])}</b> · {metadata}</span><p>{lopende_tekst(x["tekst"])}</p></div>')
     if x['slug']:
