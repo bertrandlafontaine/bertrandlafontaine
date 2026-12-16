@@ -35,6 +35,7 @@ var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   tweede.muted = true; tweede.playsInline = true;
   eerste.parentNode.appendChild(tweede);
   eerste.loop = false;
+  eerste.autoplay = false;  // anders speelt de volgende loop al onzichtbaar mee en raakt de wissel in de war
   function bereid(v) { var l = loops[(nr + 1) % loops.length]; v.preload = 'auto'; v.poster = l.poster; v.src = l.src; }
   function volgende(e) {
     var oud = e.target, nieuw = oud === eerste ? tweede : eerste;

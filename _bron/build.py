@@ -76,6 +76,19 @@ HOMELOOPS = ['de-canvasconnectie', 'francis-alys', 'future-fusion', 'heilige-hui
              'leven-in-een-ballon', 'exploring-nu-architectuuratelier', 'ark', 'ontwerpen-aan-onze-toekomst',
              'rene-heyvaert', 'walter-leblanc']
 
+# Schudt de loops bij elk bezoek, vóór de eerste video laadt; nooit twee keer na elkaar met dezelfde film beginnen
+SCHUD = """(function () {
+  var home = document.querySelector('.loops'), rij = JSON.parse(home.dataset.loops), vorige, i, j, x;
+  for (i = rij.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); x = rij[i]; rij[i] = rij[j]; rij[j] = x; }
+  try { vorige = sessionStorage.getItem('eersteloop'); } catch (e) {}
+  if (rij[0].src === vorige) rij.push(rij.shift());
+  try { sessionStorage.setItem('eersteloop', rij[0].src); } catch (e) {}
+  home.dataset.loops = JSON.stringify(rij);
+  var video = home.querySelector('video'), titel = home.querySelector('.loop-titel');
+  video.poster = rij[0].poster; video.src = rij[0].src;
+  titel.textContent = rij[0].titel; titel.href = rij[0].href;
+})();"""
+
 OVER = [
     '‘Life is what happens to you while you’re busy making other plans’, zong John Lennon in 1980. Mijn eigen plannen als kind van de jaren tachtig tekenden zich kristalhelder af tegen een strakblauwe hemel: als kapitein van een kolossaal vrachtschip zou ik de zeven wereldzeeën bevaren, klievend door de golven van het ene avontuur naar het andere.',
     'Gaandeweg wijzigde ik mijn koers. Als nieuwslezer op televisie zou ik miljoenen huishoudens tegelijk toespreken en hen in bevattelijke woorden en met een onberispelijke uitspraak wegwijs maken in de kronkels van de wereldpolitiek.',
@@ -239,9 +252,10 @@ def home():
     body = f'''
 <h1 class="sr">{NAAM}, {ROL[0].lower() + ROL[1:]}</h1>
 <section class="loops" data-loops="{E(json.dumps(loops, ensure_ascii=False))}" aria-label="Stille fragmenten uit de documentaires">
-  <div class="doek"><video class="aan" autoplay muted loop playsinline src="{een['src']}" poster="{een['poster']}"></video></div>
+  <div class="doek"><video class="aan" autoplay muted loop playsinline></video><noscript><video class="aan" autoplay muted loop playsinline src="{een['src']}" poster="{een['poster']}"></video></noscript></div>
   <div class="wrap onderschrift"><a class="loop-titel" href="{een['href']}">{E(een['titel'])}</a>{PAUZE}</div>
 </section>
+<script>{SCHUD}</script>
 <section class="wrap sectie" id="over"><h2>Over</h2><div class="lopend groot">{''.join(f'<p>{p}</p>' for p in OVER)}</div></section>
 <section class="wrap sectie"><h2>Nieuws</h2><div><div class="nieuwslijst">{''.join(nieuwsitem(n, '') for n in NIEUWS[:3])}</div><p class="alles"><a class="verder" href="nieuws/">Alle nieuwsberichten</a></p></div></section>
 <section class="wrap sectie" id="contact"><h2>Contact</h2><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></section>
