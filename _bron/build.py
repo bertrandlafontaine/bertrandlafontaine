@@ -354,6 +354,7 @@ def schrijf_detail(i, t):
     info = [('Soort', t['meta'].split(' · ')[0])] + [tuple(x) for x in t['info']]
     if not any(k in ('Jaar', 'Periode', 'Publicatie') for k, _ in info):
         info.append(('Periode', t['meta'].split(' · ')[-1]))
+    info.sort(key=lambda item: item[0] not in ('Jaar', 'Periode', 'Publicatie'))
     knoppen = ''.join(link(u, k, r, 'knop vol' if n == 0 else 'knop') for n, (k, u) in enumerate(t['links']))
     extra = ''.join(
         f'<figure class="extra{" staand" if st else ""}"><img src="{r}{b}" alt="{"Cover" if st else E(c)}" loading="lazy">'
