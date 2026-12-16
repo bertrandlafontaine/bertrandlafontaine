@@ -52,7 +52,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .woordmerk:focus-visible :is(.streep, .marker) { clip-path: inset(0); }
 .kop nav { display: flex; gap: clamp(14px, 1.8vw, 26px); }
 .kop nav a { text-decoration: none; font-size: 16px; padding: 2px 4px; margin-inline: -4px; }
-.kop nav a:hover { background: var(--geel); }
 .kop nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
 .menuknop { display: none; width: 44px; height: 44px; margin-right: -10px; place-items: center; }
 .menuknop i, .menuknop i::before { display: block; width: 24px; height: 2px; background: var(--inkt); transition: transform .2s, translate .2s; }
@@ -184,13 +183,21 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
   .bericht { padding: 0 0 24px; }
 }
 
+/* Navigatie: de markeerstift veegt over het woord. Elke volgende link krijgt een iets andere haal */
+:is(.kop nav, .voet nav, .voet-contact, .onder) a { position: relative; isolation: isolate; }
+:is(.kop nav, .voet nav, .voet-contact, .onder) a::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
+:is(.kop nav, .voet nav, .voet-contact, .onder) a:nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
+:is(.kop nav, .voet nav, .voet-contact, .onder) a:nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
+@media (hover: hover) { :is(.kop nav, .voet nav, .voet-contact, .onder) a:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
+:is(.kop nav, .voet nav, .voet-contact, .onder) a:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
+@media (prefers-reduced-motion: reduce) { :is(.kop nav, .voet nav, .voet-contact, .onder) a::before { transition: none !important; } }
+
 /* ---------- Voet ---------- */
 .voet { background: var(--zand); padding-block: clamp(44px, 5vw, 72px) 28px; }
 .voet-raster { display: grid; grid-template-columns: 6fr 3fr 3fr; gap: 36px 24px; align-items: start; }
 .voet a { text-decoration: none; }
 .voet nav, .voet-contact { display: grid; gap: 5px; justify-items: start; }
 .voet nav a, .voet-contact a, .onder a { padding-inline: 4px; margin-left: -4px; }
-.voet nav a:hover, .voet-contact a:hover, .onder a:hover { background: var(--geel); }
 .onder { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 16px; margin-top: 28px; font-size: 14px; }
 .afvink { display: grid; width: min(420px, 100%); margin-left: -5px; }
 .afvink img { grid-area: 1 / 1; width: 100%; clip-path: inset(0 0 0 0); }
