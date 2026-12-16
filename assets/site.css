@@ -163,6 +163,7 @@ main > article > .projecttekst > .lopend > p:first-child { font-weight: 600; }
 /* ---------- Nieuws ---------- */
 .verder { text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .verder:hover { background: var(--geel); }
+.nieuwslijst .links a.verder:hover, .alles a.verder:hover { background: none; }
 .jaargroep { display: grid; grid-template-columns: 3fr 9fr; gap: 24px; padding-bottom: clamp(40px, 5vw, 72px); }
 .jaargroep > h2 { color: var(--inkt); font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -.02em; line-height: 1.2; padding-top: 12px; }
 details { border-top: 1px solid var(--lijn); }
@@ -186,14 +187,14 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
   .bericht { padding: 0 0 24px; }
 }
 
-/* Navigatie en Over: de markeerstift veegt over het woord. Elke volgende link krijgt een iets andere haal */
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a { position: relative; isolation: isolate; }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a:nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a:nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
-@media (hover: hover) { :is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
-:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
-@media (prefers-reduced-motion: reduce) { :is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend) a::before { transition: none !important; } }
+/* Navigatie, Over en Nieuws: de markeerstift veegt over het woord. Elke volgende link krijgt een iets andere haal */
+:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a { position: relative; isolation: isolate; }
+:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
+:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
+:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
+@media (hover: hover) { :is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
+:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
+@media (prefers-reduced-motion: reduce) { :is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a::before { transition: none !important; } }
 
 /* ---------- Voet ---------- */
 .voet { background: var(--zand); padding-block: clamp(44px, 5vw, 72px) 28px; }
