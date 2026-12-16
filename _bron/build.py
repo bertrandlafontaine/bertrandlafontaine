@@ -274,6 +274,7 @@ def home():
 </section>
 <script>{SCHUD}</script>
 <section class="wrap sectie" id="over"><h2>Over</h2><div class="lopend groot">{''.join(f'<p>{p}</p>' for p in OVER)}</div></section>
+<figure class="over-beeld"><img src="assets/beeld/over-opnames.webp" alt="Bertrand Lafontaine kijkt tijdens filmopnames naar een monitor" loading="lazy" width="1489" height="1081"></figure>
 <section class="wrap sectie"><h2>Nieuws</h2><div><div class="nieuwslijst">{''.join(nieuwsitem(n, '') for n in NIEUWS[:3])}</div><p class="alles"><a class="verder" href="nieuws/">Alle nieuwsberichten</a></p></div></section>
 <section class="wrap sectie" id="contact"><h2>Contact</h2><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></section>
 <img class="volbreed" src="{CONTACTBEELD}" alt="Een lege zwarte stoel in een straat in Venetië" loading="lazy" width="1920" height="1080">
