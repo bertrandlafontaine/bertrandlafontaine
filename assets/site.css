@@ -107,7 +107,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .rij h2 { font-size: clamp(21px, 2.1vw, 30px); line-height: 1.12; letter-spacing: -.02em; margin-bottom: 8px; }
 .rij p { margin: 12px 0 0; max-width: 64ch; font-size: 16px; }
 .pijl { font-size: 20px; line-height: 1.2; text-align: right; }
-a.rij:not(.eigen):hover h2 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.rij .meta a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rij .meta a:hover { color: var(--inkt); }
+.rij a.pijl { text-decoration: none; align-self: start; }
+.rij a.pijl:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .rij.eigen:hover, .rij.eigen:focus-visible { background: var(--geel); }
 .rij.eigen:is(:hover, :focus-visible) :is(.meta, .meta b) { color: var(--inkt); }
 @media (max-width: 720px) {
