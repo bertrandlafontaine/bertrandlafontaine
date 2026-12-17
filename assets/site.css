@@ -264,9 +264,9 @@ body.home { --grond: var(--zand); }
 
 /* Kleurtest: documentairelijst en documentaireprojecten. */
 body.documentaire { --grond: var(--blauw); }
-.documentaire .voet { background: var(--zand); }
-.documentaire ::selection { background: var(--zand); }
-.documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: var(--zand); box-shadow: 0 0 0 100vmax var(--zand); }
+.documentaire .voet { background: #FFFFFF; }
+.documentaire ::selection { background: #FFFFFF; }
+.documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: #FFFFFF; box-shadow: 0 0 0 100vmax #FFFFFF; }
 
 /* Kleurtest: Moderatie en Nieuws. */
 body.moderatie { --grond: var(--blauw); }
