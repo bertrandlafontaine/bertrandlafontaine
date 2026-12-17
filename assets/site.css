@@ -256,3 +256,7 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 @media (max-width: 820px) { .voet-raster { grid-template-columns: 1fr 1fr; } .afvink { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .voet-raster { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .woordmerk :is(.streep, .marker), .woordmerk:hover :is(.streep, .marker) { transition: none; } }
+
+/* Kleurtest: uitsluitend de homepage. */
+body.home { --grond: var(--zand); }
+.home .voet { background: var(--blauw); }
