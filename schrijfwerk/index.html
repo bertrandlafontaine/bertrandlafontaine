@@ -14,16 +14,15 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..600&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
 <style>
-/* Schrijfwerk: filter op soort, met dezelfde handmatige markering als het menu. */
-.schrijfwerk-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px clamp(14px, 2.4vw, 32px); margin: 0 0 22px; }
+/* Schrijfwerk: afgeronde filterknoppen, onderscheiden van de hoofdnavigatie. */
+.schrijfwerk-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 22px; }
 .schrijfwerk-filter[hidden], #schrijfwerklijst > li[hidden] { display: none !important; }
-.schrijfwerk-filter button { position: relative; isolation: isolate; font-size: 16px; line-height: 1.4; padding: 8px 4px; margin-inline: -4px; min-height: 44px; }
-.schrijfwerk-filter button::before { content: ""; position: absolute; z-index: -1; inset: 20% -3px 16%; background: url(../assets/woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; pointer-events: none; }
-.schrijfwerk-filter button[aria-pressed="true"]::before, .schrijfwerk-filter button:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
-.schrijfwerk-filter button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-@media (hover: hover) { .schrijfwerk-filter button:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
-@media (max-width: 720px) { .schrijfwerk-filter { gap: 0 16px; margin-bottom: 16px; } }
-@media (prefers-reduced-motion: reduce) { .schrijfwerk-filter button::before { transition: none !important; } }
+.schrijfwerk-filter button { font-size: 15px; line-height: 1.4; padding: 8px 15px; min-height: 44px; border: 1px solid var(--inkt); border-radius: 999px; background: transparent; color: var(--inkt); text-decoration: none; transition: background-color .18s ease; }
+.schrijfwerk-filter button[aria-pressed="true"] { background-color: var(--blauw); }
+@media (hover: hover) { .schrijfwerk-filter button:hover { background-color: var(--blauw); } }
+.schrijfwerk-filter button:focus-visible { outline: 2px solid var(--inkt); outline-offset: 3px; }
+@media (max-width: 720px) { .schrijfwerk-filter { margin-bottom: 16px; } }
+@media (prefers-reduced-motion: reduce) { .schrijfwerk-filter button { transition: none; } }
 #schrijfwerklijst { border-bottom: 1px solid var(--lijn); }
 #schrijfwerklijst > li:last-child { border-bottom: 0; }
 </style>
