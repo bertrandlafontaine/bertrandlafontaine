@@ -223,13 +223,13 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 }
 
 /* Navigatie, Over, Nieuws, Contact en home-loops: de markeerstift veegt over het woord. Elke volgende link krijgt een iets andere haal */
-:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze) { position: relative; isolation: isolate; }
-:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze)::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
-:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
-:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
-@media (hover: hover) { :is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
-:is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze):focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
-@media (prefers-reduced-motion: reduce) { :is(:is(.kop nav, .voet nav, .voet-contact, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles, :where(#contact) .contactlinks) a, :where(.loops) .loop-titel, :where(.loops) .pauze)::before { transition: none !important; } }
+:is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze) { position: relative; isolation: isolate; }
+:is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze)::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
+:is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze):nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
+:is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze):nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
+@media (hover: hover) { :is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze):hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
+:is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze):focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
+@media (prefers-reduced-motion: reduce) { :is(:is(.kop nav, .onder, :where(#over) .lopend, :where(.nieuwslijst) .links, .alles) a, :where(.loops) .loop-titel, :where(.loops) .pauze)::before { transition: none !important; } }
 
 /* ---------- Voet ---------- */
 .voet { background: var(--zand); padding-block: clamp(44px, 5vw, 72px) 28px; }
@@ -237,6 +237,10 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 .voet a { text-decoration: none; }
 .voet nav, .voet-contact { display: grid; gap: 5px; justify-items: start; }
 .voet nav a, .voet-contact a, .onder a { padding-inline: 4px; margin-left: -4px; }
+/* Contact en voettekst: rustige onderlijning in plaats van markeergeel. */
+#contact .contactlinks a, .voet nav a, .voet-contact a { text-decoration: none; }
+:is(#contact .contactlinks, .voet nav, .voet-contact) a:is(:hover, :focus-visible) { background: none; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
 .onder { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 16px; margin-top: 28px; font-size: 14px; }
 .afvink { display: grid; width: min(420px, 100%); margin-left: -5px; }
 .afvink img { grid-area: 1 / 1; width: 100%; clip-path: inset(0 0 0 0); }
