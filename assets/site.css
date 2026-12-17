@@ -5,6 +5,7 @@
   --inkt: #252525;      /* antraciet */
   --geel: #FFE34A;      /* markeergeel uit prototype 1 (briefing: Broodthaers-geel #F8CD0D): altijd als vlak achter donkere tekst */
   --blauw: #D2E5F4;     /* lichtblauw: rustig vlak */
+  --rood: #9E3931;      /* dieprood uit de stijlgids */
   --zacht: #5F5E5A;     /* antraciet, lichter gezet voor metadata */
   --lijn: #DCDEDC;
 
@@ -270,9 +271,31 @@ body.documentaire { --grond: var(--blauw); }
 /* Kleurtest: Moderatie en Nieuws. */
 body.moderatie { --grond: var(--zand); }
 .moderatie .voet { background: var(--blauw); }
-body.nieuws { --grond: var(--geel); }
-.nieuws .kop { --grond: var(--zand); }
-.nieuws .voet { background: var(--zand); }
+body.nieuws {
+  --grond: var(--rood);
+  --inkt: #FFFFFF;
+  --zacht: #FFFFFF;
+  --lijn: #FFFFFF;
+}
+.nieuws .voet {
+  --grond: var(--blauw);
+  --inkt: #252525;
+  --zacht: #5F5E5A;
+  --lijn: #DCDEDC;
+  background: var(--blauw);
+  color: var(--inkt);
+}
+.nieuws .kop .woordmerk img:not(.marker) { filter: brightness(0) invert(1); }
+.nieuws .kop .woordmerk:focus-visible img:not(.marker) { filter: none; }
+.nieuws .kop nav a:focus-visible,
+.nieuws .nieuwslijst .links a:focus-visible,
+.nieuws .skip:focus { color: #252525; }
+@media (hover: hover) {
+  .nieuws .kop .woordmerk:hover img:not(.marker) { filter: none; }
+  .nieuws .kop nav a:hover,
+  .nieuws .nieuwslijst .links a:hover { color: #252525; }
+}
+.nieuws ::selection { background: var(--blauw); color: #252525; }
 .nieuws .nieuwslijst .links a::before {
   background: var(--zand);
   -webkit-mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
