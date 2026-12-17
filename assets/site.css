@@ -266,3 +266,15 @@ body.documentaire { --grond: var(--blauw); }
 .documentaire .voet { background: var(--zand); }
 .documentaire ::selection { background: var(--zand); }
 .documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: var(--zand); box-shadow: 0 0 0 100vmax var(--zand); }
+
+/* Kleurtest: Moderatie en Nieuws. */
+body.moderatie { --grond: var(--zand); }
+.moderatie .voet { background: var(--blauw); }
+body.nieuws { --grond: var(--geel); }
+.nieuws .kop { --grond: var(--zand); }
+.nieuws .voet { background: var(--zand); }
+.nieuws .nieuwslijst .links a::before {
+  background: var(--zand);
+  -webkit-mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
+  mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
+}
