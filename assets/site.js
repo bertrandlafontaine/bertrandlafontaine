@@ -82,18 +82,24 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   }, { threshold: 1 }).observe(merk);
 })();
 
-// Documentairelijst: speel alleen zichtbare fragmenten, zonder geluid en zonder vooraf alle video's te laden.
+// Documentairelijst: speel alleen zichtbare fragmenten, zonder geluid en laad loops kort voordat ze in beeld komen.
 (function () {
   var lijst = document.getElementById('documentairelijst'), knop = document.querySelector('.lijst-pauze');
   if (!lijst || !knop || !('IntersectionObserver' in window)) return;
-  var videos = Array.from(lijst.querySelectorAll('video.lijst-loop')), zichtbaar = new Set(), speelt = !rustig;
+  var videos = Array.from(lijst.querySelectorAll('video.lijst-loop')), zichtbaar = new Set(), nabij = new Set(), speelt = !rustig;
   if (!videos.length) return;
+  function bereid(video) {
+    if (!video.hasAttribute('src')) {
+      video.preload = 'auto';
+      video.src = video.dataset.src;
+    }
+  }
   function toon() {
     knop.textContent = speelt ? 'Pauzeer loops' : 'Speel loops af';
     videos.forEach(function (video) {
+      if (speelt && !document.hidden && (nabij.has(video) || zichtbaar.has(video))) bereid(video);
       if (speelt && zichtbaar.has(video) && !document.hidden) {
         video.muted = true;
-        if (!video.hasAttribute('src')) video.src = video.dataset.src;
         var p = video.play();
         if (p) p.catch(function () {});
       } else {
@@ -105,6 +111,13 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     video.addEventListener('playing', function () { video.classList.add('aan'); });
     video.addEventListener('error', function () { video.classList.remove('aan'); });
   });
+  var voorlader = new IntersectionObserver(function (rijen) {
+    rijen.forEach(function (rij) {
+      if (rij.isIntersecting) nabij.add(rij.target);
+      else nabij.delete(rij.target);
+    });
+    toon();
+  }, { rootMargin: '350px 0px', threshold: 0 });
   var kijker = new IntersectionObserver(function (rijen) {
     rijen.forEach(function (rij) {
       if (rij.isIntersecting && rij.intersectionRatio >= 0.15) zichtbaar.add(rij.target);
@@ -112,7 +125,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     });
     toon();
   }, { threshold: [0, 0.15] });
-  videos.forEach(function (video) { kijker.observe(video); });
+  videos.forEach(function (video) { voorlader.observe(video); kijker.observe(video); });
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
   if (beweging.addEventListener) beweging.addEventListener('change', function (e) {
     speelt = !e.matches;
