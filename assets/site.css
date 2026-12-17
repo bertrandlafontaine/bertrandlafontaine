@@ -260,3 +260,9 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 /* Kleurtest: uitsluitend de homepage. */
 body.home { --grond: var(--zand); }
 .home .voet { background: var(--blauw); }
+
+/* Kleurtest: documentairelijst en documentaireprojecten. */
+body.documentaire { --grond: var(--blauw); }
+.documentaire .voet { background: var(--zand); }
+.documentaire ::selection { background: var(--zand); }
+.documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: var(--zand); box-shadow: 0 0 0 100vmax var(--zand); }
