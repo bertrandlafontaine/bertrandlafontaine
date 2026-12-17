@@ -36,7 +36,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .skip:focus { left: var(--rand); top: 8px; z-index: 50; background: var(--geel); padding: 6px 10px; }
 .meta { font-size: 14px; line-height: 1.4; color: var(--zacht); }
 .meta b { font-weight: 500; color: var(--inkt); }
-.extern::after { content: " ↗"; font-size: .85em; }
+/* Externe pijl als getekend teken: geen emoji of ontbrekende glyph op mobiel/desktop. */
+.extern::after, .pijl-extern {
+  display: inline-block; width: .72em; height: .72em; vertical-align: .02em;
+  background-color: currentColor;
+  clip-path: polygon(0 90%, 10% 100%, 85% 25%, 85% 75%, 100% 75%, 100% 0, 25% 0, 25% 15%, 75% 15%);
+  forced-color-adjust: none;
+}
+.extern::after { content: ""; margin-inline-start: .35em; }
+.pijl-extern { width: .82em; height: .82em; }
+.rij a.pijl:hover .pijl-extern { opacity: .7; }
 
 /* ---------- Kop ---------- */
 .kop { position: sticky; top: 0; z-index: 20; height: var(--kop); background: var(--grond); display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-inline: var(--rand); }
