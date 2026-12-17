@@ -269,8 +269,8 @@ body.documentaire { --grond: var(--blauw); }
 .documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: var(--zand); box-shadow: 0 0 0 100vmax var(--zand); }
 
 /* Kleurtest: Moderatie en Nieuws. */
-body.moderatie { --grond: var(--zand); }
-.moderatie .voet { background: var(--blauw); }
+body.moderatie { --grond: var(--blauw); }
+.moderatie .voet { background: #FFFFFF; }
 body.nieuws {
   --grond: var(--rood);
   --inkt: #FFFFFF;
