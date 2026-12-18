@@ -136,3 +136,41 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   knop.hidden = false;
   toon();
 })();
+
+// Homepage: rolkrant, met pauzemogelijkheid en een statische versie bij minder beweging.
+(function () {
+  var rolkrant = document.getElementById('rolkrant');
+  if (!rolkrant) return;
+  var venster = rolkrant.querySelector('.rolkrant-venster');
+  var baan = rolkrant.querySelector('.rolkrant-baan');
+  var tekst = baan.firstElementChild;
+  var knop = rolkrant.querySelector('.rolkrant-pauze');
+  var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var gepauzeerd = false;
+  function stelIn() {
+    rolkrant.classList.toggle('is-bewegend', !beweging.matches);
+    knop.hidden = beweging.matches;
+    while (baan.children.length > 1) baan.lastElementChild.remove();
+    if (beweging.matches) return;
+    var breedte = tekst.getBoundingClientRect().width;
+    if (!breedte) return;
+    var aantal = Math.ceil(venster.clientWidth / breedte) + 1;
+    for (var i = 1; i < aantal; i++) {
+      var kopie = tekst.cloneNode(true);
+      kopie.setAttribute('aria-hidden', 'true');
+      baan.appendChild(kopie);
+    }
+    rolkrant.style.setProperty('--rolkrant-afstand', -breedte + 'px');
+    rolkrant.style.setProperty('--rolkrant-duur', breedte / 65 + 's');
+  }
+  knop.addEventListener('click', function () {
+    gepauzeerd = !gepauzeerd;
+    rolkrant.classList.toggle('is-gepauzeerd', gepauzeerd);
+    knop.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
+    knop.setAttribute('aria-label', gepauzeerd ? 'Speel rolkrant af' : 'Pauzeer rolkrant');
+  });
+  stelIn();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(stelIn);
+  if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
+  window.addEventListener('resize', stelIn);
+})();

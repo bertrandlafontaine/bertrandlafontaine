@@ -300,3 +300,36 @@ body.nieuws {
   -webkit-mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
   mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
 }
+
+/* Homepage: doorlopende rolkrant tussen de welkomsttekst en Over. */
+.rolkrant {
+  border-block: 1px solid var(--lijn);
+  padding-block: 18px;
+  font-family: var(--display);
+  font-size: clamp(24px, 2.5vw, 36px);
+  font-weight: 500;
+  letter-spacing: -.02em;
+  line-height: 1.2;
+}
+.rolkrant-venster { padding-inline: var(--rand); }
+.rolkrant.is-bewegend { display: flex; align-items: center; }
+.rolkrant.is-bewegend .rolkrant-venster { flex: 1; min-width: 0; overflow: hidden; padding-inline: 0; }
+.rolkrant.is-bewegend .rolkrant-baan {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  animation: rolkrant-scroll var(--rolkrant-duur, 40s) linear infinite;
+}
+.rolkrant.is-bewegend .rolkrant-tekst { flex: none; }
+.rolkrant.is-bewegend .rolkrant-tekst::after { content: " – "; white-space: pre; }
+.rolkrant.is-gepauzeerd .rolkrant-baan { animation-play-state: paused; }
+.rolkrant-pauze { flex: none; margin-inline: 12px var(--rand); font: 14px/1.4 var(--tekst); color: var(--zacht); letter-spacing: normal; }
+.rolkrant-pauze:hover { color: var(--inkt); text-decoration: underline; text-underline-offset: 3px; }
+@keyframes rolkrant-scroll { to { transform: translateX(var(--rolkrant-afstand)); } }
+@media (prefers-reduced-motion: reduce) {
+  .rolkrant.is-bewegend { display: block; }
+  .rolkrant.is-bewegend .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
+  .rolkrant.is-bewegend .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
+  .rolkrant.is-bewegend .rolkrant-tekst::after { content: none; }
+  .rolkrant .rolkrant-tekst[aria-hidden="true"], .rolkrant .rolkrant-pauze { display: none; }
+}
