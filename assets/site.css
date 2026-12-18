@@ -269,8 +269,7 @@ body.documentaire { --grond: var(--blauw); }
 .documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: #FFFFFF; box-shadow: 0 0 0 100vmax #FFFFFF; }
 
 /* Kleurtest: Moderatie en Nieuws. */
-body.moderatie { --grond: var(--blauw); }
-.moderatie .voet { background: #FFFFFF; }
+/* Moderatie gebruikt opnieuw de oorspronkelijke witte grond en zandkleurige footer. */
 body.nieuws {
   --grond: var(--rood);
   --inkt: #FFFFFF;
