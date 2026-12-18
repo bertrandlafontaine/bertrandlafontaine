@@ -14,7 +14,7 @@ var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   });
 })();
 
-// Videoloops. Op de homepage spelen de elf loops na elkaar: de volgende laadt onzichtbaar vooraf.
+// Videoloops. Op de homepage spelen de loops na elkaar: de volgende laadt onzichtbaar vooraf.
 (function () {
   var eerste = document.querySelector('.doek video');
   if (!eerste) return;
@@ -44,7 +44,7 @@ var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     nieuw.addEventListener('playing', function () {
       nr = (nr + 1) % loops.length;
       nieuw.classList.add('aan'); oud.classList.remove('aan');
-      var naam = titel.querySelector('em'), jaar = titel.querySelector('.loop-jaar');
+      var naam = titel.querySelector('.loop-naam, em'), jaar = titel.querySelector('.loop-jaar');
       if (naam && jaar && loops[nr].naam !== undefined) {
         naam.textContent = loops[nr].naam;
         jaar.textContent = ' (' + loops[nr].jaar + ')';
