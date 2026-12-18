@@ -321,7 +321,7 @@ body.nieuws {
   animation: rolkrant-scroll var(--rolkrant-duur, 40s) linear infinite;
 }
 .rolkrant.is-bewegend .rolkrant-tekst { flex: none; }
-.rolkrant.is-bewegend .rolkrant-tekst::after { content: " – "; white-space: pre; }
+.rolkrant.is-bewegend .rolkrant-tekst::after { content: " • "; white-space: pre; }
 .rolkrant.is-gepauzeerd .rolkrant-baan { animation-play-state: paused; }
 .rolkrant-pauze { flex: none; margin-inline: 12px var(--rand); font: 14px/1.4 var(--tekst); color: var(--zacht); letter-spacing: normal; }
 .rolkrant-pauze:hover { color: var(--inkt); text-decoration: underline; text-underline-offset: 3px; }
