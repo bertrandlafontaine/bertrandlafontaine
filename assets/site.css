@@ -303,7 +303,11 @@ body.nieuws {
 
 /* Homepage: doorlopende rolkrant tussen de welkomsttekst en Over. */
 .rolkrant {
-  border-block: 1px solid var(--lijn);
+  background: var(--rood);
+  color: #FFFFFF;
+  --inkt: #FFFFFF;
+  --zacht: #FFFFFF;
+  border-block: 1px solid var(--rood);
   padding-block: 18px;
   font-family: var(--display);
   font-size: clamp(24px, 2.5vw, 36px);
