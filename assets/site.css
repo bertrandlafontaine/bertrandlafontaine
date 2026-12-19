@@ -366,7 +366,7 @@ body.nieuws {
 }
 
 /* Klikbare rolkrant: rustige witte onderlijning, pauze bij aanwijzen. */
-.rolkrant-tekst a { color: inherit; text-decoration: none; }
+.rolkrant-tekst a { color: inherit; text-decoration: none; padding-inline: .35em; }
 .rolkrant-tekst a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 @media (hover: hover) {
   .rolkrant-venster:hover .rolkrant-baan { animation-play-state: paused; }
