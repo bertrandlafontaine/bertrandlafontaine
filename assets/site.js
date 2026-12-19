@@ -146,8 +146,10 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var tekst = baan.firstElementChild;
   var knop = rolkrant.querySelector('.rolkrant-pauze');
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var gepauzeerd = false;
+  var gepauzeerd = false, herbereken = false;
   function stelIn() {
+    if (rolkrant.querySelector(':focus-visible')) { herbereken = true; return; }
+    herbereken = false;
     rolkrant.classList.toggle('is-bewegend', !beweging.matches);
     knop.hidden = beweging.matches;
     while (baan.children.length > 1) baan.lastElementChild.remove();
@@ -158,6 +160,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     for (var i = 1; i < aantal; i++) {
       var kopie = tekst.cloneNode(true);
       kopie.setAttribute('aria-hidden', 'true');
+      kopie.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
       baan.appendChild(kopie);
     }
     rolkrant.style.setProperty('--rolkrant-afstand', -breedte + 'px');
@@ -173,4 +176,9 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(stelIn);
   if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
   window.addEventListener('resize', stelIn);
+  rolkrant.addEventListener('focusout', function () {
+    requestAnimationFrame(function () {
+      if (herbereken && !rolkrant.querySelector(':focus-visible')) stelIn();
+    });
+  });
 })();

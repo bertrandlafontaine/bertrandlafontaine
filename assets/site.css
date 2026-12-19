@@ -364,3 +364,17 @@ body.nieuws {
 @media (max-width: 700px) {
   .over-notitie .instantfoto { width: min(25%, calc((80vh - var(--kop)) * .48)); }
 }
+
+/* Klikbare rolkrant: rustige witte onderlijning, pauze bij aanwijzen. */
+.rolkrant-tekst a { color: inherit; text-decoration: none; }
+.rolkrant-tekst a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+@media (hover: hover) {
+  .rolkrant-venster:hover .rolkrant-baan { animation-play-state: paused; }
+}
+/* Met het toetsenbord zijn alle oorspronkelijke links tegelijk zichtbaar en bereikbaar. */
+.rolkrant.is-bewegend:has(:focus-visible) { display: block; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst::after { content: none; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst[aria-hidden="true"] { display: none; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
