@@ -69,7 +69,7 @@ def loop(bron, slug):
 # ---------------------------------------------------------------- vaste inhoud (uit masterbriefing v16)
 
 NAV = [('Documentaire', 'documentaire/'), ('Schrijfwerk', 'schrijfwerk/'), ('Moderatie', 'moderatie/'),
-       ('Nieuws', 'nieuws/'), ('Over', '#over'), ('Contact', '#contact')]
+       ('Nieuws', 'nieuws/'), ('Over', '#over'), ('Contact', 'contact/')]
 
 # Volgorde van de elf loops op de homepage
 HOMELOOPS = ['de-canvasconnectie', 'francis-alys', 'future-fusion', 'heilige-huisjes', 'houses-for-the-common-good',
@@ -275,9 +275,6 @@ def home():
 <script>{SCHUD}</script>
 <section class="wrap sectie" id="over"><h2>Over</h2><div class="lopend groot">{''.join(f'<p>{p}</p>' for p in OVER)}</div></section>
 <figure class="over-beeld"><img src="assets/beeld/over2.webp" alt="Bertrand Lafontaine kijkt tijdens filmopnames naar een monitor" loading="lazy" width="1920" height="1080"></figure>
-<section class="wrap sectie"><h2>Nieuws</h2><div><div class="nieuwslijst">{''.join(nieuwsitem(n, '') for n in NIEUWS[:3])}</div><p class="alles"><a class="verder" href="nieuws/">Alle nieuwsberichten</a></p></div></section>
-<section class="wrap sectie" id="contact"><h2>Contact</h2><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></section>
-<img class="volbreed" src="{CONTACTBEELD}" alt="Een lege zwarte stoel in een straat in Venetië" loading="lazy" width="1920" height="1080">
 '''
     pagina('', NAAM, body, ogbeeld=_films['ark']['img'])
 
@@ -380,6 +377,13 @@ def nieuws():
     pagina('nieuws/', 'Nieuws', f'{paginakop("Nieuws")}<div class="wrap">{groepen}</div>', 'Nieuws', 'Premières, vertoningen, publicaties en gesprekken.')
 
 
+def contact():
+    body = f'''{paginakop("Contact")}
+<div class="wrap contactpagina" id="contact"><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></div>
+<img class="volbreed" src="../{CONTACTBEELD}" alt="Een lege zwarte stoel in een straat in Venetië" loading="lazy" width="1920" height="1080">'''
+    pagina('contact/', 'Contact', body, 'Contact', 'Neem contact op met Bertrand Lafontaine, filmmaker, schrijver en moderator.', CONTACTBEELD)
+
+
 def privacy():
     pagina('privacy/', 'Privacy', f'{paginakop("Privacy")}<div class="wrap projecttekst"><div class="lopend">{"".join(f"<p>{E(p)}</p>" for p in PRIVACY)}</div></div>')
 
@@ -394,5 +398,6 @@ if __name__ == '__main__':
         schrijf_detail(i, t)
     moderatie()
     nieuws()
+    contact()
     privacy()
     print(f'Klaar: {len(FG)} producties ({len(FILMS)} uitgelicht), {len(LIJST)} teksten ({len(TEKST)} uitgelicht), {len(MODERATIE)} moderaties, {len(NIEUWS)} nieuwsberichten.')
