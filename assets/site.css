@@ -380,7 +380,7 @@ body.nieuws {
 .rolkrant.is-bewegend:has(:focus-visible) .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
 
 /* Homepage: tweede, tragere rolkrant met beelden en videofragmenten. */
-.beeldrol { --beeldrol-gap: 10px; padding-block: 10px; border-bottom: 1px solid var(--lijn); background: var(--grond); }
+.beeldrol { --beeldrol-gap: 10px; padding-block: 10px; background: var(--grond); }
 .beeldrol-venster { overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
 .beeldrol-baan { display: flex; width: max-content; }
 .beeldrol-reeks { display: flex; flex: none; align-items: center; gap: var(--beeldrol-gap); padding-inline-end: var(--beeldrol-gap); }
