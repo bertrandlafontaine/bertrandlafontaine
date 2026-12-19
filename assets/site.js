@@ -137,66 +137,24 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   toon();
 })();
 
-// Homepage: rolkrant, met pauzemogelijkheid en een statische versie bij minder beweging.
+// Homepage: twee rolkranten met een gezamenlijke omlooptijd.
 (function () {
-  var rolkrant = document.getElementById('rolkrant');
-  if (!rolkrant) return;
-  var venster = rolkrant.querySelector('.rolkrant-venster');
-  var baan = rolkrant.querySelector('.rolkrant-baan');
-  var tekst = baan.firstElementChild;
-  var knop = rolkrant.querySelector('.rolkrant-pauze');
+  var groep = document.getElementById('rolkranten');
+  if (!groep) return;
+  var tekstrol = document.getElementById('rolkrant');
+  var beeldrol = document.getElementById('beeldrol');
+  var tekstvenster = tekstrol.querySelector('.rolkrant-venster');
+  var beeldvenster = beeldrol.querySelector('.beeldrol-venster');
+  var tekstbaan = tekstrol.querySelector('.rolkrant-baan');
+  var beeldbaan = beeldrol.querySelector('.beeldrol-baan');
+  var tekst = tekstbaan.firstElementChild, reeks = beeldbaan.firstElementChild;
+  var knoppen = [tekstrol.querySelector('.rolkrant-pauze'), beeldrol.querySelector('.beeldrol-pauze')];
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var gepauzeerd = false, herbereken = false;
-  function stelIn() {
-    if (rolkrant.querySelector(':focus-visible')) { herbereken = true; return; }
-    herbereken = false;
-    rolkrant.classList.toggle('is-bewegend', !beweging.matches);
-    knop.hidden = beweging.matches;
-    while (baan.children.length > 1) baan.lastElementChild.remove();
-    if (beweging.matches) return;
-    var breedte = tekst.getBoundingClientRect().width;
-    if (!breedte) return;
-    var aantal = Math.ceil(venster.clientWidth / breedte) + 1;
-    for (var i = 1; i < aantal; i++) {
-      var kopie = tekst.cloneNode(true);
-      kopie.setAttribute('aria-hidden', 'true');
-      kopie.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
-      baan.appendChild(kopie);
-    }
-    rolkrant.style.setProperty('--rolkrant-afstand', -breedte + 'px');
-    rolkrant.style.setProperty('--rolkrant-duur', breedte / 65 + 's');
-  }
-  knop.addEventListener('click', function () {
-    gepauzeerd = !gepauzeerd;
-    rolkrant.classList.toggle('is-gepauzeerd', gepauzeerd);
-    knop.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
-    knop.setAttribute('aria-label', gepauzeerd ? 'Speel rolkrant af' : 'Pauzeer rolkrant');
-  });
-  stelIn();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(stelIn);
-  if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
-  window.addEventListener('resize', stelIn);
-  rolkrant.addEventListener('focusout', function () {
-    requestAnimationFrame(function () {
-      if (herbereken && !rolkrant.querySelector(':focus-visible')) stelIn();
-    });
-  });
-})();
-
-// Homepage: beeldrol. Videofragmenten starten pas wanneer ze in beeld komen.
-(function () {
-  var rol = document.getElementById('beeldrol');
-  if (!rol) return;
-  var venster = rol.querySelector('.beeldrol-venster');
-  var baan = rol.querySelector('.beeldrol-baan');
-  var reeks = baan.firstElementChild;
-  var knop = rol.querySelector('.beeldrol-pauze');
-  var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var gepauzeerd = false, zichtbaar = new Set(), inBeeld = false;
+  var gepauzeerd = false, zichtbaar = new Set(), inBeeld = false, herbereken = false;
   function toon() {
-    var spelen = !gepauzeerd && !beweging.matches && !document.hidden && inBeeld && !rol.querySelector(':focus-visible');
-    rol.classList.toggle('is-buitenbeeld', !inBeeld || document.hidden);
-    rol.querySelectorAll('video').forEach(function (video) {
+    var spelen = !gepauzeerd && !beweging.matches && !document.hidden && inBeeld && !groep.querySelector(':focus-visible');
+    groep.classList.toggle('is-buitenbeeld', !inBeeld || document.hidden);
+    beeldrol.querySelectorAll('video').forEach(function (video) {
       if (spelen && zichtbaar.has(video)) {
         if (!video.hasAttribute('src')) {
           video.preload = 'auto';
@@ -231,21 +189,11 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     });
     kopie.remove();
   }
-  function stelIn() {
-    var actief = !beweging.matches;
-    rol.classList.toggle('is-bewegend', actief);
-    knop.hidden = !actief;
-    if (!actief) {
-      while (baan.children.length > 1) verwijder(baan.lastElementChild);
-      toon();
-      return;
-    }
-    var breedte = reeks.getBoundingClientRect().width;
-    if (!breedte) return;
+  function vul(baan, bron, venster, breedte) {
     var aantal = Math.ceil(venster.clientWidth / breedte) + 1;
     while (baan.children.length > aantal) verwijder(baan.lastElementChild);
     while (baan.children.length < aantal) {
-      var kopie = reeks.cloneNode(true);
+      var kopie = bron.cloneNode(true);
       kopie.setAttribute('aria-hidden', 'true');
       kopie.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
       kopie.querySelectorAll('video').forEach(function (video) {
@@ -256,8 +204,57 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
       baan.appendChild(kopie);
       observeer(kopie);
     }
-    rol.style.setProperty('--beeldrol-afstand', -breedte + 'px');
-    rol.style.setProperty('--beeldrol-duur', breedte / 40 + 's');
+  }
+  // Faseverschil dat gekoppelde titels en beelden gemiddeld dichter bij elkaar brengt.
+  // De verschillende breedtes en projecten zonder beeld blijven visueel intact.
+  function fase(tekstbreedte, beeldbreedte) {
+    var titels = new Map(), tekstLinks = tekst.querySelectorAll('a');
+    var tr = tekst.getBoundingClientRect(), br = reeks.getBoundingClientRect();
+    tekstLinks.forEach(function (a) {
+      var r = a.getBoundingClientRect();
+      titels.set(a.getAttribute('href'), (r.left - tr.left + r.width / 2 - tekstvenster.clientWidth / 2) / tekstbreedte);
+    });
+    var somSin = 0, somCos = 0;
+    reeks.querySelectorAll('a').forEach(function (a) {
+      var sleutel = a.getAttribute('href');
+      if (!titels.has(sleutel)) return;
+      var r = a.getBoundingClientRect();
+      var b = (r.left - br.left + r.width / 2 - beeldvenster.clientWidth / 2) / beeldbreedte;
+      var hoek = 2 * Math.PI * (b - titels.get(sleutel));
+      somSin += Math.sin(hoek); somCos += Math.cos(hoek);
+    });
+    return ((Math.atan2(somSin, somCos) / (2 * Math.PI)) + 1) % 1;
+  }
+  function stelIn() {
+    if (groep.querySelector(':focus-visible') && !beweging.matches) { herbereken = true; return; }
+    herbereken = false;
+    groep.classList.remove('is-gereed');
+    var actief = !beweging.matches;
+    tekstrol.classList.toggle('is-bewegend', actief);
+    beeldrol.classList.toggle('is-bewegend', actief);
+    knoppen.forEach(function (knop) { knop.hidden = !actief; });
+    if (!actief) {
+      while (tekstbaan.children.length > 1) verwijder(tekstbaan.lastElementChild);
+      while (beeldbaan.children.length > 1) verwijder(beeldbaan.lastElementChild);
+      toon();
+      return;
+    }
+    tekstvenster.scrollLeft = 0; beeldvenster.scrollLeft = 0;
+    var tekstbreedte = tekst.getBoundingClientRect().width;
+    var beeldbreedte = reeks.getBoundingClientRect().width;
+    if (!tekstbreedte || !beeldbreedte) return;
+    var duur = tekstbreedte / 65;
+    var start = fase(tekstbreedte, beeldbreedte);
+    vul(tekstbaan, tekst, tekstvenster, tekstbreedte);
+    vul(beeldbaan, reeks, beeldvenster, beeldbreedte);
+    tekstrol.style.setProperty('--rolkrant-afstand', -tekstbreedte + 'px');
+    tekstrol.style.setProperty('--rolkrant-duur', duur + 's');
+    beeldrol.style.setProperty('--beeldrol-afstand', -beeldbreedte + 'px');
+    beeldrol.style.setProperty('--beeldrol-duur', duur + 's');
+    beeldrol.style.setProperty('--beeldrol-start', -start * duur + 's');
+    // Verwerk eerst de meting; start vervolgens beide animaties in hetzelfde frame.
+    void groep.offsetWidth;
+    groep.classList.add('is-gereed');
     toon();
   }
   observeer(reeks);
@@ -265,23 +262,30 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     new IntersectionObserver(function (entries) {
       inBeeld = entries[0].isIntersecting;
       toon();
-    }).observe(rol);
+    }).observe(groep);
   } else { inBeeld = true; }
-  knop.addEventListener('click', function () {
-    gepauzeerd = !gepauzeerd;
-    rol.classList.toggle('is-gepauzeerd', gepauzeerd);
-    knop.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
-    knop.setAttribute('aria-label', gepauzeerd ? 'Speel beeldrolkrant af' : 'Pauzeer beeldrolkrant');
-    toon();
+  knoppen.forEach(function (knop) {
+    knop.addEventListener('click', function () {
+      gepauzeerd = !gepauzeerd;
+      groep.classList.toggle('is-gepauzeerd', gepauzeerd);
+      knoppen.forEach(function (k, i) {
+        k.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
+        k.setAttribute('aria-label', (gepauzeerd ? 'Speel beide rolkranten af' : 'Pauzeer beide rolkranten'));
+      });
+      toon();
+    });
   });
-  rol.addEventListener('focusin', function (e) {
-    if (e.target.matches('a:focus-visible')) {
+  groep.addEventListener('focusin', function (e) {
+    if (e.target.matches('.beeldrol-kaart:focus-visible')) {
       requestAnimationFrame(function () { e.target.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' }); toon(); });
     } else toon();
   });
-  rol.addEventListener('focusout', function () {
+  groep.addEventListener('focusout', function () {
     requestAnimationFrame(function () {
-      if (!rol.querySelector(':focus-visible') && !beweging.matches) venster.scrollLeft = 0;
+      if (!groep.querySelector(':focus-visible') && !beweging.matches) {
+        beeldvenster.scrollLeft = 0;
+        if (herbereken) stelIn();
+      }
       toon();
     });
   });
@@ -289,4 +293,5 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   window.addEventListener('resize', stelIn);
   document.addEventListener('visibilitychange', toon);
   stelIn();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(stelIn);
 })();

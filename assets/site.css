@@ -372,12 +372,12 @@ body.nieuws {
   .rolkrant-venster:hover .rolkrant-baan { animation-play-state: paused; }
 }
 /* Met het toetsenbord zijn alle oorspronkelijke links tegelijk zichtbaar en bereikbaar. */
-.rolkrant.is-bewegend:has(:focus-visible) { display: block; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst::after { content: none; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst[aria-hidden="true"] { display: none; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
+.rolkranten:has(:focus-visible) .rolkrant.is-bewegend { display: block; }
+.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
+.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
+.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-tekst::after { content: none; }
+.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-tekst[aria-hidden="true"] { display: none; }
+.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
 
 /* Homepage: tweede, tragere rolkrant met beelden en videofragmenten. */
 .beeldrol { --beeldrol-gap: 10px; padding-block: clamp(22px, 2.4vw, 32px) 10px; background: var(--grond); }
@@ -398,9 +398,9 @@ body.nieuws {
 @keyframes beeldrol-scroll { to { transform: translateX(var(--beeldrol-afstand)); } }
 @media (hover: hover) { .beeldrol-venster:hover .beeldrol-baan { animation-play-state: paused; } }
 /* Toetsenbord: stilstaande, horizontaal scrollbare beelden, zonder kopieën. */
-.beeldrol.is-bewegend:has(:focus-visible) .beeldrol-venster { overflow-x: auto; }
-.beeldrol.is-bewegend:has(:focus-visible) .beeldrol-baan { animation: none; transform: none; }
-.beeldrol.is-bewegend:has(:focus-visible) .beeldrol-reeks[aria-hidden="true"] { display: none; }
+.rolkranten:has(:focus-visible) .beeldrol.is-bewegend .beeldrol-venster { overflow-x: auto; }
+.rolkranten:has(:focus-visible) .beeldrol.is-bewegend .beeldrol-baan { animation: none; transform: none; }
+.rolkranten:has(:focus-visible) .beeldrol.is-bewegend .beeldrol-reeks[aria-hidden="true"] { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .beeldrol.is-bewegend { display: block; }
   .beeldrol.is-bewegend .beeldrol-venster { overflow-x: auto; }
@@ -410,3 +410,11 @@ body.nieuws {
 
 /* Contact heeft een eigen pagina, met dezelfde verzorgde tekstvormgeving. */
 .contactpagina { padding-bottom: clamp(36px, 6vw, 84px); }
+
+/* Beide rolkranten doorlopen dezelfde cyclus en pauzeren samen. */
+.rolkranten:not(.is-gereed) :is(.rolkrant-baan, .beeldrol-baan) { animation-name: none; }
+.beeldrol.is-bewegend .beeldrol-baan { animation-delay: var(--beeldrol-start, 0s); }
+.rolkranten:is(.is-gepauzeerd, .is-buitenbeeld) :is(.rolkrant-baan, .beeldrol-baan) { animation-play-state: paused; }
+@media (hover: hover) {
+  .rolkranten:has(.rolkrant-venster:hover, .beeldrol-venster:hover) :is(.rolkrant-baan, .beeldrol-baan) { animation-play-state: paused; }
+}
