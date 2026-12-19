@@ -347,7 +347,7 @@ body.nieuws {
   aspect-ratio: 54 / 86;
   left: 25%;
   top: 52%;
-  transform: translate(-50%, -50%) rotate(-5deg);
+  transform: translate(-50%, -50%) rotate(5deg);
   background: #faf9f5;
   box-shadow: .22vw .35vw .6vw #342a204d, 0 .05vw .14vw #342a2033;
   border: 1px solid #e8e5de;
