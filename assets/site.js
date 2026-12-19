@@ -182,3 +182,111 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     });
   });
 })();
+
+// Homepage: beeldrol. Videofragmenten starten pas wanneer ze in beeld komen.
+(function () {
+  var rol = document.getElementById('beeldrol');
+  if (!rol) return;
+  var venster = rol.querySelector('.beeldrol-venster');
+  var baan = rol.querySelector('.beeldrol-baan');
+  var reeks = baan.firstElementChild;
+  var knop = rol.querySelector('.beeldrol-pauze');
+  var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var gepauzeerd = false, zichtbaar = new Set(), inBeeld = false;
+  function toon() {
+    var spelen = !gepauzeerd && !beweging.matches && !document.hidden && inBeeld && !rol.querySelector(':focus-visible');
+    rol.classList.toggle('is-buitenbeeld', !inBeeld || document.hidden);
+    rol.querySelectorAll('video').forEach(function (video) {
+      if (spelen && zichtbaar.has(video)) {
+        if (!video.hasAttribute('src')) {
+          video.preload = 'auto';
+          video.src = video.dataset.src;
+        }
+        video.muted = true;
+        if (video.paused) { var p = video.play(); if (p) p.catch(function () {}); }
+      } else { video.pause(); }
+    });
+  }
+  var kijker = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting && e.intersectionRatio >= .15) zichtbaar.add(e.target);
+      else zichtbaar.delete(e.target);
+    });
+    toon();
+  }, { threshold: [0, .15] }) : null;
+  function observeer(kopie) {
+    kopie.querySelectorAll('video').forEach(function (video) {
+      video.addEventListener('playing', function () { video.classList.add('aan'); });
+      video.addEventListener('error', function () { video.classList.remove('aan'); });
+      if (kijker) kijker.observe(video);
+    });
+  }
+  function verwijder(kopie) {
+    kopie.querySelectorAll('video').forEach(function (video) {
+      if (kijker) kijker.unobserve(video);
+      zichtbaar.delete(video);
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+    });
+    kopie.remove();
+  }
+  function stelIn() {
+    var actief = !beweging.matches;
+    rol.classList.toggle('is-bewegend', actief);
+    knop.hidden = !actief;
+    if (!actief) {
+      while (baan.children.length > 1) verwijder(baan.lastElementChild);
+      toon();
+      return;
+    }
+    var breedte = reeks.getBoundingClientRect().width;
+    if (!breedte) return;
+    var aantal = Math.ceil(venster.clientWidth / breedte) + 1;
+    while (baan.children.length > aantal) verwijder(baan.lastElementChild);
+    while (baan.children.length < aantal) {
+      var kopie = reeks.cloneNode(true);
+      kopie.setAttribute('aria-hidden', 'true');
+      kopie.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+      kopie.querySelectorAll('video').forEach(function (video) {
+        video.removeAttribute('src');
+        video.classList.remove('aan');
+        video.preload = 'none';
+      });
+      baan.appendChild(kopie);
+      observeer(kopie);
+    }
+    rol.style.setProperty('--beeldrol-afstand', -breedte + 'px');
+    rol.style.setProperty('--beeldrol-duur', breedte / 40 + 's');
+    toon();
+  }
+  observeer(reeks);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      inBeeld = entries[0].isIntersecting;
+      toon();
+    }).observe(rol);
+  } else { inBeeld = true; }
+  knop.addEventListener('click', function () {
+    gepauzeerd = !gepauzeerd;
+    rol.classList.toggle('is-gepauzeerd', gepauzeerd);
+    knop.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
+    knop.setAttribute('aria-label', gepauzeerd ? 'Speel beeldrolkrant af' : 'Pauzeer beeldrolkrant');
+    toon();
+  });
+  rol.addEventListener('focusin', function (e) {
+    if (e.target.matches('a:focus-visible')) {
+      requestAnimationFrame(function () { e.target.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' }); toon(); });
+    } else toon();
+  });
+  rol.addEventListener('focusout', function () {
+    requestAnimationFrame(function () {
+      if (!rol.querySelector(':focus-visible') && !beweging.matches) venster.scrollLeft = 0;
+      toon();
+    });
+  });
+  if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
+  window.addEventListener('resize', stelIn);
+  document.addEventListener('visibilitychange', toon);
+  stelIn();
+})();
