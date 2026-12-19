@@ -260,7 +260,7 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 @media (prefers-reduced-motion: reduce) { .woordmerk :is(.streep, .marker), .woordmerk:hover :is(.streep, .marker) { transition: none; } }
 
 /* Kleurtest: uitsluitend de homepage. */
-body.home { --grond: var(--zand); }
+body.home { --grond: var(--zand); --lijn: var(--inkt); }
 .home .voet { background: var(--blauw); }
 
 /* Kleurtest: documentairelijst en documentaireprojecten. */
