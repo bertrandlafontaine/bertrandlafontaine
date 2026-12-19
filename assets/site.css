@@ -384,7 +384,7 @@ body.nieuws {
 .beeldrol-venster { overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
 .beeldrol-baan { display: flex; width: max-content; }
 .beeldrol-reeks { display: flex; flex: none; align-items: center; gap: var(--beeldrol-gap); padding-inline-end: var(--beeldrol-gap); }
-.beeldrol-kaart { position: relative; display: block; flex: none; width: clamp(164px, 17vw, 260px); aspect-ratio: 16 / 9; overflow: hidden; background: var(--blauw); }
+.beeldrol-kaart { position: relative; display: block; flex: none; width: clamp(188px, 20vw, 300px); aspect-ratio: 16 / 9; overflow: hidden; background: var(--blauw); }
 .beeldrol-kaart > :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .beeldrol-kaart > video { inset: -2px; width: calc(100% + 4px); height: calc(100% + 4px); max-width: none; opacity: 0; pointer-events: none; }
 .beeldrol-kaart > video.aan { opacity: 1; }
