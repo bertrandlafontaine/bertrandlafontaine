@@ -233,6 +233,16 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 }
 .kop nav a:is(:hover, :focus-visible) { text-underline-offset: 6px; }
 
+/* Over: handmatige gele markeerstift op de drie verwijzingen in de biografie. */
+.overpagina #over .lopend a { position: relative; isolation: isolate; }
+.overpagina #over .lopend a::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; pointer-events: none; }
+.overpagina #over .lopend a:nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
+.overpagina #over .lopend a:nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
+@media (hover: hover) { .overpagina #over .lopend a:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
+.overpagina #over .lopend a:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
+.overpagina #over .lopend a:is(:hover, :focus-visible) { text-decoration-thickness: 1px; }
+@media (prefers-reduced-motion: reduce) { .overpagina #over .lopend a::before { transition: none !important; } }
+
 /* ---------- Voet ---------- */
 .voet { background: var(--zand); padding-block: clamp(44px, 5vw, 72px) 28px; }
 .voet-raster { display: grid; grid-template-columns: 6fr 3fr 3fr; gap: 36px 24px; align-items: start; }
