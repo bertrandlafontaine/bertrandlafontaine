@@ -1,3 +1,4 @@
+var engels = document.documentElement.lang === 'en';
 var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Mobiel menu
@@ -22,7 +23,7 @@ var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var actief = eerste, speelt = !rustig;
   function speel(v) { var p = v.play(); if (p) p.catch(function () {}); }
   function toon() {
-    if (knop) { knop.hidden = false; knop.textContent = speelt ? 'Pauzeer' : 'Speel af'; }
+    if (knop) { knop.hidden = false; knop.textContent = speelt ? (engels ? 'Pause' : 'Pauzeer') : (engels ? 'Play' : 'Speel af'); }
     if (speelt) speel(actief); else actief.pause();
   }
   if (knop) knop.addEventListener('click', function () { speelt = !speelt; toon(); });
@@ -95,7 +96,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     }
   }
   function toon() {
-    knop.textContent = speelt ? 'Pauzeer loops' : 'Speel loops af';
+    knop.textContent = speelt ? (engels ? 'Pause loops' : 'Pauzeer loops') : (engels ? 'Play loops' : 'Speel loops af');
     videos.forEach(function (video) {
       if (speelt && !document.hidden && (nabij.has(video) || zichtbaar.has(video))) bereid(video);
       if (speelt && zichtbaar.has(video) && !document.hidden) {
@@ -163,7 +164,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     links.forEach(function (a) { if (a === link) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     gekozen = link;
     zetBijschrift(link);
-    kader.title = 'Bekijk ' + link.textContent + ' op Vimeo';
+    kader.title = (engels ? 'Watch ' : 'Bekijk ') + link.textContent + (engels ? ' on Vimeo' : ' op Vimeo');
     kader.src = afspeler.toString();
     venster.hidden = false;
     bijschrift.hidden = false;
@@ -252,7 +253,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     laden.src = huidig.src;
   }
   function zetPauze() {
-    pauze.textContent = speelt ? 'Pauzeer' : 'Speel af';
+    pauze.textContent = speelt ? (engels ? 'Pause' : 'Pauzeer') : (engels ? 'Play' : 'Speel af');
     pauze.setAttribute('aria-pressed', String(!speelt));
     plan();
   }
