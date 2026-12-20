@@ -349,7 +349,7 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
 .home .lopend.groot, .contactpagina .lopend.groot { font-size: 18px; line-height: 1.6; max-width: 760px; }
 .contactpagina > h1 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -.02em; line-height: 1.1; }
 
-.contact .voet { --grond: var(--rood); --inkt: #FFFFFF; --zacht: #FFFFFF; --lijn: #FFFFFF; background: var(--rood); color: var(--inkt); }
+.contact .voet { background: var(--blauw); }
 .contact .voet .afvink img:not(.marker) { filter: brightness(0); }
 .contact .voet .onder a::before { display: none; }
 .contact .voet .onder a:is(:hover, :focus-visible) { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
