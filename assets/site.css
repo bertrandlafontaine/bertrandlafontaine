@@ -62,7 +62,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .woordmerk:focus-visible :is(.streep, .marker) { clip-path: inset(0); }
 .kop nav { display: flex; gap: clamp(14px, 1.8vw, 26px); }
 .kop nav a { text-decoration: none; font-size: 16px; padding: 2px 4px; margin-inline: -4px; }
-.kop nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
+.kop nav a:is([aria-current], :hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
 .menuknop { display: none; width: 44px; height: 44px; margin-right: -10px; place-items: center; }
 .menuknop i, .menuknop i::before { display: block; width: 24px; height: 2px; background: var(--inkt); transition: transform .2s, translate .2s; }
 .menuknop i { translate: 0 -4px; }
@@ -233,12 +233,11 @@ summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; t
 }
 
 /* Rustige onderlijning voor gewone links; alleen de handgeschreven naam houdt de markeerstift. */
-:is(.kop nav, .onder, .nieuwslijst .links, .alles) a:is(:hover, :focus-visible), .strook a.verder.extern:is(:hover, :focus-visible) {
+:is(.onder, .nieuwslijst .links, .alles) a:is(:hover, :focus-visible), .strook a.verder.extern:is(:hover, :focus-visible) {
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 4px;
 }
-.kop nav a:is(:hover, :focus-visible) { text-underline-offset: 6px; }
 :is(.nieuwslijst .links, .alles) a:is(:hover, :focus-visible), .strook a.verder.extern:is(:hover, :focus-visible) { text-decoration-thickness: 1px; }
 
 /* Over: handmatige gele markeerstift op de drie verwijzingen in de biografie. */
