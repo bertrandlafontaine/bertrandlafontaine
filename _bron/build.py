@@ -392,7 +392,7 @@ def nieuws():
 
 def over():
     tekst = ''.join(f'<p>{p}</p>' for p in OVER).replace('href="documentaire/', 'href="../documentaire/').replace('href="schrijfwerk/', 'href="../schrijfwerk/').replace('href="moderatie/', 'href="../moderatie/')
-    body = f'<h1 class="sr">Over Bertrand Lafontaine</h1><section class="wrap sectie" id="over"><h2>Filmmaker,<br>schrijver,<br>moderator,<br>...</h2><div class="lopend groot">{tekst}</div></section>'
+    body = f'<h1 class="sr">Over Bertrand Lafontaine</h1><img class="volbreed" src="../assets/beeld/over-silhouet.webp" alt="Een silhouet tussen licht en donker, naast een blauw projectievlak" fetchpriority="high" width="2048" height="1152"><section class="wrap sectie" id="over"><h2>Filmmaker,<br>schrijver,<br>moderator,<br>...</h2><div class="lopend groot">{tekst}</div></section>'
     pagina('over/', 'Over', body, 'Over', 'Over Bertrand Lafontaine, filmmaker, schrijver en moderator.')
 
 
