@@ -287,7 +287,7 @@ def home():
     <div class="vimeo-bijschrift" hidden><span class="vimeo-naam" aria-live="polite"></span></div>
   </div>
 </section>
-<section class="wrap sectie" id="samenwerkingen"><h2>Samenwerkingen en opdrachtgevers</h2><div class="lopend groot"><p>51N4E · Actieagenda Ruimtelijk Ontwerp (NL) · Agentschap Wonen in Vlaanderen · Architectuurwijzer · bigtrees · Brugge 2002 · Cera · CIVA · CRIT. architects · Departement Omgeving · De Persgroep · KU Leuven · Lannoo · Louwers Mediagroep · NAV · NU architectuuratelier · Orde van Architecten – Vlaamse Raad · Palindroom · RECAST · Stad Brugge · Stad Gent · Stad Leuven · Stedenbeleid · Team Vlaams Bouwmeester · VAi · VRT Canvas · VRT NWS · Walter &amp; Nicole Leblanc Foundation · WORKROOM</p></div></section>
+<section class="wrap sectie" id="samenwerkingen"><h2>Samenwerkingen en opdrachtgevers</h2><div class="lopend groot"><p>51N4E · Actieagenda Ruimtelijk Ontwerp (NL) · Agentschap Wonen in Vlaanderen · Architectuurwijzer · bigtrees · Brugge 2002 · Cera · CIVA · CRIT. architects · Departement Omgeving · De Persgroep · KU Leuven · Lannoo · Louwers Mediagroep · Netwerk Architecten Vlaanderen (NAV) · NU architectuuratelier · Orde van Architecten – Vlaamse Raad · Palindroom · RECAST · Stad Brugge · Stad Gent · Stad Leuven · Stedenbeleid · Team Vlaams Bouwmeester · Vlaams Architectuurinstituut (VAi) · VRT Canvas · VRT NWS · Walter &amp; Nicole Leblanc Foundation · WORKROOM</p></div></section>
 '''
     pagina('', NAAM, body, ogbeeld=_films['ark']['img'])
 
