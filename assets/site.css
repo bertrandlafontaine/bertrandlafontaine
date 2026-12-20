@@ -374,3 +374,12 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
 .contact .voet { background: var(--blauw); }
 .contact .voet .afvink img:not(.marker) { filter: brightness(0); }
 .contact .voet .onder a:is(:hover, :focus-visible) { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Beeldcarrousel onder de welkomsttekst: zelfde breedte en verhouding als Vimeo. */
+.beeldcarrousel { margin-top: 28px; width: 100%; max-width: 760px; }
+.beeldcarrousel-kader { aspect-ratio: 16 / 9; overflow: hidden; }
+.beeldcarrousel-kader img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.beeldcarrousel-bediening { display: flex; align-items: center; gap: 16px; padding-top: 10px; font-size: 14px; }
+.beeldcarrousel-bediening[hidden] { display: none; }
+.beeldcarrousel-bediening button { min-width: 24px; min-height: 24px; }
+.beeldcarrousel-bediening button:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }

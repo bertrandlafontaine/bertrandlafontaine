@@ -189,3 +189,52 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     kijker.observe(venster);
   } else toon(gekozen, !rustig);
 })();
+
+
+// Beeldcarrousel: een nieuwe willekeurige volgorde per bezoek, zonder herhaling binnen een ronde.
+(function () {
+  var sectie = document.getElementById('beeldcarrousel');
+  if (!sectie) return;
+  var beelden = JSON.parse(document.getElementById('beeldcarrousel-data').textContent);
+  if (beelden.length < 2) return;
+  var img = sectie.querySelector('img'), bediening = sectie.querySelector('.beeldcarrousel-bediening');
+  var pauze = sectie.querySelector('.car-pauze'), vorige = sectie.querySelector('.car-vorige'), volgende = sectie.querySelector('.car-volgende');
+  var beweging = window.matchMedia('(prefers-reduced-motion: reduce)'), speelt = !beweging.matches, zichtbaar = !('IntersectionObserver' in window);
+  var positie = 0, timer = null, verzoek = 0;
+  for (var i = beelden.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1)), tmp = beelden[i];
+    beelden[i] = beelden[j]; beelden[j] = tmp;
+  }
+  function plan() {
+    clearTimeout(timer);
+    if (speelt && zichtbaar && !document.hidden) timer = setTimeout(function () { toon(positie + 1); }, 4500);
+  }
+  function toon(nr) {
+    clearTimeout(timer);
+    positie = (nr + beelden.length) % beelden.length;
+    var huidig = beelden[positie], id = ++verzoek, laden = new Image();
+    laden.onload = function () {
+      if (id !== verzoek) return;
+      img.src = huidig.src; img.alt = huidig.alt;
+      plan();
+    };
+    laden.onerror = function () { if (id === verzoek) plan(); };
+    laden.src = huidig.src;
+  }
+  function zetPauze() {
+    pauze.textContent = speelt ? 'Pauzeer' : 'Speel af';
+    pauze.setAttribute('aria-pressed', String(!speelt));
+    plan();
+  }
+  img.src = beelden[0].src; img.alt = beelden[0].alt;
+  bediening.hidden = false;
+  vorige.addEventListener('click', function () { toon(positie - 1); });
+  volgende.addEventListener('click', function () { toon(positie + 1); });
+  pauze.addEventListener('click', function () { speelt = !speelt; zetPauze(); });
+  if (beweging.addEventListener) beweging.addEventListener('change', function (e) { speelt = !e.matches; zetPauze(); });
+  document.addEventListener('visibilitychange', plan);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) { zichtbaar = entries[0].isIntersecting; plan(); }, { threshold: .15 }).observe(sectie.querySelector('.beeldcarrousel-kader'));
+  }
+  zetPauze();
+})();
