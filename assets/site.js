@@ -146,10 +146,12 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var kader = sectie.querySelector('iframe');
   var bijschrift = sectie.querySelector('.vimeo-bijschrift');
   var naam = sectie.querySelector('.vimeo-naam');
-  var extern = sectie.querySelector('.vimeo-op-site');
   if (!links.length || !kader) return;
   var gekozen = links[Math.floor(Math.random() * links.length)];
   var geladen = false, kijker = null;
+  function zetBijschrift(link) {
+    naam.textContent = link.textContent + (link.dataset.credit ? ' · ' + link.dataset.credit : '');
+  }
   function toon(link, start) {
     var url = new URL(link.href);
     var delen = url.pathname.split('/').filter(Boolean);
@@ -160,8 +162,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     afspeler.searchParams.set('dnt', '1');
     links.forEach(function (a) { if (a === link) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     gekozen = link;
-    naam.textContent = link.textContent;
-    extern.href = link.href;
+    zetBijschrift(link);
     kader.title = 'Bekijk ' + link.textContent + ' op Vimeo';
     kader.src = afspeler.toString();
     venster.hidden = false;
@@ -179,8 +180,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   });
   // Maak vóór de eerste download duidelijk welke documentaire geselecteerd is.
   gekozen.setAttribute('aria-current', 'true');
-  naam.textContent = gekozen.textContent;
-  extern.href = gekozen.href;
+  zetBijschrift(gekozen);
   venster.hidden = false; bijschrift.hidden = false;
   if ('IntersectionObserver' in window) {
     kijker = new IntersectionObserver(function (entries) {
