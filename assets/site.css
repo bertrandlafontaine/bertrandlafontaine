@@ -265,7 +265,7 @@ body.home { --grond: var(--zand); --lijn: var(--inkt); }
 
 /* Kleurtest: documentairelijst en documentaireprojecten. */
 body.documentaire { --grond: var(--blauw); }
-.documentaire .voet { background: #FFFFFF; }
+.documentaire .voet { background: var(--zand); }
 .documentaire ::selection { background: #FFFFFF; }
 .documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: #FFFFFF; box-shadow: 0 0 0 100vmax #FFFFFF; }
 
@@ -350,20 +350,6 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
 .contactpagina > h1 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -.02em; line-height: 1.1; }
 
 .contact .voet { --grond: var(--rood); --inkt: #FFFFFF; --zacht: #FFFFFF; --lijn: #FFFFFF; background: var(--rood); color: var(--inkt); }
-.contact .voet .afvink img:not(.marker) { filter: brightness(0) invert(1); }
-/* Op de rode footer: wit op rood, antraciet waar de gele markeerstift passeert. */
-.contact .voet .afvink::after {
-  content: "";
-  grid-area: 1 / 1;
-  background: url(woordmerk/afvink-naam.svg) center / 100% 100% no-repeat,
-              url(woordmerk/afvink-streep.svg) center / 100% 100% no-repeat,
-              url(woordmerk/afvink-ok.svg) center / 100% 100% no-repeat;
-  -webkit-mask: url(woordmerk/afvink-marker.svg) center / 100% 100% no-repeat;
-  mask: url(woordmerk/afvink-marker.svg) center / 100% 100% no-repeat;
-  clip-path: inset(0);
-  pointer-events: none;
-}
-.contact .voet .afvink.wacht::after { clip-path: inset(0 100% 0 0); }
-.contact .voet .afvink.speel::after { transition: clip-path .9s ease-in-out 2.2s; }
+.contact .voet .afvink img:not(.marker) { filter: brightness(0); }
 .contact .voet .onder a::before { display: none; }
 .contact .voet .onder a:is(:hover, :focus-visible) { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
