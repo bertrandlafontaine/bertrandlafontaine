@@ -280,7 +280,7 @@ def home():
   <h2 id="vimeo-kop">Even tijd?</h2>
   <div class="home-vimeo-inhoud">
     <div class="lopend groot">
-      <p>Blijf gerust wat langer hangen. Hieronder vind je een greep uit mijn documentaires.</p>
+      <p>Blijf gerust wat langer hangen. Hieronder kun je een kleine selectie uit mijn documentaires integraal bekijken.</p>
       <div class="vimeo-keuze" role="group" aria-label="Kies een documentaire"><a href="https://vimeo.com/1228602003/7b2e28f6c0">ARK (2026)</a> · <a href="https://vimeo.com/1228609931/f9269b1d17">Ontwerpen aan onze toekomst (2026)</a> · <a href="https://vimeo.com/909955398/3e7c6cc71c">Walter Leblanc: gedreven door licht (2024)</a> · <a href="https://vimeo.com/858936081/17d1ecf2b2">Leven in een ballon: het experiment van A.J. Lode Janssens (2022)</a> · <a href="https://vimeo.com/307835769/954450f3cf" data-credit="i.s.m. Pieter Verbiest">Het Koninkrijk van René Heyvaert (2018)</a></div>
     </div>
     <div class="vimeo-venster" hidden><iframe title="Documentaire op Vimeo" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -392,14 +392,13 @@ def nieuws():
 
 def over():
     tekst = ''.join(f'<p>{p}</p>' for p in OVER).replace('href="documentaire/', 'href="../documentaire/').replace('href="schrijfwerk/', 'href="../schrijfwerk/').replace('href="moderatie/', 'href="../moderatie/')
-    body = f'{paginakop("Over")}<section class="wrap sectie" id="over"><h2>Filmmaker,<br>schrijver,<br>moderator,<br>...</h2><div class="lopend groot">{tekst}</div></section>'
+    body = f'<h1 class="sr">Over Bertrand Lafontaine</h1><section class="wrap sectie" id="over"><h2>Filmmaker,<br>schrijver,<br>moderator,<br>...</h2><div class="lopend groot">{tekst}</div></section>'
     pagina('over/', 'Over', body, 'Over', 'Over Bertrand Lafontaine, filmmaker, schrijver en moderator.')
 
 
 def contact():
     body = f'''<img class="volbreed" src="../{CONTACTBEELD}" alt="Een lege zwarte stoel in een straat in Venetië" fetchpriority="high" width="1920" height="1080">
-{paginakop("Contact")}
-<div class="wrap contactpagina" id="contact"><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></div>'''
+<section class="wrap sectie contactpagina" id="contact"><h1>Contact</h1><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></section>'''
     pagina('contact/', 'Contact', body, 'Contact', 'Neem contact op met Bertrand Lafontaine, filmmaker, schrijver en moderator.', CONTACTBEELD)
 
 

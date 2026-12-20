@@ -274,6 +274,7 @@ body.documentaire { --grond: var(--blauw); }
 body.schrijfwerk-overzicht { --grond: var(--zand); --lijn: #DCDEDC; }
 .schrijfwerk-overzicht .voet { background: var(--blauw); }
 body.moderatie-overzicht { --grond: var(--zand); --lijn: var(--inkt); }
+.moderatie-overzicht .voet { background: var(--blauw); }
 body.nieuws {
   --grond: var(--rood);
   --inkt: #FFFFFF;
@@ -345,11 +346,24 @@ body.nieuws {
 
 body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
 .overpagina .voet { background: var(--blauw); }
-.overpagina #over { padding-top: 0; }
-.contactpagina { padding-bottom: clamp(36px, 6vw, 84px); }
+.home .lopend.groot, .contactpagina .lopend.groot { font-size: 18px; line-height: 1.6; max-width: 760px; }
+.contactpagina > h1 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -.02em; line-height: 1.1; }
 
 .contact .voet { --grond: var(--rood); --inkt: #FFFFFF; --zacht: #FFFFFF; --lijn: #FFFFFF; background: var(--rood); color: var(--inkt); }
 .contact .voet .afvink img:not(.marker) { filter: brightness(0) invert(1); }
-.contact .voet .afvink .marker { display: none; }
+/* Op de rode footer: wit op rood, antraciet waar de gele markeerstift passeert. */
+.contact .voet .afvink::after {
+  content: "";
+  grid-area: 1 / 1;
+  background: url(woordmerk/afvink-naam.svg) center / 100% 100% no-repeat,
+              url(woordmerk/afvink-streep.svg) center / 100% 100% no-repeat,
+              url(woordmerk/afvink-ok.svg) center / 100% 100% no-repeat;
+  -webkit-mask: url(woordmerk/afvink-marker.svg) center / 100% 100% no-repeat;
+  mask: url(woordmerk/afvink-marker.svg) center / 100% 100% no-repeat;
+  clip-path: inset(0);
+  pointer-events: none;
+}
+.contact .voet .afvink.wacht::after { clip-path: inset(0 100% 0 0); }
+.contact .voet .afvink.speel::after { transition: clip-path .9s ease-in-out 2.2s; }
 .contact .voet .onder a::before { display: none; }
 .contact .voet .onder a:is(:hover, :focus-visible) { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
