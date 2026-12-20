@@ -303,6 +303,22 @@ body.nieuws {
 }
 .nieuws ::selection { background: var(--blauw); color: #252525; }
 
+/* Nieuws: herstel de lichte handgetekende markeerstift voor links in berichten. */
+.nieuws .nieuwslijst .links a { position: relative; isolation: isolate; }
+.nieuws .nieuwslijst .links a::before { content: ""; position: absolute; z-index: -1; inset: 8% -6px 2%; background: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat; rotate: -1deg; clip-path: inset(-10% 100% -10% 0); transition: clip-path .18s ease-in; }
+.nieuws .nieuwslijst .links a:nth-child(3n + 2)::before { scale: 1 -1; rotate: -.4deg; }
+.nieuws .nieuwslijst .links a:nth-child(3n)::before { inset: 14% -8px -2% -4px; rotate: -1.5deg; }
+@media (hover: hover) { .nieuws .nieuwslijst .links a:hover::before { clip-path: inset(-10% 0 -10% 0); transition: clip-path .32s ease-out; } }
+.nieuws .nieuwslijst .links a:focus-visible::before { clip-path: inset(-10% 0 -10% 0); }
+@media (prefers-reduced-motion: reduce) { .nieuws .nieuwslijst .links a::before { transition: none !important; } }
+
+.nieuws .nieuwslijst .links a::before {
+  background: var(--zand);
+  -webkit-mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
+  mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
+}
+.nieuws .nieuwslijst .links a:is(:hover, :focus-visible) { color: #252525; text-decoration-thickness: 1px; }
+
 /* Over: analoge instantfoto op de schermbrede scan van het notitieboek. */
 .over-notitie > .scan { object-position: center; }
 .over-notitie .instantfoto {
