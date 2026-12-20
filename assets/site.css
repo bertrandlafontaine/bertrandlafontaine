@@ -280,6 +280,7 @@ body.home { --grond: var(--zand); --lijn: var(--inkt); }
 /* Kleurtest: documentairelijst en documentaireprojecten. */
 body.documentaire { --grond: var(--blauw); }
 .documentaire .voet { background: var(--zand); }
+.documentaire #documentairelijst .still { background: transparent; }
 .documentaire ::selection { background: #FFFFFF; }
 .documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: #FFFFFF; box-shadow: 0 0 0 100vmax #FFFFFF; }
 
