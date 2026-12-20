@@ -271,7 +271,9 @@ body.documentaire { --grond: var(--blauw); }
 
 /* Kleurtest: Moderatie en Nieuws. */
 /* Zandkleur voor de overzichtspagina’s, niet voor de schrijfwerkprojecten. */
-body.schrijfwerk-overzicht, body.moderatie-overzicht { --grond: var(--zand); --lijn: var(--inkt); }
+body.schrijfwerk-overzicht { --grond: var(--zand); --lijn: #DCDEDC; }
+.schrijfwerk-overzicht .voet { background: var(--blauw); }
+body.moderatie-overzicht { --grond: var(--zand); --lijn: var(--inkt); }
 body.nieuws {
   --grond: var(--rood);
   --inkt: #FFFFFF;
