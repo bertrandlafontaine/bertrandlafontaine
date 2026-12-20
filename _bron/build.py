@@ -198,7 +198,7 @@ def pagina(pad, titel, body, actief='', beschrijving=ROL + '. Films, teksten en 
 {og}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..600&display=swap">
-<link rel="stylesheet" href="{r}assets/site.css">
+<link rel="stylesheet" href="{r}assets/site.css?v=onderlijning">
 </head>
 <body class="{klasse}">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
