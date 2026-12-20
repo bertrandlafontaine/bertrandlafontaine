@@ -270,7 +270,8 @@ body.documentaire { --grond: var(--blauw); }
 .documentaire .rij.eigen:is(:hover, :focus-visible)::before { background: #FFFFFF; box-shadow: 0 0 0 100vmax #FFFFFF; }
 
 /* Kleurtest: Moderatie en Nieuws. */
-/* Moderatie gebruikt opnieuw de oorspronkelijke witte grond en zandkleurige footer. */
+/* Zandkleur voor de overzichtspagina’s, niet voor de schrijfwerkprojecten. */
+body.schrijfwerk-overzicht, body.moderatie-overzicht { --grond: var(--zand); --lijn: var(--inkt); }
 body.nieuws {
   --grond: var(--rood);
   --inkt: #FFFFFF;
@@ -302,43 +303,6 @@ body.nieuws {
   mask: url(woordmerk/woord-marker.svg) center / 100% 100% no-repeat;
 }
 
-/* Homepage: doorlopende rolkrant tussen de welkomsttekst en Over. */
-.rolkrant {
-  background: var(--rood);
-  color: #FFFFFF;
-  --inkt: #FFFFFF;
-  --zacht: #FFFFFF;
-  border-block: 1px solid var(--rood);
-  padding-block: 18px;
-  font-family: var(--display);
-  font-size: clamp(24px, 2.5vw, 36px);
-  font-weight: 500;
-  letter-spacing: -.02em;
-  line-height: 1.2;
-}
-.rolkrant-venster { padding-inline: var(--rand); }
-.rolkrant.is-bewegend { display: flex; align-items: center; }
-.rolkrant.is-bewegend .rolkrant-venster { flex: 1; min-width: 0; overflow: hidden; padding-inline: 0; }
-.rolkrant.is-bewegend .rolkrant-baan {
-  display: flex;
-  width: max-content;
-  white-space: nowrap;
-  animation: rolkrant-scroll var(--rolkrant-duur, 40s) linear infinite;
-}
-.rolkrant.is-bewegend .rolkrant-tekst { flex: none; }
-.rolkrant.is-bewegend .rolkrant-tekst::after { content: " • "; white-space: pre; }
-.rolkrant.is-gepauzeerd .rolkrant-baan { animation-play-state: paused; }
-.rolkrant-pauze { flex: none; margin-inline: 12px var(--rand); font: 14px/1.4 var(--tekst); color: var(--zacht); letter-spacing: normal; }
-.rolkrant-pauze:hover { color: var(--inkt); text-decoration: underline; text-underline-offset: 3px; }
-@keyframes rolkrant-scroll { to { transform: translateX(var(--rolkrant-afstand)); } }
-@media (prefers-reduced-motion: reduce) {
-  .rolkrant.is-bewegend { display: block; }
-  .rolkrant.is-bewegend .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
-  .rolkrant.is-bewegend .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
-  .rolkrant.is-bewegend .rolkrant-tekst::after { content: none; }
-  .rolkrant .rolkrant-tekst[aria-hidden="true"], .rolkrant .rolkrant-pauze { display: none; }
-}
-
 /* Over: analoge instantfoto op de schermbrede scan van het notitieboek. */
 .over-notitie > .scan { object-position: center; }
 .over-notitie .instantfoto {
@@ -365,26 +329,11 @@ body.nieuws {
   .over-notitie .instantfoto { width: min(25%, calc((80vh - var(--kop)) * .48)); }
 }
 
-/* Klikbare rolkrant: rustige witte onderlijning, pauze bij aanwijzen. */
-.rolkrant-tekst a { color: inherit; text-decoration: none; padding-inline: .35em; }
-.rolkrant-tekst a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
-@media (hover: hover) {
-  .rolkrant-venster:hover .rolkrant-baan { animation-play-state: paused; }
-}
-/* Met het toetsenbord zijn alle oorspronkelijke links tegelijk zichtbaar en bereikbaar. */
-.rolkrant.is-bewegend:has(:focus-visible) { display: block; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst::after { content: none; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst[aria-hidden="true"] { display: none; }
-.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
-
-
 /* Homepage: één Vimeo-speler met wisselbare films. */
-.home-vimeo { padding-block: clamp(42px, 6vw, 82px); }
+.home-vimeo { padding-block: clamp(42px, 6vw, 82px); border-top: 1px solid var(--lijn); max-width: calc(1440px - 2 * var(--rand)); padding-inline: 0; width: calc(100% - 2 * var(--rand)); }
 .home-vimeo-inhoud { max-width: 760px; margin-inline: auto; }
 .home-vimeo h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.15; margin-bottom: 20px; }
-.vimeo-keuze { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 20px; align-items: baseline; }
+.vimeo-keuze { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin: 0 0 24px; }
 .vimeo-keuze a { text-decoration: none; font-size: clamp(16px, 1.45vw, 18px); padding-block: 4px; text-underline-offset: 4px; }
 .vimeo-keuze a:is(:hover, :focus-visible), .vimeo-keuze a[aria-current="true"] { text-decoration: underline; }
 .vimeo-keuze a[aria-current="true"] { color: var(--rood); text-decoration-thickness: 2px; }

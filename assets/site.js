@@ -137,52 +137,6 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   toon();
 })();
 
-// Homepage: tekstrolkrant, met pauzemogelijkheid en een statische versie bij minder beweging.
-(function () {
-  var rol = document.getElementById('rolkrant');
-  if (!rol) return;
-  var venster = rol.querySelector('.rolkrant-venster');
-  var baan = rol.querySelector('.rolkrant-baan');
-  var tekst = baan.firstElementChild;
-  var knop = rol.querySelector('.rolkrant-pauze');
-  var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var gepauzeerd = false, herbereken = false;
-  function stelIn() {
-    if (rol.querySelector(':focus-visible') && !beweging.matches) { herbereken = true; return; }
-    herbereken = false;
-    rol.classList.toggle('is-bewegend', !beweging.matches);
-    knop.hidden = beweging.matches;
-    while (baan.children.length > 1) baan.lastElementChild.remove();
-    if (beweging.matches) return;
-    var breedte = tekst.getBoundingClientRect().width;
-    if (!breedte) return;
-    var aantal = Math.ceil(venster.clientWidth / breedte) + 1;
-    for (var i = 1; i < aantal; i++) {
-      var kopie = tekst.cloneNode(true);
-      kopie.setAttribute('aria-hidden', 'true');
-      kopie.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
-      baan.appendChild(kopie);
-    }
-    rol.style.setProperty('--rolkrant-afstand', -breedte + 'px');
-    rol.style.setProperty('--rolkrant-duur', breedte / 65 + 's');
-  }
-  knop.addEventListener('click', function () {
-    gepauzeerd = !gepauzeerd;
-    rol.classList.toggle('is-gepauzeerd', gepauzeerd);
-    knop.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
-    knop.setAttribute('aria-label', gepauzeerd ? 'Speel rolkrant af' : 'Pauzeer rolkrant');
-  });
-  rol.addEventListener('focusout', function () {
-    requestAnimationFrame(function () {
-      if (herbereken && !rol.querySelector(':focus-visible')) stelIn();
-    });
-  });
-  stelIn();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(stelIn);
-  if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
-  window.addEventListener('resize', stelIn);
-})();
-
 // Eén Vimeo-iframe: willekeurige eerste film, standaard gedempt, normale spelerbediening.
 (function () {
   var sectie = document.getElementById('home-vimeo');
