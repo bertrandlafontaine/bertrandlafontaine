@@ -200,22 +200,52 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var img = sectie.querySelector('img'), bediening = sectie.querySelector('.beeldcarrousel-bediening');
   var pauze = sectie.querySelector('.car-pauze'), vorige = sectie.querySelector('.car-vorige'), volgende = sectie.querySelector('.car-volgende');
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)'), speelt = !beweging.matches, zichtbaar = !('IntersectionObserver' in window);
-  var positie = 0, timer = null, verzoek = 0;
+  var positie = 0, timer = null, verzoek = 0, overlay = null, fadeTimer = null, voorlader = null;
+  var kader = sectie.querySelector('.beeldcarrousel-kader');
   for (var i = beelden.length - 1; i > 0; i--) {
     var j = Math.floor(Math.random() * (i + 1)), tmp = beelden[i];
     beelden[i] = beelden[j]; beelden[j] = tmp;
   }
   function plan() {
     clearTimeout(timer);
-    if (speelt && zichtbaar && !document.hidden) timer = setTimeout(function () { toon(positie + 1); }, 4500);
+    if (speelt && zichtbaar && !document.hidden) {
+      voorlader = new Image();
+      voorlader.src = beelden[(positie + 1) % beelden.length].src;
+      timer = setTimeout(function () { toon(positie + 1); }, 3000);
+    }
+  }
+  function rondAf() {
+    clearTimeout(fadeTimer);
+    if (!overlay) return;
+    img.src = overlay.src;
+    img.alt = overlay.dataset.alt;
+    overlay.remove();
+    overlay = null;
   }
   function toon(nr) {
     clearTimeout(timer);
+    rondAf();
     positie = (nr + beelden.length) % beelden.length;
     var huidig = beelden[positie], id = ++verzoek, laden = new Image();
     laden.onload = function () {
       if (id !== verzoek) return;
-      img.src = huidig.src; img.alt = huidig.alt;
+      if (beweging.matches) {
+        img.src = huidig.src; img.alt = huidig.alt;
+      } else {
+        laden.className = 'car-overlay';
+        laden.alt = '';
+        laden.dataset.alt = huidig.alt;
+        laden.setAttribute('aria-hidden', 'true');
+        kader.appendChild(laden);
+        overlay = laden;
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            if (overlay !== laden) return;
+            laden.classList.add('aan');
+            fadeTimer = setTimeout(rondAf, 670);
+          });
+        });
+      }
       plan();
     };
     laden.onerror = function () { if (id === verzoek) plan(); };
