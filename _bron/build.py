@@ -69,7 +69,7 @@ def loop(bron, slug):
 # ---------------------------------------------------------------- vaste inhoud (uit masterbriefing v16)
 
 NAV = [('Documentaire', 'documentaire/'), ('Schrijfwerk', 'schrijfwerk/'), ('Moderatie', 'moderatie/'),
-       ('Nieuws', 'nieuws/'), ('Over', '#over'), ('Contact', 'contact/')]
+       ('Nieuws', 'nieuws/'), ('Over', 'over/'), ('Contact', 'contact/')]
 
 # Volgorde van de elf loops op de homepage
 HOMELOOPS = ['de-canvasconnectie', 'francis-alys', 'future-fusion', 'heilige-huisjes', 'houses-for-the-common-good',
@@ -95,7 +95,7 @@ OVER = [
     '‘Life is what happens to you while you’re busy making other plans’, zong John Lennon in 1980. Mijn eigen plannen als kind van de jaren tachtig tekenden zich kristalhelder af tegen een strakblauwe hemel: als kapitein van een kolossaal vrachtschip zou ik de zeven wereldzeeën bevaren, klievend door de golven van het ene avontuur naar het andere.',
     'Gaandeweg wijzigde ik mijn koers. Als nieuwslezer op televisie zou ik miljoenen huishoudens tegelijk toespreken en hen in bevattelijke woorden en met een onberispelijke uitspraak wegwijs maken in de kronkels van de wereldpolitiek.',
     'Kapitein Haddock en Bavo Claes. Draaide dat even anders uit. Alhoewel…',
-    'Mijn werk als <a href="documentaire/">documentairemaker</a>, <a href="schrijfwerk/">schrijver</a> en <a href="moderatie/">moderator</a> voert me steeds weer naar onvermoede bestemmingen. En ook mijn fascinatie voor de wereld in al haar complexiteit is gebleven, net als het verlangen om die wereld voor anderen wat leesbaarder te maken.',
+    'Mijn werk als <a href="documentaire/">documentairemaker</a>, <a href="schrijfwerk/">schrijver</a> en <a href="moderatie/">moderator</a> voert me steeds weer naar onvermoede bestemmingen. En ook mijn fascinatie voor de wereld in al haar complexiteit is gebleven, net als het verlangen om die wereld een beetje leesbaarder te maken.',
 ]
 CONTACT = 'De mooiste projecten beginnen vaak met een fijn eerste gesprek. Heb je een idee dat je graag eens aftoetst, een verhaal dat je wilt delen, een voorstel voor een samenwerking of gewoon een vraag? Ik maak graag tijd voor een kennismaking.'
 MAIL = 'info@bertrandlafontaine.be'
@@ -104,7 +104,8 @@ LINKEDIN = 'https://www.linkedin.com/in/bertrand-lafontaine-a811a6243/'
 
 # Concept: feitelijke beschrijving van wat de site nu doet. Nog na te lezen door Bertrand.
 PRIVACY = [
-    'Deze website gebruikt geen cookies, geen statistieken en geen contactformulier.',
+    'Deze website gebruikt zelf geen statistieken of contactformulier.',
+    'Op de homepage is een videospeler van Vimeo ingebed. Zodra de speler laadt, kan Vimeo technische gegevens, zoals je IP-adres, ontvangen. De speler is ingesteld met de privacyoptie Do Not Track. Voor de verwerking door Vimeo geldt het privacybeleid van Vimeo.',
     'De site wordt gehost bij GitHub Pages en laadt een lettertype via Google Fonts. Daarbij ontvangen GitHub en Google technische gegevens, zoals je IP-adres.',
     'Links naar andere websites, zoals VRT MAX, Vimeo en LinkedIn, vallen onder het privacybeleid van die websites.',
     'Als je mailt of belt, worden je gegevens enkel gebruikt om je te antwoorden.',
@@ -183,6 +184,7 @@ def pagina(pad, titel, body, actief='', beschrijving=ROL + '. Films, teksten en 
     volledig = f'{titel} · {NAAM}' if titel != NAAM else f'{NAAM} · {ROL}'
     og = f'<meta property="og:image" content="{BASIS}{ogbeeld}">\n' if ogbeeld else ''
     w = f'{r}assets/woordmerk/'
+    klasse = {'': 'home', 'over/': 'overpagina', 'contact/': 'contact'}.get(pad, '')
     doc = f'''<!doctype html>
 <html lang="nl">
 <head>
@@ -198,7 +200,7 @@ def pagina(pad, titel, body, actief='', beschrijving=ROL + '. Films, teksten en 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..600&display=swap">
 <link rel="stylesheet" href="{r}assets/site.css">
 </head>
-<body>
+<body class="{klasse}">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <header class="kop">
   <a class="woordmerk" href="{r or './'}"><img src="{w}naam.svg" alt="{NAAM}" width="868" height="88"><img class="marker" src="{w}kop-marker.svg" alt=""><img class="streep" src="{w}kop-streep.svg" alt=""></a>
@@ -270,11 +272,25 @@ def home():
 <h1 class="sr">{NAAM}, {ROL[0].lower() + ROL[1:]}</h1>
 <section class="loops" data-loops="{E(json.dumps(loops, ensure_ascii=False))}" aria-label="Stille fragmenten uit de documentaires">
   <div class="doek"><video class="aan" autoplay muted loop playsinline></video><noscript><video class="aan" autoplay muted loop playsinline src="{een['src']}" poster="{een['poster']}"></video></noscript></div>
-  <div class="wrap onderschrift"><a class="loop-titel" href="{een['href']}"><em>{E(een['naam'])}</em><span class="loop-jaar"> ({E(een['jaar'])})</span></a>{PAUZE}</div>
+  <div class="wrap onderschrift"><a class="loop-titel" href="{een['href']}"><span class="loop-naam">{E(een['naam'])}</span><span class="loop-jaar"> ({E(een['jaar'])})</span></a>{PAUZE}</div>
 </section>
 <script>{SCHUD}</script>
-<section class="wrap sectie" id="over"><h2>Over</h2><div class="lopend groot">{''.join(f'<p>{p}</p>' for p in OVER)}</div></section>
-<figure class="over-beeld"><img src="assets/beeld/over2.webp" alt="Bertrand Lafontaine kijkt tijdens filmopnames naar een monitor" loading="lazy" width="1920" height="1080"></figure>
+<section class="wrap sectie" id="welkom"><h2>Welkom! Zet u…</h2><div class="lopend groot"><p>… en kijk gerust wat rond. Scroll, swipe en klik je een weg door vijfentwintig jaar bedenken, schrijven, researchen, interviewen, regisseren, puzzelen en redigeren. Beschouw het als een kleine re-enactment van een parcours waarbij de ene ontmoeting naar de andere leidde, verhalen een onverwacht vervolg kregen en een ontdekking zelden een eindpunt was.</p></div></section>
+<div class="rolkrant" id="rolkrant">
+  <div class="rolkrant-venster">
+    <div class="rolkrant-baan"><span class="rolkrant-tekst"><a href="schrijfwerk/attachment-plus/">Attachment+</a> • <a href="documentaire/#vormgevers">Vormgevers</a> • <a href="documentaire/de-canvasconnectie/">De Canvasconnectie</a> • <a href="documentaire/#hopen-op-de-goden">Hopen op de goden</a> • <a href="documentaire/#de-stad-van-morgen" title="Terzake: De Stad van Morgen">Terzake</a> • <a href="documentaire/rene-heyvaert/">René Heyvaert</a> • <a href="documentaire/#20-jaar-smak">20 jaar S.M.A.K.</a> • <a href="documentaire/marcel-broodthaers/">Marcel Broodthaers</a> • <a href="documentaire/luc-deleu/">Luc Deleu &amp; T.O.P. Office</a> • <a href="documentaire/#popart">Popart: van Warhol tot Panamarenko</a> • <a href="documentaire/francis-alys/">Francis Alÿs</a> • <a href="documentaire/leven-in-een-ballon/">Leven in een ballon</a> • <a href="schrijfwerk/woonstudie-gent/">Woonstudie Gent</a> • <a href="documentaire/exploring-nu-architectuuratelier/">NU architectuuratelier</a> • <a href="documentaire/ark/">ARK</a> • <a href="documentaire/walter-leblanc/">Walter Leblanc</a> • <a href="schrijfwerk/pionieren-met-wooncooperaties/">Pionieren met wooncoöperaties</a> • <a href="moderatie/#recast">RECAST</a> • <a href="schrijfwerk/makers-van-architectuurwijzer/">Makers van Architectuurwijzer</a> • <a href="documentaire/houses-for-the-common-good/">Houses for the Common Good</a> • <a href="documentaire/unlock-the-housing-stock/">Unlock the Housing Stock</a></span></div>
+  </div>
+  <button class="rolkrant-pauze" type="button" aria-label="Pauzeer rolkrant" hidden>Pauzeer</button>
+</div>
+<section class="wrap home-vimeo" id="home-vimeo" aria-labelledby="vimeo-kop">
+  <div class="home-vimeo-inhoud">
+    <h2 id="vimeo-kop">Bekijk een documentaire</h2>
+    <div class="vimeo-keuze" role="group" aria-label="Kies een documentaire"><a href="https://vimeo.com/1228609931/f9269b1d17">Possible Futures</a><a href="https://vimeo.com/1228602003/7b2e28f6c0">ARK</a><a href="https://vimeo.com/858936081/17d1ecf2b2">A Gentle Pressure</a><a href="https://vimeo.com/307835769/954450f3cf">René Heyvaert</a><a href="https://vimeo.com/909955398/3e7c6cc71c">Walter Leblanc</a></div>
+    <div class="vimeo-venster" hidden><iframe title="Documentaire op Vimeo" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="vimeo-bijschrift" hidden><span class="vimeo-naam" aria-live="polite"></span><a class="vimeo-op-site extern" href="https://vimeo.com/1228609931/f9269b1d17" target="_blank" rel="noopener">Bekijk op Vimeo</a></div>
+  </div>
+</section>
+<section class="wrap sectie" id="samenwerkingen"><h2>Samenwerkingen en opdrachtgevers</h2><div class="lopend groot"><p>51N4E · Agentschap Wonen in Vlaanderen · Architectuurwijzer · bigtrees · Brugge 2002 · Cera · CIVA · CRIT. architects · Departement Omgeving · De Persgroep · KU Leuven · Lannoo · Louwers Mediagroep · NAV · Nederlandse Rijksoverheid · NU architectuuratelier · Orde van Architecten – Vlaamse Raad · Palindroom · RECAST · Stad Brugge · Stad Gent · Stad Leuven · Stedenbeleid · Team Vlaams Bouwmeester · VAi · VRT Canvas · VRT NWS · Walter &amp; Nicole Leblanc Foundation · WORKROOM</p></div></section>
 '''
     pagina('', NAAM, body, ogbeeld=_films['ark']['img'])
 
@@ -377,10 +393,16 @@ def nieuws():
     pagina('nieuws/', 'Nieuws', f'{paginakop("Nieuws")}<div class="wrap">{groepen}</div>', 'Nieuws', 'Premières, vertoningen, publicaties en gesprekken.')
 
 
+def over():
+    tekst = ''.join(f'<p>{p}</p>' for p in OVER).replace('href="documentaire/', 'href="../documentaire/').replace('href="schrijfwerk/', 'href="../schrijfwerk/').replace('href="moderatie/', 'href="../moderatie/')
+    body = f'{paginakop("Over")}<section class="wrap sectie" id="over"><h2>Filmmaker,<br>schrijver,<br>moderator,<br>...</h2><div class="lopend groot">{tekst}</div></section>'
+    pagina('over/', 'Over', body, 'Over', 'Over Bertrand Lafontaine, filmmaker, schrijver en moderator.')
+
+
 def contact():
-    body = f'''{paginakop("Contact")}
-<div class="wrap contactpagina" id="contact"><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></div>
-<img class="volbreed" src="../{CONTACTBEELD}" alt="Een lege zwarte stoel in een straat in Venetië" loading="lazy" width="1920" height="1080">'''
+    body = f'''<img class="volbreed" src="../{CONTACTBEELD}" alt="Een lege zwarte stoel in een straat in Venetië" fetchpriority="high" width="1920" height="1080">
+{paginakop("Contact")}
+<div class="wrap contactpagina" id="contact"><div class="lopend groot"><p>{E(CONTACT)}</p><div class="contactlinks">{contactlinks()}</div></div></div>'''
     pagina('contact/', 'Contact', body, 'Contact', 'Neem contact op met Bertrand Lafontaine, filmmaker, schrijver en moderator.', CONTACTBEELD)
 
 
@@ -398,6 +420,7 @@ if __name__ == '__main__':
         schrijf_detail(i, t)
     moderatie()
     nieuws()
+    over()
     contact()
     privacy()
     print(f'Klaar: {len(FG)} producties ({len(FILMS)} uitgelicht), {len(LIJST)} teksten ({len(TEKST)} uitgelicht), {len(MODERATIE)} moderaties, {len(NIEUWS)} nieuwsberichten.')

@@ -372,49 +372,37 @@ body.nieuws {
   .rolkrant-venster:hover .rolkrant-baan { animation-play-state: paused; }
 }
 /* Met het toetsenbord zijn alle oorspronkelijke links tegelijk zichtbaar en bereikbaar. */
-.rolkranten:has(:focus-visible) .rolkrant.is-bewegend { display: block; }
-.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
-.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
-.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-tekst::after { content: none; }
-.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-tekst[aria-hidden="true"] { display: none; }
-.rolkranten:has(:focus-visible) .rolkrant.is-bewegend .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
+.rolkrant.is-bewegend:has(:focus-visible) { display: block; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-venster { padding-inline: var(--rand); overflow: visible; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-baan { animation: none; display: block; width: auto; white-space: normal; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst::after { content: none; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-tekst[aria-hidden="true"] { display: none; }
+.rolkrant.is-bewegend:has(:focus-visible) .rolkrant-pauze { display: block; margin-inline: auto var(--rand); margin-top: 12px; }
 
-/* Homepage: tweede, tragere rolkrant met beelden en videofragmenten. */
-.beeldrol { --beeldrol-gap: 10px; padding-block: clamp(22px, 2.4vw, 32px) 10px; background: var(--grond); }
-.beeldrol-venster { overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
-.beeldrol-baan { display: flex; width: max-content; }
-.beeldrol-reeks { display: flex; flex: none; align-items: center; gap: var(--beeldrol-gap); padding-inline-end: var(--beeldrol-gap); }
-.beeldrol-kaart { position: relative; display: block; flex: none; width: clamp(188px, 20vw, 300px); aspect-ratio: 16 / 9; overflow: hidden; background: var(--blauw); }
-.beeldrol-kaart > :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.beeldrol-kaart > video { inset: -2px; width: calc(100% + 4px); height: calc(100% + 4px); max-width: none; opacity: 0; pointer-events: none; }
-.beeldrol-kaart > video.aan { opacity: 1; }
-.beeldrol-kaart:focus-visible::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 2px var(--inkt); pointer-events: none; }
-.beeldrol.is-bewegend { display: flex; align-items: center; }
-.beeldrol.is-bewegend .beeldrol-venster { flex: 1; min-width: 0; overflow: hidden; }
-.beeldrol.is-bewegend .beeldrol-baan { animation: beeldrol-scroll var(--beeldrol-duur, 60s) linear infinite; }
-.beeldrol:is(.is-gepauzeerd, .is-buitenbeeld) .beeldrol-baan { animation-play-state: paused; }
-.beeldrol-pauze { flex: none; margin-inline: 12px var(--rand); font: 14px/1.4 var(--tekst); color: var(--zacht); }
-.beeldrol-pauze:hover { color: var(--inkt); text-decoration: underline; text-underline-offset: 3px; }
-@keyframes beeldrol-scroll { to { transform: translateX(var(--beeldrol-afstand)); } }
-@media (hover: hover) { .beeldrol-venster:hover .beeldrol-baan { animation-play-state: paused; } }
-/* Toetsenbord: stilstaande, horizontaal scrollbare beelden, zonder kopieën. */
-.rolkranten:has(:focus-visible) .beeldrol.is-bewegend .beeldrol-venster { overflow-x: auto; }
-.rolkranten:has(:focus-visible) .beeldrol.is-bewegend .beeldrol-baan { animation: none; transform: none; }
-.rolkranten:has(:focus-visible) .beeldrol.is-bewegend .beeldrol-reeks[aria-hidden="true"] { display: none; }
-@media (prefers-reduced-motion: reduce) {
-  .beeldrol.is-bewegend { display: block; }
-  .beeldrol.is-bewegend .beeldrol-venster { overflow-x: auto; }
-  .beeldrol.is-bewegend .beeldrol-baan { animation: none; transform: none; }
-  .beeldrol-reeks[aria-hidden="true"], .beeldrol-pauze { display: none; }
-}
 
-/* Contact heeft een eigen pagina, met dezelfde verzorgde tekstvormgeving. */
+/* Homepage: één Vimeo-speler met wisselbare films. */
+.home-vimeo { padding-block: clamp(42px, 6vw, 82px); }
+.home-vimeo-inhoud { max-width: 760px; margin-inline: auto; }
+.home-vimeo h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.15; margin-bottom: 20px; }
+.vimeo-keuze { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 20px; align-items: baseline; }
+.vimeo-keuze a { text-decoration: none; font-size: clamp(16px, 1.45vw, 18px); padding-block: 4px; text-underline-offset: 4px; }
+.vimeo-keuze a:is(:hover, :focus-visible), .vimeo-keuze a[aria-current="true"] { text-decoration: underline; }
+.vimeo-keuze a[aria-current="true"] { color: var(--rood); text-decoration-thickness: 2px; }
+.vimeo-venster { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--inkt); overflow: hidden; }
+.vimeo-venster[hidden], .vimeo-bijschrift[hidden] { display: none; }
+.vimeo-venster iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vimeo-bijschrift { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; margin-top: 12px; font-size: 15px; color: var(--zacht); }
+.vimeo-op-site { text-decoration: none; }
+.vimeo-op-site:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+.home #samenwerkingen { border-top: 1px solid var(--lijn); max-width: calc(1440px - 2 * var(--rand)); padding-inline: 0; width: calc(100% - 2 * var(--rand)); }
+
+body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
+.overpagina .voet { background: var(--blauw); }
+.overpagina #over { padding-top: 0; }
 .contactpagina { padding-bottom: clamp(36px, 6vw, 84px); }
 
-/* Beide rolkranten doorlopen dezelfde cyclus en pauzeren samen. */
-.rolkranten:not(.is-gereed) :is(.rolkrant-baan, .beeldrol-baan) { animation-name: none; }
-.beeldrol.is-bewegend .beeldrol-baan { animation-delay: var(--beeldrol-start, 0s); }
-.rolkranten:is(.is-gepauzeerd, .is-buitenbeeld) :is(.rolkrant-baan, .beeldrol-baan) { animation-play-state: paused; }
-@media (hover: hover) {
-  .rolkranten:has(.rolkrant-venster:hover, .beeldrol-venster:hover) :is(.rolkrant-baan, .beeldrol-baan) { animation-play-state: paused; }
-}
+.contact .voet { --grond: var(--rood); --inkt: #FFFFFF; --zacht: #FFFFFF; --lijn: #FFFFFF; background: var(--rood); color: var(--inkt); }
+.contact .voet .afvink img:not(.marker) { filter: brightness(0) invert(1); }
+.contact .voet .afvink .marker { display: none; }
+.contact .voet .onder a::before { display: none; }
+.contact .voet .onder a:is(:hover, :focus-visible) { color: inherit; text-decoration: underline; text-underline-offset: 4px; }

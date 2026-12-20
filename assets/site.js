@@ -137,161 +137,101 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   toon();
 })();
 
-// Homepage: twee rolkranten met een gezamenlijke omlooptijd.
+// Homepage: tekstrolkrant, met pauzemogelijkheid en een statische versie bij minder beweging.
 (function () {
-  var groep = document.getElementById('rolkranten');
-  if (!groep) return;
-  var tekstrol = document.getElementById('rolkrant');
-  var beeldrol = document.getElementById('beeldrol');
-  var tekstvenster = tekstrol.querySelector('.rolkrant-venster');
-  var beeldvenster = beeldrol.querySelector('.beeldrol-venster');
-  var tekstbaan = tekstrol.querySelector('.rolkrant-baan');
-  var beeldbaan = beeldrol.querySelector('.beeldrol-baan');
-  var tekst = tekstbaan.firstElementChild, reeks = beeldbaan.firstElementChild;
-  var knoppen = [tekstrol.querySelector('.rolkrant-pauze'), beeldrol.querySelector('.beeldrol-pauze')];
+  var rol = document.getElementById('rolkrant');
+  if (!rol) return;
+  var venster = rol.querySelector('.rolkrant-venster');
+  var baan = rol.querySelector('.rolkrant-baan');
+  var tekst = baan.firstElementChild;
+  var knop = rol.querySelector('.rolkrant-pauze');
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var gepauzeerd = false, zichtbaar = new Set(), inBeeld = false, herbereken = false;
-  function toon() {
-    var spelen = !gepauzeerd && !beweging.matches && !document.hidden && inBeeld && !groep.querySelector(':focus-visible');
-    groep.classList.toggle('is-buitenbeeld', !inBeeld || document.hidden);
-    beeldrol.querySelectorAll('video').forEach(function (video) {
-      if (spelen && zichtbaar.has(video)) {
-        if (!video.hasAttribute('src')) {
-          video.preload = 'auto';
-          video.src = video.dataset.src;
-        }
-        video.muted = true;
-        if (video.paused) { var p = video.play(); if (p) p.catch(function () {}); }
-      } else { video.pause(); }
-    });
-  }
-  var kijker = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting && e.intersectionRatio >= .15) zichtbaar.add(e.target);
-      else zichtbaar.delete(e.target);
-    });
-    toon();
-  }, { threshold: [0, .15] }) : null;
-  function observeer(kopie) {
-    kopie.querySelectorAll('video').forEach(function (video) {
-      video.addEventListener('playing', function () { video.classList.add('aan'); });
-      video.addEventListener('error', function () { video.classList.remove('aan'); });
-      if (kijker) kijker.observe(video);
-    });
-  }
-  function verwijder(kopie) {
-    kopie.querySelectorAll('video').forEach(function (video) {
-      if (kijker) kijker.unobserve(video);
-      zichtbaar.delete(video);
-      video.pause();
-      video.removeAttribute('src');
-      video.load();
-    });
-    kopie.remove();
-  }
-  function vul(baan, bron, venster, breedte) {
+  var gepauzeerd = false, herbereken = false;
+  function stelIn() {
+    if (rol.querySelector(':focus-visible') && !beweging.matches) { herbereken = true; return; }
+    herbereken = false;
+    rol.classList.toggle('is-bewegend', !beweging.matches);
+    knop.hidden = beweging.matches;
+    while (baan.children.length > 1) baan.lastElementChild.remove();
+    if (beweging.matches) return;
+    var breedte = tekst.getBoundingClientRect().width;
+    if (!breedte) return;
     var aantal = Math.ceil(venster.clientWidth / breedte) + 1;
-    while (baan.children.length > aantal) verwijder(baan.lastElementChild);
-    while (baan.children.length < aantal) {
-      var kopie = bron.cloneNode(true);
+    for (var i = 1; i < aantal; i++) {
+      var kopie = tekst.cloneNode(true);
       kopie.setAttribute('aria-hidden', 'true');
       kopie.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
-      kopie.querySelectorAll('video').forEach(function (video) {
-        video.removeAttribute('src');
-        video.classList.remove('aan');
-        video.preload = 'none';
-      });
       baan.appendChild(kopie);
-      observeer(kopie);
     }
+    rol.style.setProperty('--rolkrant-afstand', -breedte + 'px');
+    rol.style.setProperty('--rolkrant-duur', breedte / 65 + 's');
   }
-  // Faseverschil dat gekoppelde titels en beelden gemiddeld dichter bij elkaar brengt.
-  // De verschillende breedtes en projecten zonder beeld blijven visueel intact.
-  function fase(tekstbreedte, beeldbreedte) {
-    var titels = new Map(), tekstLinks = tekst.querySelectorAll('a');
-    var tr = tekst.getBoundingClientRect(), br = reeks.getBoundingClientRect();
-    tekstLinks.forEach(function (a) {
-      var r = a.getBoundingClientRect();
-      titels.set(a.getAttribute('href'), (r.left - tr.left + r.width / 2 - tekstvenster.clientWidth / 2) / tekstbreedte);
-    });
-    var somSin = 0, somCos = 0;
-    reeks.querySelectorAll('a').forEach(function (a) {
-      var sleutel = a.getAttribute('href');
-      if (!titels.has(sleutel)) return;
-      var r = a.getBoundingClientRect();
-      var b = (r.left - br.left + r.width / 2 - beeldvenster.clientWidth / 2) / beeldbreedte;
-      var hoek = 2 * Math.PI * (b - titels.get(sleutel));
-      somSin += Math.sin(hoek); somCos += Math.cos(hoek);
-    });
-    return ((Math.atan2(somSin, somCos) / (2 * Math.PI)) + 1) % 1;
-  }
-  function stelIn() {
-    if (groep.querySelector(':focus-visible') && !beweging.matches) { herbereken = true; return; }
-    herbereken = false;
-    groep.classList.remove('is-gereed');
-    var actief = !beweging.matches;
-    tekstrol.classList.toggle('is-bewegend', actief);
-    beeldrol.classList.toggle('is-bewegend', actief);
-    knoppen.forEach(function (knop) { knop.hidden = !actief; });
-    if (!actief) {
-      while (tekstbaan.children.length > 1) verwijder(tekstbaan.lastElementChild);
-      while (beeldbaan.children.length > 1) verwijder(beeldbaan.lastElementChild);
-      toon();
-      return;
-    }
-    tekstvenster.scrollLeft = 0; beeldvenster.scrollLeft = 0;
-    var tekstbreedte = tekst.getBoundingClientRect().width;
-    var beeldbreedte = reeks.getBoundingClientRect().width;
-    if (!tekstbreedte || !beeldbreedte) return;
-    var duur = tekstbreedte / 65;
-    var start = fase(tekstbreedte, beeldbreedte);
-    vul(tekstbaan, tekst, tekstvenster, tekstbreedte);
-    vul(beeldbaan, reeks, beeldvenster, beeldbreedte);
-    tekstrol.style.setProperty('--rolkrant-afstand', -tekstbreedte + 'px');
-    tekstrol.style.setProperty('--rolkrant-duur', duur + 's');
-    beeldrol.style.setProperty('--beeldrol-afstand', -beeldbreedte + 'px');
-    beeldrol.style.setProperty('--beeldrol-duur', duur + 's');
-    beeldrol.style.setProperty('--beeldrol-start', -start * duur + 's');
-    // Verwerk eerst de meting; start vervolgens beide animaties in hetzelfde frame.
-    void groep.offsetWidth;
-    groep.classList.add('is-gereed');
-    toon();
-  }
-  observeer(reeks);
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      inBeeld = entries[0].isIntersecting;
-      toon();
-    }).observe(groep);
-  } else { inBeeld = true; }
-  knoppen.forEach(function (knop) {
-    knop.addEventListener('click', function () {
-      gepauzeerd = !gepauzeerd;
-      groep.classList.toggle('is-gepauzeerd', gepauzeerd);
-      knoppen.forEach(function (k, i) {
-        k.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
-        k.setAttribute('aria-label', (gepauzeerd ? 'Speel beide rolkranten af' : 'Pauzeer beide rolkranten'));
-      });
-      toon();
-    });
+  knop.addEventListener('click', function () {
+    gepauzeerd = !gepauzeerd;
+    rol.classList.toggle('is-gepauzeerd', gepauzeerd);
+    knop.textContent = gepauzeerd ? 'Speel af' : 'Pauzeer';
+    knop.setAttribute('aria-label', gepauzeerd ? 'Speel rolkrant af' : 'Pauzeer rolkrant');
   });
-  groep.addEventListener('focusin', function (e) {
-    if (e.target.matches('.beeldrol-kaart:focus-visible')) {
-      requestAnimationFrame(function () { e.target.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' }); toon(); });
-    } else toon();
-  });
-  groep.addEventListener('focusout', function () {
+  rol.addEventListener('focusout', function () {
     requestAnimationFrame(function () {
-      if (!groep.querySelector(':focus-visible') && !beweging.matches) {
-        beeldvenster.scrollLeft = 0;
-        if (herbereken) stelIn();
-      }
-      toon();
+      if (herbereken && !rol.querySelector(':focus-visible')) stelIn();
     });
   });
-  if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
-  window.addEventListener('resize', stelIn);
-  document.addEventListener('visibilitychange', toon);
   stelIn();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(stelIn);
+  if (beweging.addEventListener) beweging.addEventListener('change', stelIn);
+  window.addEventListener('resize', stelIn);
+})();
+
+// Eén Vimeo-iframe: willekeurige eerste film, standaard gedempt, normale spelerbediening.
+(function () {
+  var sectie = document.getElementById('home-vimeo');
+  if (!sectie) return;
+  var links = Array.from(sectie.querySelectorAll('.vimeo-keuze a'));
+  var venster = sectie.querySelector('.vimeo-venster');
+  var kader = sectie.querySelector('iframe');
+  var bijschrift = sectie.querySelector('.vimeo-bijschrift');
+  var naam = sectie.querySelector('.vimeo-naam');
+  var extern = sectie.querySelector('.vimeo-op-site');
+  if (!links.length || !kader) return;
+  var gekozen = links[Math.floor(Math.random() * links.length)];
+  var geladen = false, kijker = null;
+  function toon(link, start) {
+    var url = new URL(link.href);
+    var delen = url.pathname.split('/').filter(Boolean);
+    var afspeler = new URL('https://player.vimeo.com/video/' + delen[0]);
+    if (delen[1]) afspeler.searchParams.set('h', delen[1]);
+    afspeler.searchParams.set('autoplay', start ? '1' : '0');
+    afspeler.searchParams.set('muted', '1');
+    afspeler.searchParams.set('dnt', '1');
+    links.forEach(function (a) { if (a === link) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    gekozen = link;
+    naam.textContent = link.textContent;
+    extern.href = link.href;
+    kader.title = 'Bekijk ' + link.textContent + ' op Vimeo';
+    kader.src = afspeler.toString();
+    venster.hidden = false;
+    bijschrift.hidden = false;
+    geladen = true;
+    if (kijker) kijker.disconnect();
+  }
+  links.forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      if (geladen && link === gekozen) return;
+      toon(link, true);
+    });
+  });
+  // Maak vóór de eerste download duidelijk welke documentaire geselecteerd is.
+  gekozen.setAttribute('aria-current', 'true');
+  naam.textContent = gekozen.textContent;
+  extern.href = gekozen.href;
+  venster.hidden = false; bijschrift.hidden = false;
+  if ('IntersectionObserver' in window) {
+    kijker = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting && !geladen) toon(gekozen, !rustig);
+    }, { threshold: 0.1 });
+    kijker.observe(venster);
+  } else toon(gekozen, !rustig);
 })();
