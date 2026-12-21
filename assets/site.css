@@ -382,5 +382,16 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
 .still-creditwrap .still img { display: block; }
 @media (max-width: 720px) { .still-creditwrap { grid-column: 1 / -1; } }
 .opening-credit { text-align: right; }
-.beeldcarrousel-bediening .car-credit { margin: 0 0 0 auto; text-align: right; min-width: 0; }
-@media (max-width: 420px) { .beeldcarrousel-bediening { flex-wrap: wrap; } .beeldcarrousel-bediening .car-credit { flex: 0 0 100%; min-height: 17px; } }
+
+
+
+/* Carrousel: vast bijschrift met project links en eventuele credit rechts. */
+.car-bijschrift { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 39%); align-items: start; gap: 12px; min-height: 48px; padding-top: 6px; font-size: 14px; line-height: 1.4; }
+.car-titel { font-style: italic; min-width: 0; }
+.car-bijschrift .car-credit { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.beeldcarrousel-bediening { justify-content: center; padding-top: 8px; gap: 16px; }
+.beeldcarrousel-bediening .car-pauze { min-width: 76px; text-align: center; }
+@media (min-width: 541px) and (max-width: 700px) { .car-bijschrift { min-height: 66px; } }
+@media (max-width: 540px) {
+  .car-bijschrift { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(59px, auto) minmax(17px, auto); gap: 3px; min-height: 85px; }
+}

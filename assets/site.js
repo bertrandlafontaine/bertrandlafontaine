@@ -202,8 +202,8 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var pauze = sectie.querySelector('.car-pauze'), vorige = sectie.querySelector('.car-vorige'), volgende = sectie.querySelector('.car-volgende');
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)'), speelt = !beweging.matches, zichtbaar = !('IntersectionObserver' in window);
   var positie = 0, timer = null, verzoek = 0, overlay = null, fadeTimer = null, voorlader = null;
-  var kader = sectie.querySelector('.beeldcarrousel-kader'), credit = sectie.querySelector('.car-credit');
-  function toonCredit(tekst) { if (credit) credit.textContent = tekst || ''; }
+  var kader = sectie.querySelector('.beeldcarrousel-kader'), credit = sectie.querySelector('.car-credit'), titel = sectie.querySelector('.car-titel');
+  function toonBijschrift(naam, tekst) { if (titel) titel.textContent = naam || ''; if (credit) credit.textContent = tekst || ''; }
   for (var i = beelden.length - 1; i > 0; i--) {
     var j = Math.floor(Math.random() * (i + 1)), tmp = beelden[i];
     beelden[i] = beelden[j]; beelden[j] = tmp;
@@ -221,7 +221,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     if (!overlay) return;
     img.src = overlay.src;
     img.alt = overlay.dataset.alt;
-    toonCredit(overlay.dataset.credit);
+    toonBijschrift(overlay.dataset.title, overlay.dataset.credit);
     overlay.remove();
     overlay = null;
   }
@@ -234,12 +234,13 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
       if (id !== verzoek) return;
       if (beweging.matches) {
         img.src = huidig.src; img.alt = huidig.alt;
-        toonCredit(huidig.credit);
+        toonBijschrift(huidig.title, huidig.credit);
       } else {
         laden.className = 'car-overlay';
         laden.alt = '';
         laden.dataset.alt = huidig.alt;
         laden.dataset.credit = huidig.credit || '';
+        laden.dataset.title = huidig.title || '';
         laden.setAttribute('aria-hidden', 'true');
         kader.appendChild(laden);
         overlay = laden;
@@ -262,7 +263,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     plan();
   }
   img.src = beelden[0].src; img.alt = beelden[0].alt;
-  toonCredit(beelden[0].credit);
+  toonBijschrift(beelden[0].title, beelden[0].credit);
   bediening.hidden = false;
   vorige.addEventListener('click', function () { toon(positie - 1); });
   volgende.addEventListener('click', function () { toon(positie + 1); });
