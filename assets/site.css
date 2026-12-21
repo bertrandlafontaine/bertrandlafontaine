@@ -194,7 +194,8 @@ main > article > .projecttekst > .lopend > p:first-child { font-size: clamp(22px
 .buren a:last-child { text-align: right; }
 .buren .meta, .buren .t { display: block; }
 /* Horizontale navigatiepijlen: dezelfde lijnvoering als externe pijlen. */
-.buren .buurpijl { display: inline-block; width: .9em; height: .72em; vertical-align: .02em; background-color: currentColor; clip-path: polygon(0 42%, 71% 42%, 46% 12%, 57% 0, 100% 50%, 57% 100%, 46% 88%, 71% 58%, 0 58%); forced-color-adjust: none; }
+.buren .buurpijl, .pijl-horiz { display: inline-block; width: .9em; height: .72em; vertical-align: .02em; background-color: currentColor; clip-path: polygon(0 42%, 71% 42%, 46% 12%, 57% 0, 100% 50%, 57% 100%, 46% 88%, 71% 58%, 0 58%); forced-color-adjust: none; }
+.pijl-horiz { width: .82em; height: .66em; }
 .buren .buurpijl.terug { transform: scaleX(-1); margin-inline-end: .35em; }
 .buren .buurpijl.verder { margin-inline-start: .35em; }
 
