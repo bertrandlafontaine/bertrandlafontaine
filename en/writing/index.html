@@ -18,8 +18,8 @@
 .schrijfwerk-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 22px; }
 .schrijfwerk-filter[hidden], #schrijfwerklijst > li[hidden] { display: none !important; }
 .schrijfwerk-filter button { font-size: 15px; line-height: 1.4; padding: 8px 15px; min-height: 44px; border: 1px solid var(--inkt); border-radius: 999px; background: transparent; color: var(--inkt); text-decoration: none; transition: background-color .18s ease; }
-.schrijfwerk-filter button[aria-pressed="true"] { background-color: var(--blauw); }
-@media (hover: hover) { .schrijfwerk-filter button:hover { background-color: var(--blauw); } }
+.schrijfwerk-filter button[aria-pressed="true"] { background-color: var(--rood); border-color: var(--rood); color: #fff; }
+@media (hover: hover) { .schrijfwerk-filter button:not([aria-pressed="true"]):hover { background-color: var(--blauw); } }
 .schrijfwerk-filter button:focus-visible { outline: 2px solid var(--inkt); outline-offset: 3px; }
 @media (max-width: 720px) { .schrijfwerk-filter { margin-bottom: 16px; } }
 @media (prefers-reduced-motion: reduce) { .schrijfwerk-filter button { transition: none; } }
