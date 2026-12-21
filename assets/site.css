@@ -387,7 +387,7 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
 
 /* Carrousel: vast bijschrift met project links en eventuele credit rechts. */
 .car-bijschrift { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 39%); align-items: start; gap: 12px; min-height: 48px; padding-top: 6px; font-size: 14px; line-height: 1.4; }
-.car-titel { font-style: italic; min-width: 0; }
+.car-titel { font-style: normal; min-width: 0; }
 .car-bijschrift .car-credit { margin: 0; text-align: right; overflow-wrap: anywhere; }
 .beeldcarrousel-bediening { justify-content: center; padding-top: 8px; gap: 16px; }
 .beeldcarrousel-bediening .car-pauze { min-width: 76px; text-align: center; }
