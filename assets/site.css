@@ -193,6 +193,11 @@ main > article > .projecttekst > .lopend > p:first-child { font-size: clamp(22px
 .buren a { text-decoration: none; max-width: 45%; }
 .buren a:last-child { text-align: right; }
 .buren .meta, .buren .t { display: block; }
+/* Horizontale navigatiepijlen: dezelfde lijnvoering als externe pijlen. */
+.buren .buurpijl { display: inline-block; width: .9em; height: .72em; vertical-align: .02em; background-color: currentColor; clip-path: polygon(0 42%, 71% 42%, 46% 12%, 57% 0, 100% 50%, 57% 100%, 46% 88%, 71% 58%, 0 58%); forced-color-adjust: none; }
+.buren .buurpijl.terug { transform: scaleX(-1); margin-inline-end: .35em; }
+.buren .buurpijl.verder { margin-inline-start: .35em; }
+
 .buren .t { font-family: var(--display); font-weight: 500; font-size: clamp(18px, 1.8vw, 24px); line-height: 1.2; letter-spacing: -.015em; margin-top: 4px; }
 .buren a:hover .t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 @media (max-width: 900px) { .projecttekst { grid-template-columns: 1fr; } .projecttekst > * { grid-column: 1; } }
