@@ -199,7 +199,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var beelden = JSON.parse(document.getElementById('beeldcarrousel-data').textContent);
   if (beelden.length < 2) return;
   var img = sectie.querySelector('img'), bediening = sectie.querySelector('.beeldcarrousel-bediening');
-  var pauze = sectie.querySelector('.car-pauze'), vorige = sectie.querySelector('.car-vorige'), volgende = sectie.querySelector('.car-volgende');
+  var pauze = sectie.querySelector('.car-pauze');
   var beweging = window.matchMedia('(prefers-reduced-motion: reduce)'), speelt = !beweging.matches, zichtbaar = !('IntersectionObserver' in window);
   var positie = 0, timer = null, verzoek = 0, overlay = null, fadeTimer = null, voorlader = null;
   var kader = sectie.querySelector('.beeldcarrousel-kader'), credit = sectie.querySelector('.car-credit'), titel = sectie.querySelector('.car-titel');
@@ -258,15 +258,15 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     laden.src = huidig.src;
   }
   function zetPauze() {
-    pauze.textContent = speelt ? (engels ? 'Pause' : 'Pauzeer') : (engels ? 'Play' : 'Speel af');
+    var label = speelt ? (engels ? 'Pause slideshow' : 'Pauzeer carrousel') : (engels ? 'Resume slideshow' : 'Hervat carrousel');
+    pauze.setAttribute('aria-label', label);
+    pauze.setAttribute('title', label);
     pauze.setAttribute('aria-pressed', String(!speelt));
     plan();
   }
   img.src = beelden[0].src; img.alt = beelden[0].alt;
   toonBijschrift(beelden[0].title, beelden[0].credit);
   bediening.hidden = false;
-  vorige.addEventListener('click', function () { toon(positie - 1); });
-  volgende.addEventListener('click', function () { toon(positie + 1); });
   pauze.addEventListener('click', function () { speelt = !speelt; zetPauze(); });
   if (beweging.addEventListener) beweging.addEventListener('change', function (e) { speelt = !e.matches; zetPauze(); });
   document.addEventListener('visibilitychange', plan);
