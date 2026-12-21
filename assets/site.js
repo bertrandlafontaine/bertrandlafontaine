@@ -151,7 +151,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var gekozen = links[Math.floor(Math.random() * links.length)];
   var geladen = false, kijker = null;
   function zetBijschrift(link) {
-    naam.textContent = link.textContent + (link.dataset.credit ? ' · ' + link.dataset.credit : '');
+    naam.textContent = (link.dataset.filmtitel || link.textContent) + (link.dataset.credit ? ' · ' + link.dataset.credit : '');
   }
   function toon(link, start) {
     var url = new URL(link.href);
@@ -164,7 +164,7 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
     links.forEach(function (a) { if (a === link) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     gekozen = link;
     zetBijschrift(link);
-    kader.title = (engels ? 'Watch ' : 'Bekijk ') + link.textContent + (engels ? ' on Vimeo' : ' op Vimeo');
+    kader.title = (engels ? 'Watch ' : 'Bekijk ') + (link.dataset.filmtitel || link.textContent) + (engels ? ' on Vimeo' : ' op Vimeo');
     kader.src = afspeler.toString();
     venster.hidden = false;
     bijschrift.hidden = false;
