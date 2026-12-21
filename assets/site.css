@@ -341,8 +341,8 @@ body.nieuws {
 .home-vimeo-inhoud { min-width: 0; }
 .vimeo-keuze { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 28px; }
 .vimeo-keuze a { display: inline-flex; align-items: center; max-width: 100%; font-size: 15px; line-height: 1.4; padding: 8px 15px; min-height: 44px; border: 1px solid var(--inkt); border-radius: 999px; background: transparent; color: var(--inkt); text-decoration: none; transition: background-color .18s ease; }
-.vimeo-keuze a[aria-current="true"] { background-color: var(--blauw); }
-@media (hover: hover) { .vimeo-keuze a:hover { background-color: var(--blauw); text-decoration: none; } }
+.vimeo-keuze a[aria-current="true"] { background-color: var(--rood); border-color: var(--rood); color: #fff; }
+@media (hover: hover) { .vimeo-keuze a:not([aria-current="true"]):hover { background-color: var(--blauw); text-decoration: none; } }
 .vimeo-keuze a:focus-visible { outline: 2px solid var(--inkt); outline-offset: 3px; text-decoration: none; }
 @media (prefers-reduced-motion: reduce) { .vimeo-keuze a { transition: none; } }
 .vimeo-venster { position: relative; width: 100%; max-width: 760px; aspect-ratio: 16 / 9; background: transparent; overflow: hidden; }
