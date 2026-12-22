@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://bertrandlafontaine.be/sitemap.xml
