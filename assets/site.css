@@ -114,6 +114,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .lopend a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .alles { margin: 28px 0 0; }
 .contactlinks { display: grid; gap: 4px; margin-top: 1.4em; justify-items: start; }
+.contact-location { display: inline-flex; align-items: center; gap: .4em; }
+.contact-location svg { flex: 0 0 auto; }
 @media (max-width: 820px) { .sectie { grid-template-columns: 1fr; } }
 
 /* ---------- Paginakop en lijsten ---------- */
