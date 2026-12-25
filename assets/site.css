@@ -412,3 +412,12 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
   .beeldcarrousel-bediening { opacity: 0; transition: opacity .18s ease; }
   .beeldcarrousel-kader:is(:hover, :focus-within) .beeldcarrousel-bediening, .beeldcarrousel-bediening:has(.car-pauze[aria-pressed="true"]) { opacity: 1; }
 }
+
+/* Homepage: scrollpijl in de bestaande witruimte, alleen op desktop. */
+.home-scrollpijl { display: none; }
+@media (min-width: 1101px) and (hover: hover) and (pointer: fine) {
+  body.home .loops { position: relative; }
+  .home-scrollpijl { position: absolute; top: calc(100% + 8px); left: 50%; transform: translateX(-50%); display: grid; place-items: center; width: 56px; height: 56px; color: var(--inkt); text-decoration: none; z-index: 1; }
+  .home-scrollpijl .pijl-horiz { width: 45px; height: 36px; transform: rotate(90deg); }
+  .home-scrollpijl:hover { opacity: .7; }
+}
