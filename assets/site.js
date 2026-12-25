@@ -147,22 +147,23 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var kader = sectie.querySelector('iframe');
   var bijschrift = sectie.querySelector('.vimeo-bijschrift');
   var naam = sectie.querySelector('.vimeo-naam');
+  var project = sectie.querySelector('.vimeo-project');
   if (!links.length || !kader) return;
   var gekozen = links[Math.floor(Math.random() * links.length)];
   var geladen = false, kijker = null;
   function zetBijschrift(link) {
     var titel = link.dataset.filmtitel || link.textContent;
     var credit = link.dataset.credit ? ' · ' + link.dataset.credit : '';
-    naam.textContent = '';
-    if (link.dataset.project) {
-      var project = document.createElement('a');
-      project.className = 'verder';
-      project.href = link.dataset.project;
-      project.textContent = titel;
-      naam.appendChild(project);
-      naam.appendChild(document.createTextNode(credit));
-    } else {
-      naam.textContent = titel + credit;
+    naam.textContent = titel + credit;
+    if (project) {
+      project.hidden = !link.dataset.project;
+      if (link.dataset.project) {
+        project.href = link.dataset.project;
+        project.setAttribute('aria-label', project.textContent + ': ' + titel);
+      } else {
+        project.removeAttribute('href');
+        project.removeAttribute('aria-label');
+      }
     }
   }
   function toon(link, start) {

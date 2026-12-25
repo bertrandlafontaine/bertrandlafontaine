@@ -360,7 +360,9 @@ body.nieuws {
 .vimeo-venster[hidden], .vimeo-bijschrift[hidden] { display: none; }
 /* Kleine overscan vangt afrondingsrandjes in de ingebedde Vimeo-speler op. */
 .vimeo-venster iframe { position: absolute; top: 0; left: 0; width: calc(100% + 2px); height: calc(100% + 1.125px); border: 0; }
-.vimeo-bijschrift { max-width: 760px; margin-top: 12px; font-size: 15px; color: var(--zacht); }
+.vimeo-bijschrift { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; max-width: 760px; margin-top: 12px; font-size: 15px; color: var(--zacht); }
+.vimeo-naam { min-width: 0; }
+.vimeo-project { white-space: nowrap; }
 .home #samenwerkingen { border-top: 1px solid var(--lijn); max-width: calc(1440px - 2 * var(--rand)); padding-inline: 0; width: calc(100% - 2 * var(--rand)); }
 
 body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
