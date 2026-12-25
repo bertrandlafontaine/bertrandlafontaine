@@ -151,7 +151,19 @@ document.querySelectorAll('details[name]').forEach(function (d, i, alle) {
   var gekozen = links[Math.floor(Math.random() * links.length)];
   var geladen = false, kijker = null;
   function zetBijschrift(link) {
-    naam.textContent = (link.dataset.filmtitel || link.textContent) + (link.dataset.credit ? ' · ' + link.dataset.credit : '');
+    var titel = link.dataset.filmtitel || link.textContent;
+    var credit = link.dataset.credit ? ' · ' + link.dataset.credit : '';
+    naam.textContent = '';
+    if (link.dataset.project) {
+      var project = document.createElement('a');
+      project.className = 'verder';
+      project.href = link.dataset.project;
+      project.textContent = titel;
+      naam.appendChild(project);
+      naam.appendChild(document.createTextNode(credit));
+    } else {
+      naam.textContent = titel + credit;
+    }
   }
   function toon(link, start) {
     var url = new URL(link.href);
