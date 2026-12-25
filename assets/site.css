@@ -421,6 +421,6 @@ body.contact, body.overpagina { --grond: var(--zand); --lijn: var(--inkt); }
   .opening-credit-row { display: flow-root; min-height: 34px; }
   body.contact .opening-hero { padding-bottom: 34px; }
   .home-scrollpijl { position: absolute; top: calc(100% + 8px); left: 50%; transform: translateX(-50%); display: grid; place-items: center; width: 56px; height: 56px; color: var(--zacht); text-decoration: none; z-index: 1; }
-  .home-scrollpijl .pijl-horiz { width: 34px; height: 27px; transform: rotate(90deg); }
+  .home-scrollpijl .pijl-horiz { font-size: 20px; transform: rotate(90deg); }
   .home-scrollpijl:is(:hover, :focus-visible) { color: var(--inkt); }
 }
